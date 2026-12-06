@@ -1,0 +1,1251 @@
+{
+  "version": 1,
+  "sampleKey": "childhood-hearing-loss",
+  "topic": "low-cost screening for childhood hearing loss",
+  "params": {
+    "localization": "Malaysia",
+    "language": "english",
+    "gapsAllowed": true,
+    "goodHardwareOnly": true,
+    "initBranch": 2,
+    "productBranch": 2,
+    "citationCount": 10
+  },
+  "capturedAt": "2026-12-01T02:24:47.802Z",
+  "model": "sonnet",
+  "costUsd": 2.697548,
+  "records": [
+    {
+      "action": "SEARCH",
+      "lineage": [],
+      "result": {
+        "ideas": [
+          {
+            "title": "Smartphone pure-tone audiometry for school screening",
+            "summary": "A smartphone app presents calibrated pure tones through headphones and the child signals whether they heard them (screening at ~25 dB HL). In 1,070 grade 1-3 children hearScreen matched conventional screening audiometry and was faster. A separate 85-child validation of the different Ear Scale iOS app reported 100% sensitivity and specificity; it is not independent hearScreen replication.",
+            "mechanism": "Behavioural audiometry: the app emits calibrated pure tones at fixed screening levels through consumer headphones, and a child's response shows whether the tone crossed their hearing threshold. Replacing a dedicated audiometer with a phone and calibrated transducers keeps the same psychoacoustic measurement.",
+            "whatIsNew": "Replaces a dedicated audiometer and sound booth with a phone and calibrated headphones, enabling non-specialist screeners to run tests (hearScreen, 2016 onward). Details of newer apps such as Ear Scale (2019) are small-sample.",
+            "evidence": {
+              "design": "Cross-sectional diagnostic accuracy study against conventional screening audiometry (hearScreen); small diagnostic accuracy study vs booth screening (Ear Scale)",
+              "population": "1,070 children in grades 1-3 (hearScreen); 85 children aged 11-12, 170 ears (Ear Scale)",
+              "result": "hearScreen sensitivity 75.0%, specificity 98.5%, no significant difference from conventional screening, ~12.3% faster. Ear Scale 100%/100%, but only 2 ears failed so the estimate is imprecise.",
+              "limitations": "hearScreen sensitivity of 75% is modest. Ear Scale n is very small with 2 failing ears. Needs a cooperative child, so it is unsuited to infants. Headphone calibration and ambient noise are practical constraints. I did not retrieve independent replication details, and I did not find hearWHO data."
+            },
+            "maturity": "single-study",
+            "paper": {
+              "title": "Clinical Validity of hearScreen Smartphone Hearing Screening for School Children",
+              "authors": "Mahomed-Asmail F, Swanepoel DW, Eikelboom RH, Myburgh HC, Hall J",
+              "year": 2016,
+              "venue": "Ear and Hearing",
+              "citations": 0,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26372265/",
+              "language": "english"
+            }
+          },
+          {
+            "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+            "summary": "An earphone-and-microphone probe with materials costing roughly US$10, excluding the phone and clinical service, connects to a smartphone and records otoacoustic emissions. The study assessed 201 ears, including 74 infant ears under six months. At the optimized study operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1) against an otolaryngologist-interpreted clinical reference standard, not merely commercial-OAE agreement.",
+            "mechanism": "Otoacoustic emissions: a healthy cochlea's outer hair cells emit faint sound in response to stimulus tones. The earphone delivers the stimulus and a microphone in the ear canal picks up the emission, which phone signal processing separates from noise. Absence of the emission indicates cochlear dysfunction, so no behavioural response is needed.",
+            "whatIsNew": "Uses ordinary earphones and a cheap microphone in place of a clinical OAE device costing far more (2022).",
+            "evidence": {
+              "design": "Clinical device-validation study against otolaryngologist interpretation of clinical history and examination, audiograms, diagnostic ABR and screening evidence; a commercial OAE device was also compared",
+              "population": "201 ears, including 74 infant ears under six months; these are ear-level, not patient-level denominators",
+              "result": "At the optimized study operating point, sensitivity 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1); probe materials about US$10, excluding the phone and clinical service",
+              "limitations": "Single originating group (University of Washington), ear-level sample and an optimized study operating point; independent replication and Malaysian validation were not verified. Needs an attached microphone-and-earphone probe, not the phone's built-in microphone. OAE can miss auditory neuropathy and be affected by middle-ear conditions. The paper declares data and code availability; completeness, licensing and reproducibility still need checking. Citation count 0 means unknown at the original capture."
+            },
+            "maturity": "single-study",
+            "paper": {
+              "title": "An off-the-shelf otoacoustic-emission probe for hearing screening via a smartphone",
+              "authors": "Chan J, et al. (University of Washington)",
+              "year": 2022,
+              "venue": "Nature Biomedical Engineering 6:1203-1213",
+              "citations": 0,
+              "url": "https://www.nature.com/articles/s41551-022-00947-6",
+              "language": "english"
+            }
+          }
+        ],
+        "searchNotes": "I ran four searches covering smartphone audiometry in school children, smartphone and acoustic approaches for infants and ear disease, and verification of the Nature Biomedical Engineering paper. The work came mainly from South Africa (hearScreen, University of Pretoria), Taiwan (the Ear Scale app) and the University of Washington. I deduplicated by mechanism into behavioural tone audiometry versus otoacoustic emissions. I set aside the UW middle-ear-fluid acoustic reflectometry paper (Chan et al., Sci Transl Med 2019, 98 ears, ~85% accuracy) as a third mechanism, since exactly 2 were requested. Citation counts could not be verified and are recorded as 0, meaning unverified, not zero. I did not find infant-cry-based detection."
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Smartphone pure-tone audiometry for school screening",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/26372265/"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "hearScreen smartphone screening matched conventional screening audiometry in 1,070 grade 1-3 children.",
+            "evidence": "Children from five public schools were tested with both methods in alternating order. Sensitivity was 75.0% and specificity 98.5%, with no significant difference from conventional screening. Referral rates were 3.2% vs 4.6%, and the app was 12.3% faster. The authors concluded it is accurate and time-efficient.",
+            "source": {
+              "title": "Clinical Validity of hearScreen Smartphone Hearing Screening for School Children (Mahomed-Asmail et al., Ear Hear 2016)",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/26372265/",
+              "note": "Abstract of the primary diagnostic-accuracy study (n=1,070). I did not read the full text."
+            }
+          },
+          {
+            "claim": "A second, smaller study of a different smartphone app (Ear Scale) reported 100% sensitivity and specificity.",
+            "evidence": "85 children (170 ears). Per the search stage's notes, only 2 ears failed, so the estimate is very imprecise. This is a different app and does not validate hearScreen.",
+            "source": {
+              "title": "Ear Scale smartphone screening study (PMC6462890)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462890",
+              "note": "Verified small-sample Ear Scale paper, a separate app validation rather than independent hearScreen replication. It states a free Apple iTunes release in 2018; current availability is unknown."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "citations",
+            "detail": "The citation count is recorded as 0, meaning unverified, not zero. I could not retrieve a verified count, so I cannot confirm the 10-citation threshold for 'strong evidence'. The paper is widely known, so the count is probably above 10, but I did not confirm it.",
+            "severity": "low",
+            "closable": true
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "The 75% sensitivity comes from a single-site study (University of Pretoria group, South African schools). The same group authored the validation work. I found no independent hearScreen replication in this session; maturity is single-study. Ear Scale validates a different app, not hearScreen.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "conclusion",
+            "detail": "The paper says 'equivalent' accuracy, but the 75% sensitivity means about 1 in 4 children with hearing loss is missed. The comparator was conventional screening audiometry, not diagnostic audiometry. Equivalence to an imperfect screen is not the same as accuracy against the true hearing state. The number of true positives is also small, so the confidence interval on sensitivity is wide.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "feasibility",
+            "detail": "The accuracy depends on calibrated transducers and low ambient noise. A generic phone with consumer headphones is not calibrated, so a consumer-only build would need per-device calibration, or a calibrated headset with a known level. Classroom noise is a real problem. The method also needs a cooperative child, so it is unsuited to infants. This is a practical constraint rather than a fatal flaw, since consumer hardware can run the test.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "dataset",
+            "detail": "I did not find an open dataset of child responses or audiograms for this app. The Ear Scale n is very small (2 failing ears), and I did not find data for newer tools such as hearWHO.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "No Malaysian validation of smartphone audiometry was found. The one search I ran on this turned up Malaysian school hearing studies, but none of smartphone screening. Population (South African grade 1-3, mean age 8), noise environment, device and headphone models, and cut-offs may all differ in Malaysia. Local validation is needed.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Malaysian prevalence differs from the validation setting. The independently verified 2019 Penang study of 935 primary students found 5% failed and 1% were untestable; these are distinct screening outcomes, not 6% confirmed hearing loss. A USM thesis reported 6.2% bilateral impairment in Year 1. A 1991 study found 5.81% failed screening audiometry. A state-level study of Standard 5 pupils reported 15% mild hearing loss. These figures are from varied methods and ages, and I found no current national figure. Positive predictive value in Malaysia will differ from the South African study and needs local testing.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Pure-tone screening misses middle-ear disease. A 1991 Malaysian study (Elango et al., 1,307 pupils) found screening audiometry missed about 46% of children with middle-ear disorders. This figure is from a secondary summary of the study, and I did not read the paper. A tone-only app would therefore need to be paired with otoscopy or tympanometry for referral, and Malaysian primary care may or may not have these.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "The 2019 Penang study reported that hearing screening was not part of Malaysia's school health programme at that time; the current programme in 2026 is unknown. This does not establish absence of a current standard of practice or referral pathway. The regulatory route for a screening app, including Malaysia's Medical Device Authority registration, was not checked. Malay, English, Chinese and Tamil instructions matter for child response prompts, though pure-tone detection is less language-dependent than speech tests.",
+            "severity": "low",
+            "closable": true
+          }
+        ],
+        "transfer": "Partly. The mechanism is physical and psychoacoustic, so pure-tone detection should carry over to Malaysian children of similar age. Accuracy figures may not. The 75% sensitivity and 98.5% specificity come from South African public schools, and Malaysian classroom noise, devices and headphones, and prevalence all differ. The 2019 Penang study of 935 children found 5% failed and 1% untestable, not a combined confirmed-loss prevalence. Other historical Malaysian studies used varied methods, and the 15% mild-loss figure for Standard 5 may reflect different cut-offs. Middle-ear disease is a major cause and pure-tone screening misses it (a 1991 Malaysian study reported about 46% missed). Nobody has tested smartphone screening in Malaysia in anything I found. The 2019 Penang study reported no routine school hearing screening then; the current 2026 programme and referral pathways are unknown. Regulatory status of a screening app is unchecked. These are transfer gaps to record, not disqualifications.",
+        "verdict": "keep",
+        "reason": "The mechanism (behavioural pure-tone screening on a phone) works and runs on a consumer phone with headphones, so nothing is fatal. The evidence is thin: one lab's 2016 study, a modest 75% sensitivity, a tiny Ear Scale sample, and no Malaysian validation. Under the gaps-allowed rule these are recorded gaps, not grounds for elimination. The 2019 Penang study reported that school hearing screening was not routine then, suggesting a possible opportunity; the current programme in 2026 is unknown."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Smartphone pure-tone audiometry for school screening",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/26372265/"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "TabikaTone: teacher-run screening in preschool and Year 1",
+            "pitch": "A browser app that lets a trained teacher or school health nurse run a 25 dB pure-tone screen with a play-style response (child drops a token on hearing a beep) in Malay, English, Mandarin and Tamil, then issues a referral slip in the parent's language.",
+            "targetUser": "Teachers and school health staff at KEMAS, MOE and JPNIN preschools and in Year 1, for children aged about 4-7. Parents receive the slip. Aimed at institutional buyers. The 2019 Penang study reported no routine school hearing screening then; the current 2026 programme is unknown.",
+            "form": "Offline-capable progressive web app on a school phone or tablet, with a simple class dashboard to track repeat tests and referrals.",
+            "hardware": "A school or teacher phone or tablet plus consumer over-ear headphones, with a one-time calibration offset for each headphone model. The phone mic checks room noise. No audiometer or booth.",
+            "coreLoop": "The teacher picks the headphone model, and the app measures room noise and warns if it is too loud. The child does a play-audiometry task: a beep, then a token drop. The app presents tones at 25 dB HL per ear and retests any fail. The result is pass or refer, with a slip in the parent's language. A refer is rechecked after a few weeks before referral, to cut false referrals from colds and wax. Known gaps: pure-tone screening misses middle-ear disease (a 1991 Malaysian study reported about 46% missed, from a secondary summary), so the slip tells parents to seek care for ear pain or discharge even after a pass. The only large validation is hearScreen (n=1,070, grades 1-3, South Africa, 75.0% sensitivity, 98.5% specificity). Nothing is validated for ages 4-5, for Malaysian classrooms, or for uncalibrated consumer headphones. Medical-device regulatory status in Malaysia is unchecked. The product itself would need to run that local validation.",
+            "marketData": [
+              {
+                "claim": "Size of the primary-school population (Year 1-6) in government and government-aided schools, 2023",
+                "number": "Search-excerpt/unverified: 2,993.1 thousand pupils in 2023, up 8.1% on the previous year",
+                "source": {
+                  "title": "DOSM Children Statistics Malaysia 2024",
+                  "url": "https://www.dosm.gov.my/portal-main/release-content/children-statistics-malaysia-20244",
+                  "note": "Official count, taken from the search snippet of the release. I did not open the full PDF."
+                }
+              },
+              {
+                "claim": "Public preschool reach (MOE, KEMAS, JPNIN combined), 31 May 2026",
+                "number": "Search-excerpt/unverified: 22,808 classrooms and 455,446 children aged 4-6 (31 May 2026). Compulsory preschool from age 5 reportedly planned from 2027.",
+                "source": {
+                  "title": "Malay Mail: MOE weighs centralising preschool management (July 2026)",
+                  "url": "https://www.malaymail.com/news/malaysia/2026/07/07/moe-weighs-centralising-preschool-management-as-it-plans-1040-new-classes-by-2027/226687",
+                  "note": "Figures came via a search summary. The agency breakdown differs between sources, and I did not open the article. No private tadika count was found."
+                }
+              },
+              {
+                "claim": "Scale of childhood hearing loss and its preventability",
+                "number": "WHO: nearly 32 million children with disabling hearing loss (2016 figure). About 60% of childhood hearing loss is preventable.",
+                "source": {
+                  "title": "WHO: Childhood hearing loss, strategies for prevention and care",
+                  "url": "https://www.who.int/publications/i/item/childhood-hearing-loss-strategies-for-prevention-and-care",
+                  "note": "Primary WHO publication page. The 60% figure was in a search summary and I did not open the report."
+                }
+              },
+              {
+                "claim": "Global annual economic loss from unaddressed hearing loss, not a Malaysia market estimate",
+                "number": "Nearly 1 trillion International dollars lost annually (WHO 2021 global estimate)",
+                "source": {
+                  "title": "WHO World report on hearing, executive summary (2021)",
+                  "url": "https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/world-report-on-hearing/wrh-executive-summary2-en.pdf",
+                  "note": "Verified in the 2021 executive-summary PDF. International dollars, not specifically US dollars; a global estimate, not Malaysian revenue or education-sector spending."
+                }
+              },
+              {
+                "claim": "Willingness to pay",
+                "number": "Not found. Current hearScreen pricing and availability are unverified: the vendor listing returned 404 and current pricing was inaccessible. No Malaysian price or willingness-to-pay data was verified.",
+                "source": {
+                  "title": "hearX Group: hearScreen for schools",
+                  "url": "https://billing.hearxgroup.com/hearscreen-for-school",
+                  "note": "Vendor listing returned 404 and current pricing was inaccessible. This does not establish product discontinuation; current pricing and availability are unverified."
+                }
+              }
+            ]
+          },
+          {
+            "name": "Telinga Check: parent-led home pre-check with clinic booking",
+            "pitch": "A phone app for parents who suspect their child isn't hearing well. It runs a short tone check on the family's own phone and headphones, then steers them to a clinic hearing test, with instructions in Malay, English, Mandarin and Tamil.",
+            "targetUser": "Parents of children aged about 6-12 in Malaysia who have a concern: poor school results, not responding in class, repeated ear infections, or a teacher's note. A concern-triggered moment, not routine screening.",
+            "form": "Smartphone app (iOS and Android) or mobile web app, run at home by the parent with the child.",
+            "hardware": "The family's own smartphone and wired or Bluetooth earphones or headphones. The app calibrates by a listening-comparison step: the parent, assumed to have normal hearing, runs the same sequence first. It also uses the phone mic to reject noisy rooms. No clinical device.",
+            "coreLoop": "The parent opens the app after a concern, such as a teacher's note or repeated ear infections. A short symptom questionnaire follows, covering ear pain, discharge and speech delays, and a noise check. The parent does the tone sequence first as a reference. The child then does a gamified version, tapping when they hear a creature call. The app returns three outcomes, 'no concern found', 'recheck' and 'see a clinic', and helps book a nearby audiology or ENT clinic. A pass never says 'hearing is normal'. Known gaps: consumer headphone and phone output is uncalibrated, so absolute dB accuracy is unproven. Parent-as-reference calibration is untested. The 75% sensitivity of hearScreen was achieved with calibrated transducers in schools, not at home. hearWHO uses digits-in-noise: WHO's FAQ says ages 12+, while the actual App Store description says 16+ (not a developer reply). The discrepancy is unresolved; neither source supports eligibility under 12, and eligibility for 12-15-year-olds is uncertain. No dataset of home-run child audiometry was found. The pure-tone approach misses middle-ear disease, so the symptom questionnaire matters.",
+            "marketData": [
+              {
+                "claim": "Phone access among Malaysian households, which is the hardware base",
+                "number": "Search-excerpt/unverified: mobile phones in 99.5% of households and internet access in 96.8% (2024). Primary text access failed; smartphone-specific access is unknown.",
+                "source": {
+                  "title": "Malay Mail: DOSM, mobile phones, TVs and radios in 99.5pc of Malaysian homes",
+                  "url": "https://www.malaymail.com/news/malaysia/2025/04/24/dosm-mobile-phones-tvs-and-radios-in-995pc-of-malaysian-homes/174334",
+                  "note": "Reports the DOSM ICT survey, from a search summary. Covers all mobile phones, not just smartphones."
+                }
+              },
+              {
+                "claim": "Size of the child population in the target age band",
+                "number": "Search-excerpt/unverified: 2,993.1 thousand pupils in government and government-aided primary schools, 2023",
+                "source": {
+                  "title": "DOSM Children Statistics Malaysia 2024",
+                  "url": "https://www.dosm.gov.my/portal-main/release-content/children-statistics-malaysia-20244",
+                  "note": "Official count, from a search snippet. Only a fraction of these would have a hearing concern, and I found no current national prevalence."
+                }
+              },
+              {
+                "claim": "Existing consumer hearing apps are adult-oriented and carry accuracy caveats",
+                "number": "hearWHO: WHO FAQ says 12+; the actual App Store description says 16+, not a developer reply. The discrepancy is unresolved, and neither supports under-12 eligibility. Accuracy depends on headphones and ambient noise; this is screening, not diagnosis.",
+                "source": {
+                  "title": "WHO hearWHO FAQ and App Store age-eligibility description",
+                  "url": "https://www.who.int/news-room/questions-and-answers/item/frequently-asked-questions-about-hearing-checks-and-the-hearwho-app",
+                  "note": "Verified WHO FAQ: 12+. Verified App Store description: 16+ (https://apps.apple.com/us/app/hearwho-check-you-hearing/id1449966543?ls=1). Eligibility for ages 12-15 remains uncertain; no under-12 eligibility should be inferred."
+                }
+              },
+              {
+                "claim": "Economic value of a child-focused hearing screening app",
+                "number": "Search-excerpt/unverified: a Macquarie evaluation reportedly found about $10 of benefit per $1 spent on Sound Scouts in Australia. Primary text access failed; this is not a Malaysian or hearScreen benefit estimate.",
+                "source": {
+                  "title": "NSW Health and Medical Research: touch-screen app detects childhood hearing loss",
+                  "url": "https://www.medicalresearch.nsw.gov.au/touch-screen-app-detects-childhood-hearing-loss",
+                  "note": "Government page, read via a search snippet. Indicative only. No Malaysian parent willingness-to-pay data was found."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Smartphone pure-tone audiometry for school screening",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/26372265/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "TabikaTone: teacher-run screening in preschool and Year 1"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "hearScreen (hearX Group)",
+            "url": "https://hearxgroup.com/hearscreen",
+            "readiness": "mature",
+            "markets": "Historically marketed by a South African company for school and preschool screening. Current pricing and availability are unverified after a 404 listing and inaccessible pricing. Malaysian distribution, registration and localisation remain unverified; failed access does not establish discontinuation.",
+            "presentInTargetLocale": false,
+            "notes": "Validated in 1,070 grade 1-3 children (Ear Hear 2016, https://pubmed.ncbi.nlm.nih.gov/26372265/). The vendor listing returned 404 and current pricing was inaccessible; current pricing and availability are unverified. The cited App Store URL (https://apps.apple.com/us/app/-/id1437892805) did not establish a current listing. No current savings price, test-credit terms, Malaysian availability or Malay/Tamil support was verified. Failed access is not proof of discontinuation."
+          },
+          {
+            "name": "hearWHO (WHO / hearX)",
+            "url": "https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/hearwho",
+            "readiness": "shipping",
+            "markets": "Free global app on iOS and Android per WHO. Malaysian store availability was not checked individually. WHO lists Chinese, English, Dutch, Russian and Spanish.",
+            "presentInTargetLocale": false,
+            "notes": "Digits-in-noise test (23 sets of three digits over noise) that needs headphones. WHO's FAQ says it is for people aged 12 and over (https://www.who.int/news-room/questions-and-answers/item/frequently-asked-questions-about-hearing-checks-and-the-hearwho-app), while the actual App Store description says 16 and over (not a developer reply); this discrepancy is unresolved and neither source supports under-12 eligibility (https://apps.apple.com/us/app/hearwho-check-you-hearing/id1449966543?ls=1). It does not serve preschool children, has no Malay or Tamil, and is not a teacher workflow. I treat it as adjacent rather than a direct competitor, so presentInTargetLocale is false for the target use case."
+          },
+          {
+            "name": "Ear Scale (Taiwan iOS app)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462890",
+            "readiness": "shipping",
+            "markets": "Taiwan validation study. The paper states Ear Scale was freely released on Apple iTunes in 2018; current availability and Malaysian access are unknown.",
+            "presentInTargetLocale": false,
+            "notes": "A validation of 85 elementary schoolchildren (170 ears, 2 failed). Source: https://mhealth.jmir.org/2019/4/e12033. The paper documents a free iTunes release in 2018; shipping denotes that historical release, not verified current distribution."
+          },
+          {
+            "name": "KidzLing (UTHM, Malaysia)",
+            "url": "https://periodical.uthm.edu.my/index.php/aitcs/article/view/2468",
+            "readiness": "prototype",
+            "markets": "Malaysian university project. No evidence of deployment or public release.",
+            "presentInTargetLocale": true,
+            "notes": "2D mobile game screening for ages 3-6, from Universiti Tun Hussein Onn Malaysia. It is the closest local overlap, but it is an academic prototype. I found no validation, regulatory status or school adoption, and did not read the full paper."
+          }
+        ],
+        "localizationOpportunity": "The 2019 Penang study reported that hearing screening was not routine in Malaysia's school health programme then; the current 2026 programme is unknown, so an incumbent pathway cannot be ruled out. hearScreen is an established school-focused product historically, but current pricing and availability are unverified after a 404 listing and inaccessible pricing. Malaysian sale, registration, localisation and RM payment were not verified. hearWHO lists Chinese, English, Dutch, Russian and Spanish, not Malay or Tamil. WHO's FAQ says 12+ and the actual App Store description says 16+; the unresolved discrepancy does not support under-12 eligibility or use for ages 4-7. KidzLing (UTHM) is a Malaysian game prototype for ages 3-6, not a verified deployed school product. The possible opportunity is a four-language play-audiometry flow for ages 4-7 with parent referral slips and KEMAS/MOE/JPNIN workflows. Procurement routes, regulatory requirements, current school programmes and hearX distribution still need verification.",
+        "featureSuggestions": [
+          "Teacher-facing flow in Malay, English, Mandarin and Tamil, with a referral slip in the parent's language. I saw no localised pack for Malaysia among the competitors found.",
+          "Play-audiometry designed for ages 4-5 (token drop or game response). hearScreen's validation covered grades 1-3. hearWHO's WHO FAQ says 12+ and its actual App Store description says 16+; the discrepancy is unresolved, and neither supports under-12 eligibility.",
+          "Per-headphone-model calibration offsets plus a live room-noise check on the phone mic that blocks or warns on a noisy classroom. I did not verify how hearScreen handles this, as it appears to rely on its own calibrated hardware.",
+          "Built-in rescreen scheduling (retest after a few weeks) and a class dashboard tracking referrals to closure. This addresses colds and wax false positives. I did not verify whether competitors offer it.",
+          "Middle-ear red-flag questionnaire for ear pain or discharge, shown to parents even after a pass, since pure-tone screening misses middle-ear disease.",
+          "Published local validation against diagnostic audiometry in Malaysian preschools. No competitor has Malaysian validation data that I found.",
+          "Transparent public pricing per school or per child in RM. Current hearScreen pricing and availability are unverified after failed listing and pricing access.",
+          "Offline-first operation on a teacher's own phone with consumer headphones, with no proprietary hardware purchase."
+        ],
+        "verdict": "keep",
+        "reason": "No product was verified as currently shipping in Malaysia with a teacher-run child screen and Malay/Mandarin/Tamil support. hearScreen is historically established, but its current pricing and availability are unverified after failed access; Malaysian distribution, localisation and registration remain unchecked. This is not proof of absence. hearWHO's WHO FAQ says 12+ while its actual App Store description says 16+; the unresolved discrepancy does not support under-12 use. KidzLing is a local university prototype. Ear Scale was freely released on iTunes in 2018, but current availability is unknown. Localisation remains a possible opportunity, subject to confirming competitors and the current school programme; hearX could localise or partner with a distributor."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Smartphone pure-tone audiometry for school screening",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/26372265/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "TabikaTone: teacher-run screening in preschool and Year 1"
+        }
+      ],
+      "result": {
+        "laymanSummary": "TabikaTone turns a teacher's phone or tablet and ordinary headphones into a simple hearing check for children aged about 4 to 7. The child plays a game, dropping a token each time they hear a beep, and the app says \"pass\" or \"see a doctor\" and gives the parents a note in their own language. One large study in South African schools found that this kind of phone test catches about three in four children with hearing loss and rarely flags children who hear fine, but nobody has yet proven it works for Malaysian preschoolers, for very young children, or with everyday headphones.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read a plain-language explainer of conditioned play audiometry (the 'drop a ball in the bucket when you hear a beep' game). Note the conditioning phase, the false-tap reliability checks, and that it is usually done at about 2-5 years with headphones. This is the child-facing task your app copies.",
+            "resource": "https://en.wikipedia.org/wiki/Conditioned_play_audiometry",
+            "minutes": 15
+          },
+          {
+            "step": 2,
+            "action": "Read the abstract of the hearScreen validation study, then the University of Pretoria repository copy. Write down in one line each: n, sensitivity, specificity, referral rates, and what it was compared against. Note it is grades 1-3 and a single research group.",
+            "resource": "https://pubmed.ncbi.nlm.nih.gov/26372265/",
+            "minutes": 30
+          },
+          {
+            "step": 3,
+            "action": "Skim the 2017 follow-up from the same group in the Journal of the American Academy of Audiology. I only saw it listed in search results and did not read it, so check what it covers. Use it to look for anything on noise, calibration or an independent replication.",
+            "resource": "https://www.thieme-connect.de/products/ejournals/html/10.3766/jaaa.16002",
+            "minutes": 30
+          },
+          {
+            "step": 4,
+            "action": "Read the Ear Scale paper. Count how many ears actually failed (the earlier stage noted 2). Work out why 100% sensitivity from 2 failing ears says almost nothing. This builds your statistical defence.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462890",
+            "minutes": 30
+          },
+          {
+            "step": 5,
+            "action": "Read the Malaysian prevalence and middle-ear findings that the earlier stage cited, and the Malaysian competitor prototypes. Check the KidzLing page (ages 3-6 game prototype) so you can say precisely how you differ.",
+            "resource": "https://periodical.uthm.edu.my/index.php/aitcs/article/view/2468",
+            "minutes": 30
+          },
+          {
+            "step": 6,
+            "action": "Check the regulatory question. Start with the Medical Device Authority guidance list, which defines devices to include software and requires registration through a conformity assessment body. Then email MDA to ask whether a school hearing-screening app counts as a registrable medical device. Third-party sources say mobile apps with a medical purpose can be software as a medical device, but I did not find an MDA page that settles it for screening apps.",
+            "resource": "https://mda.gov.my/doc-list/guidance-document.html",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Pure-tone audiometry",
+            "plainMeaning": "A hearing test that plays single-pitch beeps at different loudness levels to find the quietest beep a person can hear."
+          },
+          {
+            "term": "Play audiometry (conditioned play audiometry)",
+            "plainMeaning": "A version for young children where the child does a simple action, such as dropping a ball in a bucket, whenever they hear a beep. A tester can include false trials with no sound to check the child isn't just guessing or watching the tester."
+          },
+          {
+            "term": "dB HL (decibels hearing level)",
+            "plainMeaning": "A loudness scale anchored to what normal young adult ears can just hear. 25 dB HL is the usual cut-off for a school screen. A child who cannot hear a 25 dB HL beep is flagged."
+          },
+          {
+            "term": "Sensitivity",
+            "plainMeaning": "Of children who truly have hearing loss, the share the test catches. At 75%, about 1 in 4 affected children is missed."
+          },
+          {
+            "term": "Specificity",
+            "plainMeaning": "Of children with normal hearing, the share the test correctly passes. At 98.5%, very few healthy children are wrongly flagged."
+          },
+          {
+            "term": "Positive predictive value",
+            "plainMeaning": "Of children flagged 'refer', the share who truly have a problem. It depends on how common hearing loss is locally, so the South African figure will not transfer automatically to Malaysia."
+          },
+          {
+            "term": "Calibration offset",
+            "plainMeaning": "A correction so that a beep set to 25 dB HL really is 25 dB HL at the child's ear through a particular headphone model. Without it, the test levels are guesses."
+          },
+          {
+            "term": "Ambient noise",
+            "plainMeaning": "Background sound in the room. A noisy classroom can mask quiet beeps and make children fail wrongly."
+          },
+          {
+            "term": "Middle-ear disease (otitis media, glue ear)",
+            "plainMeaning": "Fluid or infection behind the eardrum. It causes temporary or lasting hearing loss, and a tone test can miss it."
+          },
+          {
+            "term": "Software as a medical device (SaMD)",
+            "plainMeaning": "Software whose purpose is medical on its own, such as screening for disease. Regulators may require registration before it is sold."
+          },
+          {
+            "term": "Diagnostic accuracy study",
+            "plainMeaning": "A study that tests a new screening method against a reference method on the same people to see how often it agrees. A study of this design against an imperfect reference, as here, cannot show how well the test finds true hearing loss."
+          }
+        ],
+        "openQuestions": [
+          "Citation counts are unverified. The hearScreen paper's citation count was never confirmed, so the 10-citation threshold for strong evidence is not formally met in this record. I did not find a count in this session either.",
+          "Has anyone independently replicated the 75% hearScreen sensitivity outside the Pretoria group? None was verified; maturity is single-study, and the separate Ear Scale validation is not hearScreen replication.",
+          "Does play audiometry work in 4-5 year olds on a phone with a teacher as tester? hearScreen was validated in grades 1-3, and nothing I found covers preschoolers. Conditioned play audiometry is described as typically for ages 2-5, but that is clinic practice with an audiologist, not a teacher with an app.",
+          "How much error do uncalibrated or consumer over-ear headphones add, and can a one-off offset per model be trusted? This was not tested in anything I read.",
+          "What noise level in a Malaysian classroom makes the test unusable, and what threshold should the app block at? No Malaysian data found.",
+          "What is the real hearing-loss and middle-ear-disease prevalence in Malaysian 4-7 year olds today? The cited figures are old or from varied methods, and the 1991 '46% missed' figure came from a secondary summary I did not verify.",
+          "Is a school hearing-screening app a registrable medical device under Malaysia's Medical Device Act 2012? MDA says software can be a medical device, but I found no MDA page that settles screening apps, so confirm with MDA directly.",
+          "Will KEMAS, MOE or JPNIN buy this, and where does a referred child go for follow-up? No procurement route, price or referral pathway was verified, and willingness to pay is unknown.",
+          "Will the follow-up retest and referral slip actually get children to clinics? Nothing I read tests that part of the loop."
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Smartphone pure-tone audiometry for school screening",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/26372265/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Telinga Check: parent-led home pre-check with clinic booking"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Sound Scouts Hearing Test (Australia)",
+            "url": "https://apps.apple.com/app/id911637845",
+            "readiness": "shipping",
+            "markets": "Australia and other App Store regions. The listing says testing is valid for ages 4+; the App Store content rating is not clinical eligibility and does not establish unsuitability for ages 6-12. Malaysian availability, Malay/Mandarin/Tamil support, pricing, clinic referral and regulatory status are unverified.",
+            "presentInTargetLocale": false,
+            "notes": "This is the closest real competitor: a gamified children's hearing test that is free with in-app purchases and described as clinically proven. A search excerpt of a NSW government page reported about $10 of benefit per $1 spent; primary text access failed, so the ratio is unverified and is not a Malaysian estimate. I did not independently confirm the clinical claims. It has no Malaysian clinic booking that I could find. It is the main threat if it is available in Malaysia and I failed to confirm that. https://www.medicalresearch.nsw.gov.au/touch-screen-app-detects-childhood-hearing-loss"
+          },
+          {
+            "name": "hearScreen (South Africa)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26372265/",
+            "readiness": "shipping",
+            "markets": "Historically used in South African schools and community programmes with trained operators and calibrated headphones. Current pricing and availability are unverified after failed listing/pricing access; no Malaysian deployment was verified.",
+            "presentInTargetLocale": false,
+            "notes": "This is not a parent-facing consumer app. It is the validated reference, with 75% sensitivity and 98.5% specificity in 1,070 children. It would be a channel or partner rather than a rival."
+          },
+          {
+            "name": "Ear Scale (Taiwan)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462890",
+            "readiness": "shipping",
+            "markets": "The Taiwan study states the app was freely released on Apple iTunes in 2018; current availability and Malaysian access are unknown.",
+            "presentInTargetLocale": false,
+            "notes": "85 children with 100% sensitivity and specificity, but only 2 ears failed, so the estimate is imprecise. Shipping denotes the documented 2018 free release, not verified current availability; this separate app does not independently replicate hearScreen."
+          },
+          {
+            "name": "Clarisound (Malaysia)",
+            "url": "https://www.malaymail.com/amp/news/money/mediaoutreach/2025/08/05/clarisound-rolls-out-mobile-and-tele-audiology-services-across-malaysia.html",
+            "readiness": "shipping",
+            "markets": "An unverified press release claims mobile and tele-audiology services across Malaysia; current availability is not established.",
+            "presentInTargetLocale": false,
+            "notes": "Shipping is the press release's claimed status only, not a verified launch. Online tests, telecare, child services and a self-serve app were not independently verified. It is only a potential partner or competitor pending confirmation, not an established Malaysian service."
+          },
+          {
+            "name": "Audiolab Hearing Care Centre (Malaysia)",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/12/039a-good-ear-to-hear039-audiolab-hearing-care-centre-marks-30-years-of-caring-with-its-24th-centre-in-petaling-jaya",
+            "readiness": "mature",
+            "markets": "Malaysia, 24 centres.",
+            "presentInTargetLocale": true,
+            "notes": "A clinic chain, not an app. It is a natural referral endpoint. I did not check whether it treats children."
+          },
+          {
+            "name": "hearWHO (WHO)",
+            "url": "https://www.which.co.uk/news/2019/03/who-launches-free-app-to-check-hearing-loss/",
+            "readiness": "mature",
+            "markets": "Free global app. WHO's FAQ says 12+, while the actual App Store description says 16+ (not a developer reply). This discrepancy is unresolved; Malaysian store availability is unverified.",
+            "presentInTargetLocale": false,
+            "notes": "Digits-in-noise for older users. FAQ: https://www.who.int/news-room/questions-and-answers/item/frequently-asked-questions-about-hearing-checks-and-the-hearwho-app . App Store description: https://apps.apple.com/us/app/hearwho-check-you-hearing/id1449966543?ls=1 . Neither supports under-12 eligibility; eligibility for ages 12-15 is uncertain. WHO lists Chinese and English among its languages, but not Malay or Tamil."
+          }
+        ],
+        "localizationOpportunity": "No child hearing pre-check was verified as localised for Malaysia with clinic booking. Sound Scouts is the main risk: its listing says testing is valid for ages 4+, so content rating does not rule out the 6-12 target; Malaysian availability and localisation remain unverified. Ear Scale had a free iTunes release in 2018, but current access is unknown. Clarisound is only an unverified press-release service claim; Audiolab is an adjacent clinic chain, not a child-focused app. The 2019 Penang study reported school hearing screening was not routine then; the current 2026 programme is unknown. hearWHO's WHO FAQ says 12+ and actual App Store description says 16+; the discrepancy is unresolved and does not support under-12 use. A concern-triggered tool with local booking is a possible opportunity, pending current competitor, programme, MDA and referral-pathway checks.",
+        "featureSuggestions": [
+          "Instructions and child prompts in Malay, English, Mandarin and Tamil. No product I found confirmed all four.",
+          "Booking of a nearby Malaysian audiology or ENT clinic, with referral. I found none in the child apps.",
+          "A symptom questionnaire (ear pain, discharge, speech delay, repeated infections) that covers middle-ear disease, which pure-tone checks miss.",
+          "Calibration that uses a parent as a reference listener, plus a microphone noise-room check, on ordinary phones and headphones. None found, and it is untested.",
+          "Outcomes that never say 'hearing is normal', with a recheck pathway.",
+          "A trigger tied to a teacher's note, with a printable note for school and clinic.",
+          "Opt-in anonymised data collection to build the missing home-run child audiometry dataset and local validation against clinic audiometry."
+        ],
+        "verdict": "keep",
+        "reason": "No product was verified as combining a child pre-check, Malay/Mandarin/Tamil support and Malaysian clinic booking. Sound Scouts testing is valid for ages 4+ and could cover this age band, but Malaysian availability, localisation and pricing are unverified. Ear Scale was freely released in 2018; current availability is unknown. Clarisound is only an unverified press-release claim, and Audiolab is an adjacent clinic chain. Failed listing access is not proof of competitor absence. The idea is kept as a possible localisation opportunity, subject to current competitor and programme checks."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Smartphone pure-tone audiometry for school screening",
+          "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/26372265/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Telinga Check: parent-led home pre-check with clinic booking"
+        }
+      ],
+      "result": {
+        "laymanSummary": "Telinga Check is a phone app for parents who already suspect their child can't hear well; it plays soft beeps through the family's own headphones, the child taps when they hear them, and the app says \"no concern found\", \"recheck\" or \"see a clinic\". It never says a child's hearing is normal, because a phone and ordinary headphones can't measure hearing precisely and a beep test can't spot ear infections or fluid behind the eardrum, so it also asks about ear pain, discharge and speech. Its job is to push families toward a proper clinic test, in Malay, English, Mandarin or Tamil, and to book it, since I found no child-focused app doing this for Malaysia.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the WHO hearWHO FAQ for screening versus diagnosis and its 12+ eligibility statement. Compare the actual App Store description's 16+ statement (https://apps.apple.com/us/app/hearwho-check-you-hearing/id1449966543?ls=1), not a developer reply. The discrepancy is unresolved; do not infer under-12 eligibility.",
+            "resource": "https://www.who.int/news-room/questions-and-answers/item/frequently-asked-questions-about-hearing-checks-and-the-hearwho-app",
+            "minutes": 20
+          },
+          {
+            "step": 2,
+            "action": "Read the abstract of the hearScreen validation (1,070 children, 75.0% sensitivity, 98.5% specificity, 12.3% faster). Compute for yourself what 75% sensitivity means: roughly 1 in 4 affected children missed. Then open the free postprint if you want methods (calibrated headphones, quiet conditions).",
+            "resource": "https://pubmed.ncbi.nlm.nih.gov/26372265/ (postprint: https://repository.up.ac.za/handle/2263/50392)",
+            "minutes": 45
+          },
+          {
+            "step": 3,
+            "action": "Read the open-access paper on smartphone audiometry with uncalibrated consumer headphones and the 'biological' calibration idea (using the listener's own threshold). Compare it to your parent-as-reference design and write down what it does and does not justify.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7201107 (also see https://mhealth.jmir.org/2018/1/e10)",
+            "minutes": 60
+          },
+          {
+            "step": 4,
+            "action": "Skim the American Academy of Audiology childhood screening guideline sections on pure-tone screening (1, 2, 4 kHz at 20 dB HL) and why tympanometry is added for middle-ear disease. This justifies your symptom questionnaire and the never-say-normal rule.",
+            "resource": "https://www.audiology.org/wp-content/uploads/2021/06/AAA_ChildhoodScreeningGuidelines_2011.pdf",
+            "minutes": 45
+          },
+          {
+            "step": 5,
+            "action": "Read the Ear Scale small study and note how few ears failed (2), so that '100% sensitivity' carries little weight. Practise stating the confidence-interval problem in one sentence.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6462890",
+            "minutes": 30
+          },
+          {
+            "step": 6,
+            "action": "Compare the verified KidzLing source, a Malaysian young-child hearing-screening game prototype, with Sound Scouts (https://apps.apple.com/app/id911637845). Sound Scouts says testing is valid for ages 4+; distinguish clinical eligibility from App Store content rating. Verify current Malaysian availability, languages and clinic referral rather than assuming deployment.",
+            "resource": "https://periodical.uthm.edu.my/index.php/aitcs/article/view/2468",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Pure-tone audiometry",
+            "plainMeaning": "A test where beeps at set pitches and loudness are played and the person signals when they hear them, to find the quietest sound they can hear."
+          },
+          {
+            "term": "Sensitivity",
+            "plainMeaning": "Of children who really have hearing loss, the share the test catches. 75% means about 1 in 4 is missed."
+          },
+          {
+            "term": "Specificity",
+            "plainMeaning": "Of children with normal hearing, the share the test correctly clears. 98.5% means few false alarms."
+          },
+          {
+            "term": "dB HL",
+            "plainMeaning": "Decibels of hearing level, a scale where 0 is average normal hearing; screening usually checks whether a child hears tones at about 20-25 dB HL."
+          },
+          {
+            "term": "Calibration",
+            "plainMeaning": "Checking that a given loudness setting really produces that sound level at the ear. Ordinary phones and earbuds are not calibrated for this."
+          },
+          {
+            "term": "Screening vs diagnosis",
+            "plainMeaning": "Screening is a quick check that flags who needs follow-up; diagnosis is the full clinical test that decides if there is hearing loss and why."
+          },
+          {
+            "term": "Middle-ear disease / otitis media with effusion",
+            "plainMeaning": "Infection or fluid behind the eardrum, a common cause of childhood hearing loss that can come and go and be missed by a single tone test."
+          },
+          {
+            "term": "Tympanometry",
+            "plainMeaning": "A clinic test that measures how well the eardrum moves, used to detect middle-ear fluid."
+          },
+          {
+            "term": "Digits-in-noise",
+            "plainMeaning": "A hearing test where you identify spoken digits against background noise; it is what hearWHO uses, for older users, not young children."
+          },
+          {
+            "term": "Biological calibration",
+            "plainMeaning": "Using a listener's own known-normal hearing as the reference instead of lab equipment; your parent-as-reference step is a version of this."
+          }
+        ],
+        "openQuestions": [
+          "Does a parent-as-reference step actually correct for different phones and headphones, and how large is the remaining error in children? No home-run child data found.",
+          "What sensitivity and specificity would the app achieve at home with uncalibrated earphones? The 75% figure came from calibrated equipment in schools.",
+          "Is Sound Scouts currently available and localised in Malaysia? Its listing says testing is valid for ages 4+, not that a 12+ content rating determines clinical eligibility. Malaysian availability and clinic referral remain unverified.",
+          "Does Malaysia's Medical Device Authority regulate a screening app like this? Not checked.",
+          "What are current Malaysian prevalence and the middle-ear miss rate? Earlier figures came from older studies, partly via secondary summaries I did not verify.",
+          "Which Malaysian clinics take child referrals and will partner on booking, and do they offer tympanometry?",
+          "Citation counts for the hearScreen paper are still unverified against the 10-citation threshold.",
+          "Will Malaysian parents trust and pay for it? No willingness-to-pay data found; the Sound Scouts $10-per-$1 benefit figure is Australian and I did not verify it."
+        ]
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00947-6"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "An off-the-shelf earphone-and-microphone probe with materials costing ~US$10, excluding the phone and clinical service, measures smartphone-driven distortion-product OAEs (2f1−f2) with calibration, noise detection and pass/refer algorithms. Published in Nature Biomedical Engineering 6:1203–1213 (2022).",
+            "evidence": "The verified paper assessed 201 ears, including 74 infant ears under six months. At the optimized study operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1). The reference was otolaryngologist interpretation of clinical history and examination, audiograms, diagnostic ABR and screening evidence, not merely agreement with a commercial OAE device. Probe materials cost ~US$10, excluding the phone and clinical service. DPOAE physiology is established; the paper declares data and code availability.",
+            "source": {
+              "title": "An off-the-shelf otoacoustic-emission probe for hearing screening via a smartphone (PMC full text)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9717525",
+              "note": "Open-access full text of the original paper; describes the probe design and clinical study."
+            }
+          },
+          {
+            "claim": "The paper has independent editorial endorsement and a commercialisation route.",
+            "evidence": "A Nature Biomedical Engineering commentary (Goodman, 'Affordable hearing screening') accompanies it. The University of Washington technology-transfer office lists the technology for licensing. This shows interest but is not independent reproduction.",
+            "source": {
+              "title": "Goodman, Affordable hearing screening, Nat. Biomed. Eng. 6, 1199–1200",
+              "url": "https://www.nature.com/articles/s41551-022-00959-2",
+              "note": "Companion commentary on the paper."
+            }
+          },
+          {
+            "claim": "Malaysia's MOH guideline specifies OAE/AABR newborn screening and targets; these screening methods are not the original study's otolaryngologist-interpreted clinical reference standard.",
+            "evidence": "The verified MOH guideline targets OAE or AABR screening by 1 month of age and coverage ≥95%. These are protocol targets, not measured actual coverage or a count of screened or diagnosed infants; current actual coverage is unknown here.",
+            "source": {
+              "title": "Guidelines for Neonatal Hearing Screening Program (MOH Malaysia)",
+              "url": "https://www.moh.gov.my/moh/resources/Penerbitan/PErkhidmatan%20Pembedahan%20KKM/GUIDELINES_FOR_NEONATAL_HEARING_SCREENING_PROGRAM_-.pdf",
+              "note": "Malaysian national guideline specifying OAE or AABR newborn screening."
+            }
+          },
+          {
+            "claim": "Malaysian hospitals have published OAE newborn screening outcomes, giving a local benchmark.",
+            "evidence": "A tertiary-hospital five-year outcome study of newborn hearing screening in Malaysia exists. I only saw its listing and did not read it in detail.",
+            "source": {
+              "title": "Outcome of a newborn hearing screening program in a tertiary hospital in Malaysia: the first five years",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101720/",
+              "note": "Local programme outcome data, useful as a comparison baseline."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "citations",
+            "detail": "I could not verify a citation count: the search returned none, and the node records 0, meaning unverified. The paper is a Nature Biomedical Engineering article from 2022 with a companion commentary, so it plausibly exceeds the 10-citation bar. I did not confirm this, so I treat it as unverified, not as strong evidence by count.",
+            "severity": "low",
+            "closable": true
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "No independent reproduction was verified. The originating University of Washington study assessed 201 ears, including 74 infant ears under six months, not 201 independent patients. At its optimized operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1). These estimates do not guarantee performance in an independent population; ear-level sampling, operating-point selection and false-refer follow-up burden matter.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "feasibility",
+            "detail": "The device needs a custom 3D-printed probe head with a microphone and earphones plugged into the phone. It is not a phone alone. The parts are cheap and consumer-grade (earphones, electret/MEMS mic), so I judge it to pass the hardware constraint, but it is not something a household owns as-is. Probe-to-ear-canal seal, ear-tip sizing for neonates and ambient noise are real-world risks. The paper's noise handling was tested in clinic settings, not in homes or noisy community clinics.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "conclusion",
+            "detail": "DPOAE assesses outer-hair-cell function and can miss auditory neuropathy or retrocochlear loss; vernix, middle-ear fluid or a blocked canal can cause refers. It remains screening, not diagnosis. The study's reference standard was otolaryngologist interpretation of clinical history and examination, audiograms, diagnostic ABR and screening evidence; the study was not merely a commercial-OAE agreement comparison. Its optimized operating-point estimates need independent validation, and OAE's physiological limitations still apply.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "dataset",
+            "detail": "The paper declares data and code availability. Completeness of the accessible recordings, trial data and design materials, licensing terms, and whether they allow an independent reproducible build and analysis still need checking.",
+            "severity": "low",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "No Malaysian validation. The study was in a US (Seattle) clinic population. The Kenya newborn screening project is planned, with no result I could verify. Malaysian newborns differ in ethnic mix (Malay, Chinese, Indian, indigenous groups) and ear-canal size. Local risk profiles also differ: congenital CMV, consanguinity in some groups, and high rates of otitis media in some communities. None of these is a fatal issue, but device-to-ear fit and the middle-ear-fluid false-refer rate may differ and need local testing.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "The MOH guideline specifies OAE or AABR screening by 1 month, a ≥95% coverage target and a two-stage referral pathway. These are guideline targets, not measured actual coverage; current reach in rural, remote and primary-care settings is unquantified here. A possible use is outreach in Sabah, Sarawak and Orang Asli communities, subject to measuring unmet need. The kit would need to fit the audiology/ENT pathway, and any cost advantage over existing hospital devices needs local procurement and service-cost evidence.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Regulation: a smartphone-based screening probe used on infants would probably be treated as a medical device in Malaysia. Such devices need registration with the Medical Device Authority (MDA) under the Medical Device Act 2012. I did not verify the classification or the route, so this is an inference from general knowledge, not a sourced finding. There is no sourced evidence on whether MOH would accept a non-clinical-grade probe for programme screening. Language is not an issue, since OAE is objective and needs no spoken response. Phone-model compatibility (Android/iOS audio paths) was not assessed for Malaysian market handsets.",
+            "severity": "medium",
+            "closable": true
+          }
+        ],
+        "transfer": "The mechanism, objective OAE with no behavioural or language component, transfers well in principle. Malaysia's MOH guideline specifies OAE/AABR newborn screening, giving a local protocol to evaluate against; this is distinct from the study's otolaryngologist-interpreted clinical reference standard. Nothing in the evidence has been tested in Malaysia. Possible differences are neonatal ear-canal fit, the middle-ear false-refer rate, noisy community or rural settings, Medical Device Authority registration, and fit with the MOH two-stage referral pathway. A plausible value is extending screening to rural, remote and indigenous settings, but current programme reach and unmet need there remain unquantified. I recorded all of these as transfer gaps and did not treat them as disqualifying.",
+        "verdict": "keep",
+        "reason": "The mechanism is established physiology and the probe uses consumer parts, with materials ~US$10 excluding the phone and clinical service. The single originating study assessed 201 ears, including 74 infant ears under six months, against an otolaryngologist-interpreted clinical reference standard using history/examination, audiograms, diagnostic ABR and screening evidence. At the optimized study operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1). Remaining allowed gaps are independent replication, Malaysian validation, citation count unknown at original capture, and completeness/licensing/reproducibility of the declared available data and code. A local pilot needs an appropriate diagnostic reference, not only another OAE device. MOH targets screening by 1 month and ≥95% coverage; these guideline targets do not establish actual coverage or unmet need."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00947-6"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "Kampung Ear Kit (community nurse OAE screening)",
+            "pitch": "A proposed rural-clinic and outreach nurse kit using an earphone-microphone probe with materials about US$10, excluding the nurse's Android phone and clinical service, to screen newborns and infants in settings with limited equipment. Reach and unmet need in Orang Asli settlements and remote Sabah/Sarawak are unquantified here.",
+            "targetUser": "Community health nurses and midwives at village clinics and outreach teams, serving babies born or followed up outside tertiary hospitals.",
+            "form": "Offline-first Android app (Bahasa Malaysia and English) plus a 3D-printed probe that plugs into the phone, giving an automatic pass/refer result and a referral record that fits the MOH two-stage pathway.",
+            "hardware": "The nurse's existing Android smartphone and an off-the-shelf earphone-and-microphone probe with materials roughly US$10, excluding the phone and clinical service. No dedicated clinical OAE device. Malaysian-handset compatibility is unverified. The source study assessed 201 ears, including 74 infant ears under six months, at an optimized operating point; local performance needs validation.",
+            "coreLoop": "At a home visit or village clinic, the nurse picks an ear tip, seats the probe in the baby's ear canal and starts the app. The phone plays the stimulus tones, records the in-canal emission, checks noise and seal, and returns pass or refer. A refer result is logged offline and synced later. The app then books the second-stage re-screen and audiology/ENT referral and reminds the family, aimed at the documented drop-off after a failed screen. It is a screen, not a diagnosis: OAE misses auditory neuropathy and gives false refers from vernix or middle-ear fluid.",
+            "marketData": [
+              {
+                "claim": "Annual newborn cohort in Malaysia (2024), the population the MOH screening benchmark applies to.",
+                "number": "Search-excerpt/unverified: 414,918 live births in 2024, down 9.0% from 455,761 in 2023. Primary text access failed; do not use these to infer cross-year screening coverage.",
+                "source": {
+                  "title": "Live births in Malaysia drop to 414,918 in 2024, says DOSM (Malay Mail)",
+                  "url": "https://www.malaymail.com/news/malaysia/2025/10/16/live-births-in-malaysia-drop-to-414918-in-2024-lowest-in-over-four-decades-says-dosm/194846",
+                  "note": "Reports DOSM Vital Statistics 2025 figures for 2024 live births."
+                }
+              },
+              {
+                "claim": "Size of one underserved group: the Orang Asli population (official estimate). I did not find births-outside-hospital data for Orang Asli, Sabah or Sarawak, so the share of newborns this kit would reach is unquantified.",
+                "number": "227,900 in 2025 (213,461 in 2020); Pahang 82,824 and Perak 58,942 in 2020",
+                "source": {
+                  "title": "Orang Asli population hits 227,900 in 2025, says Stats Dept (The Star)",
+                  "url": "https://www.thestar.com.my/news/nation/2025/10/14/orang-asli-population-hits-227900-in-2025-says-stats-dept",
+                  "note": "Independently verified population figures: Orang Asli 227,900 in 2025 and 213,461 in 2020. The state breakdown is historical 2020, not a newborn cohort or current screening-coverage measure."
+                }
+              },
+              {
+                "claim": "Documented impact gap: in MOH reporting, roughly a third of babies referred from newborn screening did not return for follow-up, and diagnosis came later than the guideline target. Seen via search summary only, not by reading the PDF; a separate MOH report gave different loss-to-follow-up figures (34.1% in 2013, 40% in 2014), so the two do not reconcile. Data are from 2013-2014.",
+                "number": "Search-excerpt/unverified HRHS outcomes: loss to follow-up 34.9% (2013) and 31.7% (2014); mean diagnosis age 5.3 months (2013) and 4.5 months (2014). Primary PDF access failed. Separate verified guideline targets: screen by 1 month, diagnose by 3 months, intervene by 6 months.",
+                "source": {
+                  "title": "Report of HRHS 2013-2014 (MOH Malaysia)",
+                  "url": "https://Moh.gov.my/moh/resources/Penerbitan/PErkhidmatan Pembedahan KKM/REPORT_OF_HRHS_2013-_2014.pdf",
+                  "note": "MOH report returned by search; figures taken from the search summary, not verified in the PDF."
+                }
+              },
+              {
+                "claim": "MOH neonatal screening protocol targets, not measured actual screening coverage or diagnostic yield",
+                "number": "Screen with OAE or AABR by 1 month of age; coverage target ≥95%",
+                "source": {
+                  "title": "Guidelines for Neonatal Hearing Screening Program (MOH Malaysia)",
+                  "url": "https://www.moh.gov.my/moh/resources/Penerbitan/PErkhidmatan%20Pembedahan%20KKM/GUIDELINES_FOR_NEONATAL_HEARING_SCREENING_PROGRAM_-.pdf",
+                  "note": "Verified guideline citation for OAE/AABR protocol, screening by 1 month and coverage ≥95%. These are targets, not measured actual coverage or diagnosed-infant counts."
+                }
+              },
+              {
+                "claim": "Willingness to pay: no verified figure. No private-hospital OAE newborn screen price was found. The likely buyer is MOH or state health departments, not households, and no procurement price was found. Adjacent price anchors only.",
+                "number": "Search-excerpt/unverified: tympanometry from RM100; specialist consultation from RM300. Primary text access failed; these are not OAE or newborn-specific prices.",
+                "source": {
+                  "title": "Tymp test (Pantai Hospitals)",
+                  "url": "https://www.pantai.com.my/ask-a-doctor/tymp-test",
+                  "note": "Adjacent price anchor only."
+                }
+              }
+            ]
+          },
+          {
+            "name": "Tadika Ear Check (preschool teacher-run OAE screening)",
+            "pitch": "A school-year screening day for 4-6 year olds in kindergartens, using the same earphone-microphone probe and a teacher's or visiting nurse's phone, so objective hearing screening needs no child response or spoken language.",
+            "targetUser": "Kindergarten operators and visiting school-health nurses covering KEMAS, Tabika Perpaduan, MOE and private preschools; parents receive the result.",
+            "form": "Phone app with a class-roster workflow: batch screening, per-child pass/refer, parent-readable result in Malay, English, Mandarin and Tamil, and a referral letter. The probe is the shared hardware.",
+            "hardware": "A phone the teacher or nurse already owns plus a probe whose materials cost roughly US$10, excluding the phone and clinical service (one kit per kindergarten or visiting nurse). The clinic study assessed 201 ears, including 74 infant ears under six months. At its optimized study operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1); Malaysian 4-6-year-old classroom performance is unvalidated.",
+            "coreLoop": "A nurse or trained teacher visits the kindergarten and uses a quiet room. Each child sits for about a minute while the probe is placed in the ear and the app returns pass or refer, with noise detection prompting a retry. Refer children get a letter for a second OAE check, then tympanometry and audiology at a clinic. The app tracks the class list so no child is skipped and follow-up status is visible. Because OAE detects cochlear loss only, and middle-ear fluid is common at this age and gives refers, the app should route refers to tympanometry. It complements, not replaces, behavioural audiometry.",
+            "marketData": [
+              {
+                "claim": "Size of the demographic: preschool children aged 4-6 in MOE, KEMAS and JPNIN classes (July 2026 parliamentary reply). Found via search summary, not opened in full. Private tabika are not in this total; an older, undated figure gave 216,212 private registrations, which I could not reconcile.",
+                "number": "Search-excerpt/unverified (2026): 455,446 children in 22,808 classrooms; KEMAS 10,536 kindergartens with 204,412 children; Tabika Perpaduan 1,781 centres with 34,008 children. Primary text access failed.",
+                "source": {
+                  "title": "MOE weighs centralising Malaysia's preschool management as it plans 1,040 new classes by 2027 (Malay Mail)",
+                  "url": "https://www.malaymail.com/news/malaysia/2026/07/07/moe-weighs-centralising-malaysias-preschool-management-as-it-plans-1040-new-classes-by-2027/226687",
+                  "note": "Official preschool counts as reported in the press."
+                }
+              },
+              {
+                "claim": "Access context: preschool attendance is already high among 5-year-olds, giving a regular touchpoint. Enrolment rates are from the Education Ministry via press.",
+                "number": "Search-excerpt/unverified: enrolment for age 5+ from 88.81% (2022) to 90.67% (2023); for age 4+ from 71.54% to 77.95%. Primary text access failed.",
+                "source": {
+                  "title": "Improved universal access to education with enrolment levels up from preschool to secondary, says Education Ministry (The Star)",
+                  "url": "https://www.thestar.com.my/news/nation/2024/11/11/improved-universal-access-to-education-with-enrolment-levels-up-from-preschool-to-secondary-says-education-ministry",
+                  "note": "Enrolment rates reported by the Education Ministry."
+                }
+              },
+              {
+                "claim": "Verified 2019 Penang school-screening outcomes, not current national or preschool prevalence. The study reported no routine school hearing screening then; the current 2026 programme is unknown.",
+                "number": "935 Penang primary-school children in the 2019 study: 5% failed and 1% were untestable. Separate older study: 5.81% of 1,307 children failed audiometric screening in 1991",
+                "source": {
+                  "title": "School age hearing screening: identification of hearing impairments among primary school students in Penang (IJAHS)",
+                  "url": "https://journals.iium.edu.my/ijahs/index.php/IJAHS/article/view/209",
+                  "note": "Independently verified 2019 Penang study: 935 children, 5% failed and 1% untestable, using otoscopy then pure-tone audiometry or DPOAE. These distinct outcomes are not all confirmed hearing loss; the separate 1991 figure is historical."
+                }
+              },
+              {
+                "claim": "Preventable childhood causes and global annual loss from unaddressed hearing loss, not Malaysia market size",
+                "number": "Almost 60% of childhood hearing-loss causes are preventable; nearly 1 trillion International dollars lost annually from unaddressed hearing loss globally (WHO 2021)",
+                "source": {
+                  "title": "WHO World report on hearing, executive summary",
+                  "url": "https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/world-report-on-hearing/wrh-executive-summary2-en.pdf",
+                  "note": "Verified in the WHO 2021 executive-summary PDF. Almost 60% preventable childhood causes and nearly 1 trillion International dollars annually are global figures, not a Malaysian child count, market size or specifically US-dollar total."
+                }
+              },
+              {
+                "claim": "Willingness to pay: no verified figure for a preschool screening fee in Malaysia. Listing price only, not a school-screening fee. Likely buyers are KEMAS, MOE or private kindergarten chains; no procurement price was found.",
+                "number": "Search-excerpt/unverified: general hearing tests from RM120 (WhatClinic listing). Primary text access failed; not a verified preschool screening fee.",
+                "source": {
+                  "title": "Hearing test clinics in Malaysia (WhatClinic)",
+                  "url": "https://www.whatclinic.com/ear-nose-throat/malaysia/hearing-test",
+                  "note": "Adjacent price anchor only."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00947-6"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Kampung Ear Kit (community nurse OAE screening)"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "hearOAE (University of Pretoria smartphone OAE device)",
+            "url": "https://repository.up.ac.za/items/03cf1f6b-2915-4e5a-b46d-e01d852ce6c9",
+            "readiness": "prototype",
+            "markets": "Research validation in South Africa only (comparison against Otodynamics ILO V6; concordance 89.7% DPOAE, 85.0% TEOAE per the search summary). No commercial availability found.",
+            "presentInTargetLocale": false,
+            "notes": "Closest direct competitor in mechanism. Academic study; I found no sign of sale, Malaysian regulatory registration or BM interface."
+          },
+          {
+            "name": "UW / Seattle Children's earphone-probe OAE (Chan et al., the source paper)",
+            "url": "https://www.healio.com/news/pediatrics/20250220/smartphonebased-device-screens-infants-for-hearing-loss",
+            "readiness": "prototype",
+            "markets": "Seattle clinical research only. A Feb 2025 report says the lead investigator hoped it would become commercially available, so it was not on the market then. I did not check for later launches.",
+            "presentInTargetLocale": false,
+            "notes": "Same source technology, not independent replication. The verified 2022 paper assessed 201 ears, including 74 infant ears under six months, against otolaryngologist interpretation of history/examination, audiograms, diagnostic ABR and screening evidence. At the optimized operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1). A separate 2025 Pediatrics infant study (PMID 39909065, https://pubmed.ncbi.nlm.nih.gov/39909065/) included 76 infants under six months: sensitivity 100%, specificity 88% and referral rate 24%, versus commercial-device specificity 85% and referral rate 26%. The public Healio report dated 21 February 2025 confirms these figures, not the earlier unsupported thesis values. This is later work from the same team, not independent replication."
+          },
+          {
+            "name": "hearScreen (HearX Group / University of Pretoria)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26372265/",
+            "readiness": "shipping",
+            "markets": "Validated in 1,070 South African schoolchildren (sensitivity 75%, specificity 98.5%) and historically used by community health workers. Current pricing and availability are unverified after failed listing/pricing access; no Malaysian deployment was verified.",
+            "presentInTargetLocale": false,
+            "notes": "Behavioural pure-tone screening for children old enough to respond (about 3 years and up). It cannot screen newborns or infants, so it is adjacent, not a direct competitor. In one preschool study only 39.4% of referred children attended follow-up, which supports a follow-up-tracking feature."
+          },
+          {
+            "name": "Thai tablet-based preschool hearing screening (speech recognition)",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6231828/",
+            "readiness": "research-only",
+            "markets": "Thailand, an academic design-and-validation study with 122 children aged 4-5. Sensitivity about 77%, specificity about 96%.",
+            "presentInTargetLocale": false,
+            "notes": "Nearby regional prototype. Behavioural, preschool age, not newborn OAE."
+          },
+          {
+            "name": "Handheld clinical OAE screeners (Interacoustics OtoRead, Natus/Madsen AccuScreen, Maico easyScreen, Otodynamics Otocheck)",
+            "url": "https://interacoustics.com/oae/otoread",
+            "readiness": "mature",
+            "markets": "Global. The search showed no named Malaysian distributor, and I did not confirm whether any is available there, though MOH guidelines say OAE or AABR is used in hospital programmes.",
+            "presentInTargetLocale": true,
+            "notes": "The real incumbent. Commercial OAE and ABR devices cost thousands of dollars each, so village clinics are unlikely to own them. Dedicated clinical hardware does not meet this project's consumer-hardware constraint, so it is the benchmark, not a like-for-like competitor. It is an incumbent screening-device comparator in the MOH pathway, not the original study's clinical reference standard."
+          },
+          {
+            "name": "Low-cost handheld OAE screeners from Indian and Chinese suppliers (e.g. Medilife listing, Made-in-China listings)",
+            "url": "https://www.tradeindia.com/products/oae-screener-portable-hearing-screening-system-for-newborns-and-infants-3922445.html",
+            "readiness": "shipping",
+            "markets": "Sold through B2B marketplaces. I did not verify Malaysian availability, MDA registration or pricing.",
+            "presentInTargetLocale": false,
+            "notes": "Cheaper dedicated devices that could undercut the kit on price for procurement. They are separate hardware, not a phone app, and I did not check their quality or registration status."
+          }
+        ],
+        "localizationOpportunity": "I found no smartphone-based newborn OAE product that is actually sold in Malaysia. The direct matches (hearOAE from Pretoria and the UW probe) are research prototypes in South Africa and the US. hearScreen is historically marketed but current pricing and availability are unverified; it is behavioural and cannot screen infants. I found no Bahasa Malaysia interface, no MDA registration and no tie-in to the Malaysian MOH two-stage pathway for any of them. Mature clinical OAE devices do exist in Malaysian hospitals but cost thousands of dollars each and are hospital-based. The opportunity is therefore a Malaysia-specific, offline BM/English, community-nurse workflow with referral tracking for Orang Asli and Sabah/Sarawak settings. Caveats: I did not search the MDA register or MOH procurement records, so I cannot rule out a local clinical-device distributor targeting community clinics, and the cheaper Indian and Chinese handheld devices are a real price alternative.",
+        "featureSuggestions": [
+          "Referral loop-closing: booking re-screen and audiology/ENT visits with reminders. The hearScreen preschool study reported 39.4% follow-up attendance. Historical MOH HRHS 2013-2014 rates suggesting roughly a third lost to follow-up remain search-excerpt/unverified after failed primary access. Neither establishes current Malaysian return rates, and competitor reminder features are unverified.",
+          "Offline-first operation with deferred sync, for settlements without reliable connectivity.",
+          "Bahasa Malaysia and English interface, and local indigenous-community outreach materials such as pictorial parent explainers.",
+          "Mapping the result to the MOH two-stage protocol and exporting a record that fits the national programme's forms.",
+          "Real-time noise and probe-seal quality checks with plain guidance to the nurse, aimed at noisy home and village-clinic settings.",
+          "Handset compatibility testing and a calibrated, tested list of Malaysian-market Android phones, since audio paths differ between handsets.",
+          "Pairing a pass/refer OAE result with a risk-factor checklist (such as family history, CMV, NICU stay), because OAE misses auditory neuropathy.",
+          "MDA registration pathway and local validation against MOH OAE/AABR devices, which no competitor has done."
+        ],
+        "verdict": "keep",
+        "reason": "No shipping product combines smartphone OAE, newborn screening and Malaysian availability. The nearest direct matches are research prototypes (UW and Pretoria). hearScreen is historically marketed, but current pricing and availability are unverified; its behavioural mechanism cannot screen infants. Mature clinical OAE devices exist but are expensive hospital hardware that this idea deliberately sidesteps. Open caveats: cheap dedicated OAE handhelds from Indian and Chinese suppliers, the UW device possibly being licensed later, and the lack of MDA and procurement checks. I did not verify citation counts or Malaysian distributors."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00947-6"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Kampung Ear Kit (community nurse OAE screening)"
+        }
+      ],
+      "result": {
+        "laymanSummary": "A healthy inner ear emits a faint sound after stimulation, which an ear-canal microphone can measure without a baby's spoken response. Researchers built a smartphone probe with materials about US$10, excluding the phone and clinical service. Their study assessed 201 ears, including 74 infant ears under six months; at the optimized study operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1) against an otolaryngologist-interpreted clinical reference. This proposed Malay/English rural-nurse kit would give pass/refer results and track follow-up. Historical MOH 2013-2014 loss-to-follow-up rates were seen only in search excerpts and remain unverified; current actual coverage and rural equipment access are unknown.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read a plain-language explanation of how newborn hearing screening works, what a 'refer' result means, and why it is not a diagnosis.",
+            "resource": "https://www.babyhearing.org/newborn-hearing-screening-tests",
+            "minutes": 15
+          },
+          {
+            "step": 2,
+            "action": "Read the authors' own 'Behind the Paper' post on the earphone OAE probe: why they built it, how it works, and what they hoped for. Then skim the Nature Biomedical Engineering News & Views commentary (Goodman) for an outside view. The commentary may be paywalled.",
+            "resource": "https://communities.springernature.com/posts/otoacoustic-emission-testing-with-earphones",
+            "minutes": 30
+          },
+          {
+            "step": 3,
+            "action": "Read the open-access source paper: 201 ears, including 74 infant ears under six months, not patient counts. The reference standard was otolaryngologist interpretation of clinical history/examination, audiograms, diagnostic ABR and screening evidence. Examine the optimized operating point: sensitivity 100% (95% CI 94.7–100), specificity 88.9% (95% CI 82.5–93.1), plus noise/seal algorithms. Inspect the declared data/code availability for completeness, licensing and reproducibility; do not substitute unverified later-study excerpts for these results.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9717525",
+            "minutes": 90
+          },
+          {
+            "step": 4,
+            "action": "Read the Malaysian MOH Guidelines for Neonatal Hearing Screening Program: the two-stage protocol, the 1-3-6 month targets, referral pathways and the forms. Your app's output must map onto these.",
+            "resource": "https://www.moh.gov.my/moh/resources/Penerbitan/PErkhidmatan%20Pembedahan%20KKM/GUIDELINES_FOR_NEWBORN_HEARING_SCREENING_PROGRAM_-.pdf (this link is the guideline PDF as given in the project data, with a possible filename difference. Use the exact URL given in the market data: https://www.moh.gov.my/moh/resources/Penerbitan/PErkhidmatan%20Pembedahan%20KKM/GUIDELINES_FOR_NEONATAL_HEARING_SCREENING_PROGRAM_-.pdf)",
+            "minutes": 45
+          },
+          {
+            "step": 5,
+            "action": "Read the MOH HRHS 2013-2014 report section on loss to follow-up and age at diagnosis, and check the 34.9% and 31.7% figures yourself, since they were only seen in a search summary. Then check the reconciliation issue with the other MOH report (34.1% and 40%).",
+            "resource": "https://Moh.gov.my/moh/resources/Penerbitan/PErkhidmatan Pembedahan KKM/REPORT_OF_HRHS_2013-_2014.pdf",
+            "minutes": 40
+          },
+          {
+            "step": 6,
+            "action": "Learn how Malaysian medical device registration works through the MDA: the registration requirement under Act 737, the MeDC@St online system, the conformity assessment body, and the product classification guideline. Decide whether a pilot study could run before registration, and what the classification of this kit would be.",
+            "resource": "https://www.tuvsud.com/en-us/industries/healthcare-and-medical-devices/medical-devices-and-ivd/medical-device-market-approval-and-certification/registration-requirements-for-medical-devices-in-malaysia",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Otoacoustic emission (OAE)",
+            "plainMeaning": "A very faint sound a healthy inner ear produces by itself after hearing a sound. If the echo is present the ear is probably working. If it is absent, something may be wrong, but not necessarily hearing loss."
+          },
+          {
+            "term": "Distortion-product OAE (DPOAE)",
+            "plainMeaning": "The type of echo this probe measures. Two tones of different pitch are played together and the ear produces a third tone at a predictable pitch (2f1 minus f2), which the microphone looks for."
+          },
+          {
+            "term": "Cochlea and outer hair cells",
+            "plainMeaning": "The cochlea is the snail-shaped inner-ear organ that turns sound into nerve signals. The outer hair cells in it are what make the echo."
+          },
+          {
+            "term": "Screening vs diagnosis",
+            "plainMeaning": "A screen only sorts babies into 'probably fine' and 'needs a closer look'. A diagnosis is the follow-up with specialist tests that confirms or rules out hearing loss."
+          },
+          {
+            "term": "Pass / refer",
+            "plainMeaning": "The two possible results. 'Refer' means send for a second test. It does not mean the baby is deaf."
+          },
+          {
+            "term": "Sensitivity and specificity",
+            "plainMeaning": "Sensitivity is the share of babies who really have hearing loss that the test catches. Specificity is the share of healthy babies it correctly passes. Low specificity means many false refers and extra follow-up burden."
+          },
+          {
+            "term": "False refer",
+            "plainMeaning": "A hearing baby who fails the screen, often because of vernix (the waxy coating on newborns), fluid in the middle ear, noise, or a poor probe seal."
+          },
+          {
+            "term": "Auditory neuropathy",
+            "plainMeaning": "A type of hearing problem in the nerve pathway that OAE cannot detect, because the inner-ear echo is normal. This is why OAE alone misses some cases."
+          },
+          {
+            "term": "AABR",
+            "plainMeaning": "Automated auditory brainstem response: a screening test that reads the brain's electrical response to clicks. It is the other method in the MOH guideline and needs dedicated equipment."
+          },
+          {
+            "term": "1-3-6 targets",
+            "plainMeaning": "The guideline goals: screen by 1 month, diagnose by 3 months, start help by 6 months."
+          },
+          {
+            "term": "Loss to follow-up",
+            "plainMeaning": "Babies who fail the first screen and never come back for the second test or specialist visit. This is the weak point the app's referral tracking targets."
+          },
+          {
+            "term": "MDA / Medical Device Act 2012",
+            "plainMeaning": "The Malaysian regulator and law. A medical device must be registered before it is sold or placed on the market. How this kit would be classified has not been verified."
+          },
+          {
+            "term": "Reference standard",
+            "plainMeaning": "The clinical evidence used to judge the new screen. Here an otolaryngologist interpreted history/examination, audiograms, diagnostic ABR and screening evidence; commercial-OAE agreement was not the sole reference."
+          }
+        ],
+        "openQuestions": [
+          "Does the probe keep its accuracy on Malaysian newborns, including ear-canal fit and the false-refer rate from fluid or vernix? No Malaysian data exists yet, and the Kenya project's results were not found.",
+          "How well will the optimized study operating point transfer to an independent newborn cohort? The original 201-ear study, including 74 infant ears under six months, used otolaryngologist interpretation of history/examination, audiograms, diagnostic ABR and screening evidence. Sensitivity was 100% (95% CI 94.7–100), specificity 88.9% (95% CI 82.5–93.1); these are not guarantees for a new population.",
+          "Does it work in noisy villages, homes and settlements, with a nurse and a restless baby? The paper's testing was in clinics.",
+          "Which Malaysian-market Android phones have audio paths that work with the probe? Not tested.",
+          "How many babies would this actually reach? No verified data was found on births outside hospital for Orang Asli, Sabah or Sarawak. MOH targets screening by 1 month and coverage ≥95%, but this guideline citation is not measured actual coverage. Historical MOH 2013-2014 loss-to-follow-up figures remain search-excerpt/unverified; current reach needs measurement.",
+          "How would the MDA classify this kit and what route would apply? Does MOH accept a non-clinical-grade probe for programme screening? Unverified.",
+          "Who would pay? No procurement price or buyer was found. MOH or state health departments are the likely buyer, and cheap dedicated OAE handhelds from Indian and Chinese suppliers may undercut the kit.",
+          "Is the citation count for the Chan et al. paper at least 10? Not verified. Is the UW technology licensed or about to be commercialised? Last confirmed as not on the market in Feb 2025.",
+          "Will the app's referral reminders actually improve return rates? The evidence for the problem is documented, but no evidence was found that reminders solve it in this setting.",
+          "The paper declares data and code availability. Are the supplied recordings, trial data, code and design materials complete, appropriately licensed and sufficient for an independently reproducible build and analysis?"
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00947-6"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Tadika Ear Check (preschool teacher-run OAE screening)"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Chan et al. smartphone OAE probe (University of Washington / Seattle Children's)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9717525",
+            "readiness": "prototype",
+            "markets": "Research only (US clinics; Kenya testing reported by Healio). No regulatory-cleared product for sale found.",
+            "presentInTargetLocale": false,
+            "notes": "This is the idea's own source technology, not a rival. The verified 2022 paper assessed 201 ears, including 74 infant ears under six months. Its otolaryngologist-interpreted reference used history/examination, audiograms, diagnostic ABR and screening evidence. At the optimized study operating point, sensitivity was 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1). Probe materials were ~US$10 excluding the phone and clinical service; data/code availability is declared, but completeness, licensing and reproducibility need checking. The public Healio report dated 21 February 2025 covers a separate 76-infant Pediatrics study (PMID 39909065): sensitivity 100%, specificity 88% and referral 24%, versus commercial-device specificity 85% and referral 26%. It is later work from the same team, not independent replication or preschool validation: https://www.healio.com/news/pediatrics/20250220/smartphonebased-device-screens-infants-for-hearing-loss ."
+          },
+          {
+            "name": "hearOAE (smartphone OAE, University of Pretoria)",
+            "url": "https://repository.up.ac.za/items/03cf1f6b-2915-4e5a-b46d-e01d852ce6c9",
+            "readiness": "prototype",
+            "markets": "South Africa (research). No Malaysian availability found.",
+            "presentInTargetLocale": false,
+            "notes": "2024 neonatal comparative study of 176 infants against the Otodynamics ILO V6, reporting 89.7% DPOAE and 85.0% TEOAE concordance. These are inter-device agreement rates, not diagnostic sensitivity or specificity. Price, commercial launch and Malaysian availability remain unverified; it is not validated as a preschool product."
+          },
+          {
+            "name": "hearScreen (University of Pretoria / hearX)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26372265/",
+            "readiness": "shipping",
+            "markets": "Historically marketed in South Africa and elsewhere, with school-age validation and a community-worker preschool feasibility study. Current pricing and availability are unverified after failed listing/pricing access; no Malaysian deployment was verified.",
+            "presentInTargetLocale": false,
+            "notes": "This is a behavioural tone-based smartphone screening app, not OAE. It needs the child to respond, which is harder at ages 4-6, and it covers a different mechanism. Of the search results, I read only the summaries. Preschool feasibility: https://pmc.ncbi.nlm.nih.gov/articles/PMC5954481 . I could not verify current pricing, app-store listings or any Malaysian distribution."
+          },
+          {
+            "name": "PASS-Pro (Thailand preschool app-based screening)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37962900/",
+            "readiness": "prototype",
+            "markets": "Thailand (study). Not confirmed available in Malaysia.",
+            "presentInTargetLocale": false,
+            "notes": "Thai 2023 diagnostic study of 44 children aged 4-5 using spoken words, picture selection and three headphone types, including generic earmuff headphones. Sensitivity was 50% for mild hearing loss and 100% for moderate loss; specificity exceeded 88% and 92%, respectively. It requires behavioural responses, not pure-tone detection or OAE. Current distribution and Malaysian availability are unconfirmed."
+          },
+          {
+            "name": "Malaysian MOH newborn (UNHS) and school health programmes",
+            "url": "https://www.malaymail.com/news/malaysia/2024/05/18/health-minister-more-than-900-infants-diagnosed-with-hearing-problems-nationwide-in-2023/135190",
+            "readiness": "mature",
+            "markets": "Malaysia's hospital-based UNHS pathway; the cited press claim of 61 government hospitals remains unverified because direct article access failed",
+            "presentInTargetLocale": true,
+            "notes": "This is the incumbent pathway, not a product competitor. It covers newborns with OAE or AABR in hospitals. My searches found no KKM hearing screening programme for tabika or preschool children. That is an unverified absence, not a confirmed one. World Hearing Day 2026 in Malaysia was themed 'From Communities to Classrooms', with free screening offered at the event, which suggests institutional interest. Source: https://worldhearingday.org/all-activity-by-regions/entry/14514 . A private programme, KPJ Sound of Hope, reaches secondary schools only: https://www.malaysiakini.com/announcement/887539-kpj-healthcare-brings-the-sound-of-hope-to-schools-helping-young-malaysians-protect-their-hearing"
+          }
+        ],
+        "localizationOpportunity": "No product I found delivers class-roster, teacher- or nurse-run OAE screening for 4-6 year olds in Malaysia. The nearest products are research prototypes (smartphone OAE) or behavioural-response apps (hearScreen, PASS-Pro) that need a child's response and have no Malay, Mandarin or Tamil parent letters or Malaysian referral routing, and none are confirmed as sold in Malaysia. I also found no KKM or MOE preschool hearing screening programme, though my searches were limited and I could not rule one out. A Malaysian re-implementation would add four-language results, tabika roster workflows and referral to tympanometry and audiology. It would also need Medical Device Authority registration, which I did not verify.",
+        "featureSuggestions": [
+          "Class-roster batch workflow that tracks every child and the follow-up status of each refer. A community smartphone preschool programme had only 39.4% follow-up attendance, so closing the loop is the main gap (PMC5954481).",
+          "Automatic routing of refers to tympanometry or a second OAE check, because middle-ear fluid at ages 4-6 causes false refers and OAE alone cannot separate it from cochlear loss.",
+          "Live ambient-noise scoring that tells the teacher when the room is too noisy, to deal with classroom conditions that no OAE product has been validated for.",
+          "Parent-readable results and referral letters in Malay, English, Mandarin and Tamil, which no existing product offers for Malaysia.",
+          "Aggregate dashboards for KEMAS, MOE and private chains showing coverage and refer rates, and a link to the Malaysian programme pathway.",
+          "A local validation dataset covering 4-6 year olds, against tympanometry and audiometry as a reference, since the probe's performance in this age group is untested."
+        ],
+        "verdict": "keep",
+        "reason": "No currently shipping OAE preschool product was verified in Malaysia; this is not proof of absence. Smartphone OAE work was research-stage in the sources checked. hearScreen is historically marketed and PASS-Pro is a behavioural study, but current Malaysian availability is unverified; hearScreen's listing/pricing access failed. The original OAE study assessed 201 ears, including 74 infant ears under six months, with optimized sensitivity 100% (95% CI 94.7–100) and specificity 88.9% (95% CI 82.5–93.1) against an otolaryngologist-interpreted clinical reference. Remaining allowed gaps are Malaysian preschool/classroom validation, independent operating-point performance, current procurement/service pricing and MDA registration. Declared data/code availability still needs completeness, licensing and reproducibility checks."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Earphone-and-phone otoacoustic emission hearing screening probe",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00947-6"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Tadika Ear Check (preschool teacher-run OAE screening)"
+        }
+      ],
+      "result": {
+        "laymanSummary": "Some children have hearing loss that nobody notices until it hurts their speech and schooling, and the usual tests ask a young child to raise a hand when they hear a beep, which is unreliable at ages 4 to 6. This idea uses a cheap earphone-and-microphone probe plugged into a phone: it plays soft sounds into the ear and listens for the faint echo a healthy inner ear sends back, so the child only has to sit still for about a minute. A nurse or trained teacher would screen a whole kindergarten class this way, and children who fail get a letter in their parents' language and are sent for a follow-up ear test.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the verified WHO 2021 World report on hearing executive summary: almost 60% of childhood hearing-loss causes are preventable, and unaddressed hearing loss causes nearly 1 trillion International dollars in annual global losses. These are not a Malaysian market estimate or specifically US-dollar costs. Keep the separate historical WHO 2016 nearly 32 million child figure distinct.",
+            "resource": "https://cdn.who.int/media/docs/default-source/documents/health-topics/deafness-and-hearing-loss/world-report-on-hearing/wrh-executive-summary2-en.pdf",
+            "minutes": 25
+          },
+          {
+            "step": 2,
+            "action": "Read the Nature Biomedical Engineering companion commentary (Goodman, 'Affordable hearing screening'). It is a short, readable explanation of what the probe does and why it matters. Then note what it says about limits.",
+            "resource": "https://www.nature.com/articles/s41551-022-00959-2",
+            "minutes": 15
+          },
+          {
+            "step": 3,
+            "action": "Read Chan et al. 2022: 201 ears, including 74 infant ears under six months, not patient denominators. The reference was otolaryngologist interpretation of history/examination, audiograms, diagnostic ABR and screening evidence, not merely another OAE device. Examine the optimized operating point: sensitivity 100% (95% CI 94.7–100), specificity 88.9% (95% CI 82.5–93.1), and noise handling. Probe materials were ~US$10 excluding the phone and clinical service. Check completeness, licensing and reproducibility of the declared available data/code.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9717525",
+            "minutes": 60
+          },
+          {
+            "step": 4,
+            "action": "Read the preschool feasibility study of a smartphone hearing screen run by community health workers. It is the closest model for your workflow, including the low follow-up attendance (39.4%, as reported in the earlier stage; confirm it in the paper). Note the referral loop problems you will have to design for.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5954481",
+            "minutes": 30
+          },
+          {
+            "step": 5,
+            "action": "Read the Thai PASS-Pro preschool app study as the closest regional comparison, and compare its behavioural approach with OAE for 4-6 year olds.",
+            "resource": "https://pubmed.ncbi.nlm.nih.gov/37962900/",
+            "minutes": 25
+          },
+          {
+            "step": 6,
+            "action": "Read the Malaysian context: the MOH neonatal hearing screening guideline (two-stage OAE/AABR pathway you must plug into), and the Malay Mail preschool counts article for market size. Then write a one-page defence of the idea listing what is proven, what is untested for ages 4-6 and noisy classrooms, and what the pilot would measure.",
+            "resource": "https://www.moh.gov.my/moh/resources/Penerbitan/PErkhidmatan%20Pembedahan%20KKM/GUIDELINES_FOR_NEONATAL_HEARING_SCREENING_PROGRAM_-.pdf",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Otoacoustic emissions (OAE)",
+            "plainMeaning": "Faint sounds a healthy inner ear produces in response to a sound. If they are missing, the inner ear may not be working properly."
+          },
+          {
+            "term": "Distortion-product OAE (DPOAE)",
+            "plainMeaning": "The type of OAE the probe measures: two tones are played and the ear creates a third, predictable tone, which the microphone looks for."
+          },
+          {
+            "term": "Pass / refer",
+            "plainMeaning": "Screening outcomes. Pass means an emission was detected. Refer means it was not, so the child needs a further test. Refer is not a diagnosis."
+          },
+          {
+            "term": "Sensitivity",
+            "plainMeaning": "Of children who truly have hearing loss, the share the test catches."
+          },
+          {
+            "term": "Specificity",
+            "plainMeaning": "Of children with normal hearing, the share the test correctly passes. Low specificity means many false refers and more follow-up work."
+          },
+          {
+            "term": "False refer",
+            "plainMeaning": "A child with normal hearing who fails the screen, often because of middle-ear fluid, a blocked canal, a poor seal or room noise."
+          },
+          {
+            "term": "Middle-ear fluid (otitis media with effusion)",
+            "plainMeaning": "Fluid behind the eardrum, common in young children. It blocks OAE and causes refers, and it is not inner-ear hearing loss."
+          },
+          {
+            "term": "Tympanometry",
+            "plainMeaning": "A quick test of how well the eardrum and middle ear move. It is used to tell middle-ear fluid apart from inner-ear problems."
+          },
+          {
+            "term": "Auditory neuropathy",
+            "plainMeaning": "A hearing problem in the nerve pathway after the inner ear. OAE screening can miss it because the inner ear still emits normally."
+          },
+          {
+            "term": "Behavioural audiometry",
+            "plainMeaning": "Hearing tests where the child responds, for example by raising a hand at a beep. It is harder for young children."
+          },
+          {
+            "term": "Reference standard",
+            "plainMeaning": "The trusted test a new test is compared against. The quality of that comparison determines how far to trust the reported accuracy."
+          },
+          {
+            "term": "Medical Device Authority (MDA)",
+            "plainMeaning": "Malaysia's regulator for medical devices. Whether and how this probe must be registered is unverified here."
+          }
+        ],
+        "openQuestions": [
+          "Citation count: the paper's count is unverified (recorded as 0, meaning unknown). I did not look it up, so check Google Scholar or Semantic Scholar before claiming it meets the 10-citation bar.",
+          "The WHO 2021 executive-summary figures, original OAE paper, MOH guideline targets and 2019 Penang outcomes were verified. Preschool/classroom counts, connectivity, live births, HRHS rates, NSW benefit ratio and clinic pricing remain search-excerpt/unverified where primary text access failed. Verify those texts before relying on them; failed access is not proof a source is nonexistent.",
+          "How should a Malaysian preschool pilot apply an appropriate clinical reference standard? The 2022 paper used otolaryngologist interpretation of history/examination, audiograms, diagnostic ABR and screening evidence, not merely commercial-OAE agreement. Its optimized study operating point needs independent validation.",
+          "How well does the probe work in 4-6 year olds? It was validated in a clinic population that included babies, and ear canal size and cooperation differ at this age.",
+          "How well does it work in noisy classrooms? No OAE product has been validated there, and it is unknown how many children would need retries or fail from noise.",
+          "What false-refer rate will an independent Malaysian preschool pilot achieve? The original 201-ear study's optimized operating point gave specificity 88.9% (95% CI 82.5–93.1) and sensitivity 100% (95% CI 94.7–100), including 74 infant ears under six months. Those figures do not establish preschool performance, and unverified later-report excerpts are not interchangeable estimates.",
+          "Do follow-up loops work in Malaysia? Only about 39.4% attended follow-up in the South African preschool programme (as reported earlier, not confirmed here). Malaysian referral capacity for tympanometry and audiology for children is unknown.",
+          "Is there an existing KKM or MOE preschool hearing screening programme? Earlier searches found none, but this absence is unverified.",
+          "Who pays, and how much? No procurement price or willingness-to-pay figure was verified for KEMAS, MOE or private kindergarten chains. The RM120 clinic price is search-excerpt/unverified after failed primary access, not a preschool screening fee.",
+          "Does the probe need MDA registration, and which class? The classification is unverified. The paper declares data and code availability; completeness of data, code and design materials, licensing and independent reproducibility still need checking, as does performance across Malaysian phone models."
+        ]
+      }
+    }
+  ]
+}

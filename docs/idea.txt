@@ -1,0 +1,92 @@
+NUT (Navigate, Understand, Transform) - Turns global research into local products you can explain, fix, and defend.
+
+problem:
+AI research tools are built for researchers: they help you find what to study next, not what to build. The few AI tools aimed at builders have two blind spots. They eliminate ideas that already exist elsewhere, even when its missing for your country, language, or community. And they hand you a finished prototype without helping you understand the research behind it, so you can’t adapt, fix, or defend what you’ve built.
+
+NUT does the exploring and validation for you, surfaces globally proven ideas that haven’t been implemented locally, and teaches you the core research before you build, so the solution is truly yours.
+
+impact:
+66.0% youth graduate underemployment (260,100 graduates)
+Why it matters: These are exactly NUT’s users: final-year students about to graduate. Two in three graduates their age end up in jobs below their qualifications, so a degree alone isn’t enough to show what they can do.
+How NUT helps: Every student already has to complete an FYP. NUT turns it into evidence of high-level skill: a project grounded in real research, validated for a Malaysian gap, and defended under questioning. The student graduates with something concrete to show employers, not just a transcript.
+Sources: DOSM, Graduates Statistics 2024 (press release PDF) for the 66.0% rate; The Sun, minister’s parliamentary reply for the 260,100 figure
+
+45% of employers cite lack of practical experience or ability to apply skills
+Why it matters: This is the specific skill gap behind item 1. Employers aren’t saying graduates know too little. They’re saying graduates can’t apply what they know, which is the gap NUT is built around.
+How NUT helps: NUT takes students from research to product. They learn the theory (Educate), test it against real-world constraints (Break, Compare), and apply it to a local problem (Build). Defend Mode then makes them prove they can explain and adapt what they built, which is the “ability to apply” employers are looking for.
+Source: New Straits Times, “Nearly seven in 10 Malaysian employers struggle to find AI-ready graduates” (Oct 2026)
+
+Under 10% of university R&D reaches the market
+
+Why it matters: Malaysia produces research but rarely turns it into products. NUT’s core idea is the reverse direction: start from proven research and ask what can be built from it, and for whom.
+How NUT helps: NUT teaches research-to-product thinking at the student level, before habits form. Its Mock and Compare steps (market data, competitors, local demand) build the product sense researchers often lack. The gaps_allowed feature can also point local researchers to unsolved problems with real demand. Frame this as building a future pipeline, not as fixing university commercialisation directly.
+Sources: MOSTI press release, BioInnovation Launchpad 2025 (PDF), citing the 2025 UPM study; optionally Borneo Post (2015) for the “54 of 487 projects” absolute figure
+
+
+55th of 139 economies for research talent in businesses
+
+Why it matters: Item 3 shows research isn’t becoming products. This shows one reason why: people who understand research and people who build products rarely overlap, because research talent stays in academia.
+How NUT helps: NUT produces graduates who can read a paper and build a product from it, the hybrid profile businesses lack. Each student who learns to bridge research and building is one more person carrying research skills into industry.
+Source: WIPO, Global Innovation Index 2025 – Malaysia profile (PDF)
+
+
+how it works: provide the tool with a topic with a few paramaters such as localization (a parameter that treats existing tools but implemented locally in local demographic as an innovation rather than a competitor), language (language of research papers allowed to search for. defaults to english), gaps_allowed (allow solutions with clear gaps, as the result of this solution may also incentivize research on that gap, creating a positive feedback loop), good_hardware_only (only include solutions which use consumer hardware like pc, mobile, web browser, fitbit etc), init_branch (initial search space), product_branch (implementation search space), citation_count (filter by quality of papers). All information can also be displayed as an information tree/graph for more intuitive access
+
+search -
+based on the parameters, the AI tool will search the internet on recent publications on the topic. 
+
+dedup - 
+the AI will eliminate duplicate items, and will iterate back to the search step to fulfill init_branch different results
+
+break - 
+for each result, the AI will then spawn a subagent that will focus on supporting the idea and identifying the gaps such as lack of a convincing conclusion like number of citations, reproducablity, infeasability (based on parameters), lack of datasets and so on. All supporting elements and the gaps will be stored.
+
+mock - 
+plan several (depends on parameter) implementations of the idea so that it is a product. Find market data with sources to support this implementation such as numbers of demographic, impact research and so on
+
+compare - 
+for each implementation branch above, the AI tool will search for a commercial product and check its readyness. If there are already existing products, it will be recorded as a competitor. Suggest certain features this competitor may not have that can make the idea better. The localization parameter comes into play here
+
+educate - 
+For each uneliminated branch, collect all information and summarize the idea into a 3 sentence layman summary and a simple, non complicated < 6 step research plan to understand the paper to the user on top of the supporting information (gaps, competitors, feature suggestions etc). The user takes over here by doing their own research and selecting which idea to build.
+Before moving on to the next step, the users have to defend their selected idea with a timed subjective quiz scored against a rubric from the tree and lecturers comments. the questiosn are regenerated and everytime by AI. lecturers can review the grades as well.
+
+build - 
+The user selects an idea to build, and the agent will build a prototype, pitch deck as well as documentation report for the idea
+
+
+
+features:
+simple user management
+login with AI agents oauth (claude and codex)
+new project
+	- topic input
+	- parameter tuning
+	- model selection
+projects page
+	- tree view with action buttons (re-search, break, mock)
+	- share tree button and a view only mode, where viewers can comment 
+	- chat (for each educate node with the project progress as context)
+	- files (for building)
+
+
+
+
+roadmap:
+- set up nextjs project and any required services
+- build a frontend with minimal UI with placeholder action buttons and operational flow . no adidtional styling needed but it should be structured
+- build the backend 
+
+limitations: high token cost (~9USD per search operation)
+Models: Claude code 
+
+
+
+
+
+
+
+
+
+
+

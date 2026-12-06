@@ -116,4 +116,3 @@ disqualification; it is part of why the thing is worth building.
 
 User management and Claude/Codex OAuth are deferred — routes assume a single local
 user. Deployment is out of scope while auth comes from the local keychain.
-# nut

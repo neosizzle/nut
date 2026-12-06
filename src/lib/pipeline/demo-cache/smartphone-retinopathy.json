@@ -1,0 +1,1880 @@
+{
+  "version": 1,
+  "sampleKey": "smartphone-retinopathy",
+  "topic": "detecting diabetic retinopathy from smartphone photos",
+  "params": {
+    "localization": "Malaysia",
+    "language": "english",
+    "gapsAllowed": true,
+    "goodHardwareOnly": true,
+    "initBranch": 3,
+    "productBranch": 2,
+    "citationCount": 10
+  },
+  "capturedAt": "2026-12-01T02:36:23.814Z",
+  "model": "sonnet",
+  "costUsd": 3.4139937000000002,
+  "records": [
+    {
+      "action": "SEARCH",
+      "lineage": [],
+      "result": {
+        "ideas": [
+          {
+            "title": "CNN grading of lens-adapter smartphone fundus images",
+            "summary": "A smartphone coupled to a fundus-imaging adapter photographs the retina directly. AI then grades distinct endpoints: any DR, referable DR and sight-threatening DR. Rajalakshmi 2018 used tropicamide dilation, Remidio Fundus on Phone and cloud-based EyeArt; later non-mydriatic or offline studies used separate protocols. Validation studies in India, Brazil and Mexico report high sensitivity, but specificity varies between endpoints, studies and devices.",
+            "mechanism": "The phone camera and adapter optics image the retina. In Rajalakshmi 2018, trained staff used Remidio Fundus on Phone after tropicamide pupil dilation and uploaded images to cloud-based EyeArt for grading, not offline phone inference. A CNN learns retinal lesion patterns from labelled images; transfer or fine-tuning may reduce camera-domain differences. Later non-mydriatic and offline validations are separate studies, not properties established by this 2018 protocol.",
+            "whatIsNew": "Earlier DR AI needed a tabletop fundus camera. From about 2018 it was shown to work on phone-captured images, and later work added handheld or phone-embedded cameras operated by field workers. Several independent groups then reproduced the approach.",
+            "evidence": {
+              "design": "Prospective diagnostic-accuracy studies against ophthalmologist grading on the ICDR scale. Examples are the Remidio study (PMC5997766), a prospective multicentre field-worker study across 20 Indian sites (PMC9876892), a Phelcom Eyer single-image study (PMC11060947) and a Mexican offline-versus-online AI comparison (PMC11874329).",
+              "population": "Rajalakshmi 2018 enrolled 301 adults with type 2 diabetes at a Chennai tertiary diabetes centre; 296 were analyzed after five patients with inadequate photographs were excluded. Eyer single-image study: 327 individuals with diabetes. An earlier external validation of a desktop-trained algorithm used only 103 phone-imaged eyes.",
+              "result": "Rajalakshmi 2018 reported sensitivity/specificity of 95.8%/80.2% for any DR, 99.3%/68.8% for referable DR and 99.1%/80.4% for sight-threatening DR among 296 analyzed patients. These endpoints must not be mixed. A separate Eyer study reported 97.8% sensitivity and 61.4% specificity (AUC 0.89) for DR. In the MAILOR study (desktop-trained algorithm on a handheld device), referable-DR performance dropped significantly.",
+              "limitations": "Specificity is endpoint-dependent and can be modest: Rajalakshmi 2018 referable-DR specificity was 68.8%. Its exclusion of five patients with inadequate photographs limits interpretation of accuracy among all enrollees. Several studies use proprietary devices, and operator skill affects image quality. MAILOR shows device-transfer degradation. A fundus adapter is not a plain phone. Rajalakshmi 2018 used dilation and cloud EyeArt; offline or non-mydriatic results from later, separate studies do not establish generic-adapter performance or Malaysian availability or approval."
+            },
+            "maturity": "replicated",
+            "paper": {
+              "title": "Automated diabetic retinopathy detection in smartphone-based fundus photography using artificial intelligence",
+              "authors": "Rajalakshmi R, Subashini R, Anjana RM, Mohan V",
+              "year": 2018,
+              "venue": "Eye (Nature)",
+              "citations": 0,
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/",
+              "language": "English"
+            }
+          },
+          {
+            "title": "DR signs detectable in external eye photographs",
+            "summary": "Deep learning models on external photographs of the eye, with no retinal imaging, predicted DR, diabetic macular oedema and poor glycaemic control in clinical-camera datasets. This suggests a research route to retina-free risk triage, but the photographs were captured with fundus cameras in external-eye mode; ordinary smartphone capture was not validated. Related lipid results belong to a separate systemic-biomarker study.",
+            "mechanism": "Diabetes and its microvascular damage leave signs on the eye's outer surface, such as conjunctival vessel changes, lid and sclera changes, and systemic-disease correlates. A CNN learns these subtle features from external photos and predicts retinopathy and glycaemic status as correlated outcomes. It is not directly seeing retinal lesions.",
+            "whatIsNew": "Prior DR AI required retinal images. This work, published in 2022, showed that images of the external eye alone carry a detectable DR signal, which could allow retina-free triage.",
+            "evidence": {
+              "design": "Retrospective development and validation of deep learning against DR screening grades and HbA1c. Validation set A used undilated eyes and set B dilated eyes; images were acquired with fundus cameras in external-eye mode. The abstract reports 48,644 validation patients, while the tables total 49,141; retain this reporting discrepancy rather than treating the development cohort as the entire evaluation.",
+              "population": "Development used external-eye photographs from 145,832 patients with diabetes at 301 California screening sites. Validation is separate: 48,644 patients in the abstract versus 49,141 in the tables, an unresolved reporting discrepancy.",
+              "result": "For moderate-or-worse DR, DME and vision-threatening DR respectively, AUCs were 0.750/0.779/0.792 in undilated validation A and 0.840/0.847/0.867 in dilated validation B. HbA1c ≥9% AUC ranged from 0.676 to 0.734. These are distinct endpoints and validation settings. The companion Lancet Digital Health systemic-biomarker paper is a separate result.",
+              "limitations": "Independent reproduction was not established. External-eye photographs came from clinical fundus cameras in external-eye mode, not ordinary smartphones. Smartphone capture, lay-user operation, phone/browser execution and Malaysian transfer remain unvalidated. The signal supports investigation of triage and risk stratification, not a validated smartphone diagnosis. The abstract/table validation-count discrepancy (48,644 versus 49,141) remains unresolved."
+            },
+            "maturity": "single-study",
+            "paper": {
+              "title": "Detection of signs of disease in external photographs of the eyes via deep learning",
+              "authors": "Babenko B, Mitani A, Traynis I, et al.",
+              "year": 2022,
+              "venue": "Nature Biomedical Engineering",
+              "citations": 0,
+              "url": "https://www.nature.com/articles/s41551-022-00867-5.pdf",
+              "language": "English"
+            }
+          },
+          {
+            "title": "Compact self-supervised retinal foundation models for phones",
+            "summary": "Retinal foundation models learn from unlabelled fundus images and can be adapted to DR with few labels. The 2024 RETFound-Green preprint used 75,000 images: half the data of DERETFound (about 150,000) and about 400 times less compute than RETFound-MEH (about 900,000 images). Its 68/119 wins are preprint results; the July 25, 2025 Nature Communications version reports 36 statistically significant main-benchmark wins versus 11/7 for the comparators. These are different benchmark versions. Smartphone execution and smartphone-image accuracy remain unverified.",
+            "mechanism": "Self-supervised pretraining learns general retinal features from unlabelled images, followed by a linear or fine-tuned task head. The 2024 preprint reports faster embedding extraction and lower embedding storage; these are not measurements of model storage or phone execution. Fine-tuning may help with degraded or out-of-domain images, but smartphone-image performance needs validation.",
+            "whatIsNew": "RETFound-Green's 2024 preprint reported substantially cheaper pretraining and competitive downstream results. The July 25, 2025 Nature Communications publication uses a revised main benchmark and statistical-significance win counts. Label-efficient DR adaptation is promising; on-device screening is a proposed implementation, not demonstrated phone execution. Separate preprints study RETFound under dataset shift.",
+            "evidence": {
+              "design": "Downstream benchmark evaluation on clinical fundus datasets from Brazil, India and China. Distinguish the 2024 arXiv preprint benchmark from the revised Nature Communications main benchmark published July 25, 2025; their win counts are not interchangeable.",
+              "population": "The 2024 preprint reports pretraining on 75,000 public fundus images, versus about 150,000 for DERETFound and 900,000 for RETFound-MEH. Its downstream evaluation comprised 119 comparisons; the 2025 publication reports a revised main benchmark.",
+              "result": "2024 preprint: 68/119 wins versus 21 for DERETFound and 13 for RETFound-MEH; 2.7x faster embedding extraction, 2.6x less embedding storage (not model storage), and pretraining cost under US$100. Half-the-data compares with DERETFound (~150k images); ~400x less compute compares with RETFound-MEH (~900k). July 25, 2025 Nature Communications: 36 statistically significant main-benchmark wins versus 11/7. Different benchmark versions explain the counts; 68/119 is not the published main-benchmark result.",
+              "limitations": "The evidence comes from benchmark datasets of clinical fundus photographs, not smartphone captures. I found no study applying it to smartphone-captured retinal images, and one source notes RETFound is sensitive to image quality and dataset shift. The authors say performance may differ across datasets and tasks. The on-phone claim is from a secondary summary and is unverified. Independent replication is limited."
+            },
+            "maturity": "single-study",
+            "paper": {
+              "title": "Training a high-performance retinal foundation model with half-the-data and 400 times less compute",
+              "authors": "Engelmann J, Bernabeu MO",
+              "year": 2024,
+              "venue": "arXiv (later Nature Communications, 2025)",
+              "citations": 0,
+              "url": "https://arxiv.org/abs/2405.00117",
+              "language": "English"
+            }
+          }
+        ],
+        "searchNotes": "Captured research groups lens-adapter fundus imaging, external-eye photo signals and compact self-supervised foundation models. Source checks distinguish Rajalakshmi's dilated cloud-EyeArt protocol and endpoints, Babenko's development/validation cohorts and clinical camera mode, and RETFound-Green's 2024 preprint versus 2025 published benchmarks. NHMS categories, historical MOH coverage, NES II blindness-cause denominators and Phelcom Eyer 2's January 16, 2026 US camera clearance were checked. Citation counts were not measured: 0 means unverified, not zero citations. Secondary claims and Malaysian deployment/regulatory status remain qualified where unverified. These mechanisms, device protocols, endpoints and benchmark versions are not interchangeable."
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "CNN grading of lens-adapter smartphone fundus images",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "Rajalakshmi 2018 prospectively evaluated dilated Remidio Fundus on Phone photography with cloud-based EyeArt against ophthalmologist grading at a Chennai tertiary diabetes centre: 301 adults with type 2 diabetes enrolled, 296 analyzed.",
+            "evidence": "Five patients with inadequate photographs were excluded. With tropicamide dilation and cloud EyeArt, sensitivity/specificity was 95.8%/80.2% for any DR, 99.3%/68.8% for referable DR and 99.1%/80.4% for sight-threatening DR. These are distinct endpoints among 296 analyzed patients; this was not a non-dilated or offline-inference study.",
+            "source": {
+              "title": "Automated diabetic retinopathy detection in smartphone-based fundus photography using AI (Rajalakshmi et al., Eye 2018)",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/",
+              "note": "Supplied verified source check: 301 enrolled/296 analyzed, tropicamide dilation, Remidio Fundus on Phone and cloud EyeArt. Later non-mydriatic/offline studies are separate evidence."
+            }
+          },
+          {
+            "claim": "An offline AI on Remidio smartphone images, operated by health workers, showed high accuracy for referable DR in a later, separate study (255 patients).",
+            "evidence": "Reported sensitivity 100% (CI 78.2–100%) and specificity 88.4% (CI 83.2–92.5%). The lower CI bound for sensitivity is wide, which reflects few positive cases. This is a secondary summary and I did not read the full text.",
+            "source": {
+              "title": "Smartphone-based offline AI for referable DR (JAMA Ophthalmology, via PMC)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692680",
+              "note": "Independent-ish validation with offline on-device AI; figures taken from a search summary."
+            }
+          },
+          {
+            "claim": "A larger study (n=900) and a meta-analysis support high accuracy of smartphone-based AI for DR.",
+            "evidence": "n=900: referable-DR sensitivity 93% and specificity 92.5%. Meta-analysis pooled sensitivity 89.5% and specificity 92.4% for any DR; referable DR sensitivity 97.9% and specificity 85.9%. These come from search summaries, and I could not tie each figure to a specific URL.",
+            "source": {
+              "title": "SMART study: Simple, Mobile-based AI Algorithm in the detection of DR",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7039584/",
+              "note": "Likely source of the smartphone AI validation in India; the n=900 attribution is not confirmed, and I never viewed the meta-analysis source."
+            }
+          },
+          {
+            "claim": "Smartphone AI for DR has been tested in a real-world primary-care pathway outside India (Dominica).",
+            "evidence": "The study was run in real primary-care screening without changing the normal clinical pathway.",
+            "source": {
+              "title": "Real-world evaluation of smartphone-based AI to screen for DR in Dominica",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10749075/",
+              "note": "Supports feasibility in a low-resource primary-care programme; not a Malaysian setting."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "citations",
+            "detail": "The citation count for the anchor paper (Rajalakshmi 2018) is recorded as 0 by the search stage and I could not verify it. It is almost certainly well above 10 in reality, but that is unchecked. I have not asserted any number.",
+            "severity": "low",
+            "closable": false
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "Most positive results come from the Remidio/Medios ecosystem and Indian groups (Madras Diabetes Research Foundation, Sankara and similar), so reproduction by fully independent groups on non-proprietary hardware is thin. The device-specific MAILOR result (accuracy drop with a desktop-trained algorithm on a handheld device) shows performance does not generalise across devices. I did not independently open the MAILOR paper in this session.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "conclusion",
+            "detail": "Specificity varies by endpoint and study: Rajalakshmi 2018 reported 80.2% for any DR, 68.8% for referable DR and 80.4% for sight-threatening DR. A separate Eyer study reported 61.4%, while later Remidio/Medios studies report different results under separate protocols. The later 255-patient study's 100% sensitivity has a lower confidence bound near 78%, reflecting few positive cases. High-sensitivity headlines can understate false referrals; do not mix endpoint-specific figures.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "feasibility",
+            "detail": "The evidence is for trained operators with purpose-built fundus adapters, not a plain phone or a validated cheap generic clip-on lens. Rajalakshmi 2018 used tropicamide dilation and cloud EyeArt and excluded five patients with inadequate photographs. Later non-mydriatic/offline studies use separate protocols and do not establish generic hardware equivalence. Operator skill and gradability remain important. Malaysian device availability, cost and MDA approval are unverified; an accessory proposal is only a borderline hardware fit.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "dataset",
+            "detail": "Training and test image sets are largely proprietary and not openly released. Public phone-captured fundus datasets, such as the Brazilian mBRSET set, are small by comparison, and I did not verify them here, so open benchmarking is limited.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "No Malaysian validation of lens-adapter smartphone fundus AI turned up in my searches. A Malaysian MOH health technology assessment of handheld fundus cameras exists and cites an earlier Pahang study with mixed sensitivity/specificity, so local work on handheld cameras is thin and unresolved. I read only search summaries of the MOH documents.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Population differences: Malaysia has a multi-ethnic population (Malay, Chinese, Indian, indigenous groups), so fundus pigmentation varies. Indian and Brazilian training and validation sets may not match the pigmentation or DR prevalence patterns. Malaysia's diabetes prevalence is high, which affects positive predictive value differently from the studied cohorts. I did not verify local prevalence figures this session.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Standard of practice: per the search summaries of a 2026 Medical Journal of Malaysia review and MOH material, Malaysian DR screening sits in public primary care (klinik kesihatan) using non-mydriatic desktop fundus cameras with annual assessment. A smartphone adapter would therefore compete with an existing camera pathway, and a clear niche is rural, East Malaysia (Sabah and Sarawak), and mobile-outreach settings. This is an inference, not evidence that the niche exists.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Regulation: in Malaysia, AI-driven screening software and imaging devices would fall under the Medical Device Authority (MDA) registration regime. I did not verify the route or any approval for a smartphone fundus AI, so regulatory transferability is unknown. Reading AI output and referral language (Malay/English) also needs localisation, though DR grading itself is image-based and not language-dependent.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "RETINA-AI Galaxy was surfaced as a trial lead, but its registration identifier, study sites and results were not verified. A Malaysian journal review does not establish a Malaysian trial. Even a verified desktop-camera study would not establish smartphone-adapter transfer.",
+            "severity": "low",
+            "closable": true
+          }
+        ],
+        "transfer": "The mechanism is device- and operator-dependent but not language- or culture-dependent: a CNN grading retinal images works on the image alone. The evidence mainly comes from India (Remidio/Medios, trained field workers), with additional work in Brazil, Mexico and Dominica. It plausibly carries over to Malaysia's primary-care and outreach settings, but has not been tested there. Things that may not carry over: (1) a multi-ethnic population with different fundus pigmentation and DR prevalence, so the sensitivity and specificity measured elsewhere may shift; (2) a screening programme already built on non-mydriatic desktop cameras in public primary care, so the smartphone adapter has to prove value in underserved areas such as rural Sabah and Sarawak; (3) operator training and image-gradability, which depend on local staffing; (4) Malaysian MDA registration, which is unverified for these devices; (5) device-specific models such as Remidio/Medios or Eyer, whose availability and cost in Malaysia I did not check. Local evidence on handheld fundus cameras (an MOH HTA citing a Pahang study with mixed results) suggests performance is not guaranteed. None of this is fatal; each is a recorded transfer gap.",
+        "verdict": "keep",
+        "reason": "Keep with device-, endpoint- and protocol-specific caveats. Rajalakshmi 2018 found high sensitivity among 296 analyzed patients using tropicamide-dilated Remidio imaging and cloud EyeArt: any DR 95.8%/80.2%, referable DR 99.3%/68.8%, sight-threatening DR 99.1%/80.4% sensitivity/specificity. Later offline/non-mydriatic validations are separate evidence. Trained operators, exclusions for inadequate photos and false referrals matter. Cheap generic-lens equivalence, Malaysian accuracy, local availability and MDA approval are not established. A proposed consumer-hardware outreach kit requires validation rather than inheriting the clinical-device results."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "CNN grading of lens-adapter smartphone fundus images",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "Outreach Retina Kit (phone + clip-on lens, offline CNN grader for rural nurses)",
+            "pitch": "A proposed offline Android app for trained outreach staff to capture retinal photos with a phone and adapter and grade referable DR. Generic low-cost hardware and on-device execution require validation; the 2018 anchor used dilated Remidio imaging and cloud EyeArt. Current camera gaps in Sabah and Sarawak would need a site assessment, not inference from historical registry data.",
+            "targetUser": "Government community nurses, medical assistants and mobile-clinic teams serving rural and interior diabetic patients (klinik desa, mobile outreach), in Malay and English UI.",
+            "form": "Mobile app (Android, offline-first, on-device inference) with a queue that syncs images and grades to a referral clinic when connectivity returns.",
+            "hardware": "A mid-range Android phone the nurse already owns or the clinic issues, plus a clip-on condensing-lens adapter (a cheap accessory; this is the borderline part of the hardware rule). The patient owns nothing.",
+            "coreLoop": "The nurse opens the app at a village session and selects a diabetic patient. The app gives live framing and focus guidance, and rejects ungradable frames in real time so the nurse retakes them. The nurse photographs both eyes through the adapter. An on-device CNN returns 'no referable DR', 'refer' or 'retake' in Malay or English. Refer cases are added to a queue and sent with their images to the nearest hospital ophthalmology clinic when the phone has signal. This loop is a proposed, unvalidated implementation: Rajalakshmi 2018 used tropicamide dilation and cloud EyeArt, while later offline studies used different systems. A Malaysian pilot would need ophthalmologist comparison, safety oversight, subgroup evaluation and a defined dilation protocol before deployment. Because specificity ranges from about 61% to 92% across studies, the referral queue should show a confidence score so clinics can triage false referrals.",
+            "marketData": [
+              {
+                "claim": "Published in 2022, the Sabah study analyzed historical 2008–2015 registry data from 22,345 type 2 diabetes patients in 46 clinics, with 13.5% recorded DR. The discussion hypothesizes under-detection and access or camera barriers; these were not causally measured. This is not a 2022 cohort or a current camera inventory.",
+                "number": "22,345 patients; 46 clinics; 13.5% recorded DR (2008–2015 registry)",
+                "source": {
+                  "title": "Diabetic retinopathy among type 2 diabetes mellitus patients in Sabah primary health clinics (PMC8797256)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8797256",
+                  "note": "2022 publication of historical registry data. Access barriers are discussion hypotheses, not measured causes or verified current local equipment availability."
+                }
+              },
+              {
+                "claim": "A 2019 conference abstract reports historical DR screening coverage among type 2 diabetes patients at MOH health clinics, with variation by state. This documents that clinic population only, not whole-country or private-sector coverage today.",
+                "number": "55.9% in 2018 versus 50.0% in 2015 (MOH health-clinic T2 diabetes)",
+                "source": {
+                  "title": "MOH DR screening coverage: National Diabetes Registry analysis (Med J Malaysia 2019 conference abstract)",
+                  "url": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+                  "note": "Verified coverage source. PMC7590874 is a Selangor awareness-programme paper, not the source of these registry coverage figures. Current nationwide and private-sector coverage remain unknown."
+                }
+              },
+              {
+                "claim": "NHMS 2023 overall adult diabetes prevalence was 15.6%: 9.7% known diabetes plus 5.9% previously unknown diabetes/raised glucose, not 15.6% self-reported diabetes. NHMS 2019 overall prevalence of 18.3% and known diabetes of 9.4% are different categories, not conflicting estimates.",
+                "number": "15.6% overall = 9.7% known + 5.9% previously unknown/raised glucose; about 3.6 million publicly reported",
+                "source": {
+                  "title": "National Health and Morbidity Survey 2023 report (MOH IKU)",
+                  "url": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+                  "note": "Official verified source for prevalence categories. About 3.6 million is corroborated public-report framing, not a precise primary-survey headcount. Do not combine this 2023 burden with 2018 clinic coverage to estimate a current underserved market."
+                }
+              },
+              {
+                "claim": "The Malaysian MOH training module states that DR is the commonest cause of visual loss among working adults, and that patients seldom get screened unless referred. The module cites 36.8% DR prevalence from the National Diabetic Eye Registry 2007; the original denominator is unverified, so this is not a current population prevalence estimate.",
+                "number": "36.8% DR prevalence (National Diabetic Eye Registry, old data)",
+                "source": {
+                  "title": "MOH Diabetic Retinopathy Screening Module",
+                  "url": "https://www.moh.gov.my/moh/resources/Penerbitan/2017/Rujukan/NCD 2017/Diabetic_Retinopathy_Screening_Module.pdf",
+                  "note": "Official MOH document on the burden and screening barriers; figures are dated."
+                }
+              },
+              {
+                "claim": "A Brazilian public-system cost-utility study of teleophthalmology DR screening tested against WHO willingness-to-pay thresholds. This is the closest payer-side evidence I found. I found no smartphone-specific willingness-to-pay figure, and no Malaysian payer figure.",
+                "number": "Thresholds of 1x and 3x GDP per capita (no Malaysian figure found)",
+                "source": {
+                  "title": "Cost-utility of teleophthalmology DR screening in Brazil (Springer, Appl Health Econ Health Policy)",
+                  "url": "https://link.springer.com/content/pdf/10.1007/s40258-019-00528-w.pdf",
+                  "note": "Payer-side cost-utility framework in a middle-income public system; not Malaysian or smartphone-specific."
+                }
+              }
+            ]
+          },
+          {
+            "name": "Optometrist Diabetic Eye Check Add-on (paid private-sector screening on a laptop and phone)",
+            "pitch": "A web and phone tool that lets a private optometrist or GP clinic offer a paid, same-visit diabetic retinal check by pairing a phone and clip-on lens with CNN grading and a bilingual referral letter, aimed at people who are not reached by the government annual-screening pathway.",
+            "targetUser": "Independent optometrists and private GP clinics in Malaysian towns and cities, and the diabetic adults who come to them, including those who skip annual MOH screening. This is a different buyer, moment and payer from the rural public-sector nurse, since the clinic pays and recovers the cost from patient fees.",
+            "form": "Web app on a laptop or phone browser (images uploaded or run via WebAssembly or WebGPU in the browser), with a printable or WhatsApp-shareable Malay/English/Mandarin result and referral letter.",
+            "hardware": "The optometrist's existing laptop and phone, plus a clip-on lens adapter (accessory; borderline on the hardware rule). The patient needs nothing.",
+            "coreLoop": "A diabetic patient comes in for a routine eye test or glasses. The optometrist offers a short DR check as an add-on. They capture a retinal image with the phone and adapter and upload it to the web app. The app grades image quality, gives a 'refer' or 'no referable DR' result with an explanation, and generates a letter in the patient's language for the patient to take to a klinik kesihatan or private ophthalmologist. The tool logs outcomes so the clinic can track false referrals, which matters because specificity as low as 61% in one study means many unnecessary referrals. Unverified: whether an optometrist can legally operate and report this under Malaysian rules, and the MDA registration route. MOC guidelines list DR screening among specialty services for private optometry facilities, which is supportive but not confirmed for AI grading.",
+            "marketData": [
+              {
+                "claim": "Bernama publicly reported 3,184 optometrists registered with the Malaysian Optical Council as of 14 December 2023. This is a historical count of registered professionals, not a count of clinics, available operators or prospective buyers.",
+                "number": "3,184 registered optometrists (Dec 2023)",
+                "source": {
+                  "title": "Bernama news report on MOC registrations",
+                  "url": "https://bernama.com/en/news.php?id=2282744",
+                  "note": "Count of registered optometrists as of 14 Dec 2023, from a search summary."
+                }
+              },
+              {
+                "claim": "MOC guidelines for private optometry facilities list diabetic retinopathy screening as a specialty service. This shows the service is within the scope of private optometry practice, but it does not confirm AI-assisted grading is permitted.",
+                "number": "DR screening listed as a specialty service (no count)",
+                "source": {
+                  "title": "MOC guideline: private optometry facilities and services",
+                  "url": "https://hq.moh.gov.my/moc/wp-content/uploads/2024/07/GP-FASILITI-DAN-SERVIS-OPTOMETRI-SWASTA.pdf",
+                  "note": "Regulatory scope evidence only; I did not read the full document."
+                }
+              },
+              {
+                "claim": "Sunway Medical Penang's current 2026 eye-screening offer includes fundus photography and an optometrist consultation at RM88, or RM138 with additional dry-eye screening, valid through 31 December 2026. This is a hospital package price, not a DR-AI fee or measured willingness to pay for this proposed tool.",
+                "number": "RM88; RM138 with additional dry-eye screening (valid through 31 Dec 2026)",
+                "source": {
+                  "title": "Sunway Medical Penang Eye Screening Package (2026 offer)",
+                  "url": "https://www.sunwaymedicalpenang.com.my/en/promotion/eye-screening-package/",
+                  "note": "Verified current package inclusions and validity. Unsupported historical pricing and the unnamed consumer guide are not used. No DR-AI willingness-to-pay evidence."
+                }
+              },
+              {
+                "claim": "The historical MOH health-clinic coverage figure does not quantify the current underserved private-sector group. Whole-country and private-sector screening coverage are unknown; multiplying 2023 diabetes prevalence by the complement of 2018 MOH coverage would mix years and populations.",
+                "number": "55.9% MOH health-clinic T2 diabetes coverage in 2018; current underserved-market size unknown",
+                "source": {
+                  "title": "MOH DR screening coverage: National Diabetes Registry analysis (Med J Malaysia 2019 conference abstract)",
+                  "url": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+                  "note": "Historical MOH-clinic denominator only, not national or private-sector coverage. NHMS 2023's 15.6% overall burden and about 3.6 million public estimate cannot turn this into a current market count."
+                }
+              },
+              {
+                "claim": "A 2024 analysis of AI screening in China found that the most accurate AI model is not necessarily the most cost-effective in practice. I used this only as a caution about pricing and did not read the paper.",
+                "number": "No number used",
+                "source": {
+                  "title": "Cost-effectiveness of AI DR screening (npj Digital Medicine, s41746-024-01032-9)",
+                  "url": "https://www.nature.com/articles/s41746-024-01032-9.pdf",
+                  "note": "Caution on cost-effectiveness; seen only in search results."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "CNN grading of lens-adapter smartphone fundus images",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Outreach Retina Kit (phone + clip-on lens, offline CNN grader for rural nurses)"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Remidio Fundus on Phone (FOP NM-10) + Medios DR AI",
+            "url": "https://valuedsupplier.iapb.org/products/fundus-on-phone-non-mydriatic-fop-nm-10-integrated-artifical-intelligence-solution/",
+            "readiness": "mature",
+            "markets": "India and international markets are claimed by vendor/listing sources. Camera clearance and Medios software authorization must be checked separately by jurisdiction; the December 2025 US clearance claim was not verified. No Malaysian MDA registration or distributor was confirmed.",
+            "presentInTargetLocale": false,
+            "notes": "This is the closest competitor and the only truly mature one. It has an offline on-device AI, regulated hardware, and field-worker validation (JAMA Ophthalmol 2019: https://pmc.ncbi.nlm.nih.gov/articles/PMC6692680). It is a proprietary integrated device, not a generic phone plus cheap clip-on lens. I found no Malaysian listing, but that is absence of evidence in a search, not proof; the MDA register was not checked directly. Its Singapore registration makes Malaysian entry plausible. It is also the most likely partner or threat. Other pages: https://glance.eyesoneyecare.com/stories/2026-05-15/remidio-s-portable-fundus-camera-offers-point-of-care-imaging/"
+          },
+          {
+            "name": "Phelcom Eyer / Eyer 2 (Brazil)",
+            "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251353.pdf",
+            "readiness": "shipping",
+            "markets": "Brazil. Verified US FDA K251353 clearance for Phelcom Eyer 2 is dated January 16, 2026, not its December 8, 2025 submission. This covers the camera, not autonomous DR AI. Malaysian availability and other expansion plans remain unconfirmed.",
+            "presentInTargetLocale": false,
+            "notes": "Offline on-device AI, used in rural Brazilian communities (https://pesquisaparainovacao.fapesp.br/2619). It cost about US$5,000 including the phone in 2019 (https://newatlas.com/eyer-smartphone-retinal-examination/60318), which is well above a cheap clip-on lens. It works only with specific Samsung phones. I found no Malaysian presence or Malay-language interface."
+          },
+          {
+            "name": "Malaysian MOH desktop non-mydriatic camera screening programme (incumbent pathway, not a vendor)",
+            "url": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+            "readiness": "mature",
+            "markets": "Malaysian MOH health-clinic type 2 diabetes programme: 55.9% DR screening coverage in 2018 versus 50.0% in 2015, per the verified 2019 conference abstract.",
+            "presentInTargetLocale": true,
+            "notes": "A public screening pathway, not a commercial AI vendor. Historical clinic coverage is not current nationwide coverage or proof of rural camera shortages. The MaHTAS handheld-camera review provides technology context, not a registration or procurement decision: https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/mahtas/FR%20HANDHELD%20FUNDUS%20CAMERA%20AN%20UPDATE.pdf"
+          }
+        ],
+        "localizationOpportunity": "I found no smartphone fundus AI product with a confirmed Malaysian registration, Malay-language interface or deployment. This is based on three searches and was not checked against the MDA Medical Device Register. The two mature products, Remidio and Phelcom, are proprietary and costly integrated devices. Neither shows a Malay UI, local validation on Malaysian pigmentation, or an Sabah/Sarawak referral workflow to Malaysian hospital ophthalmology clinics. That makes a Malay/English offline app, a cheap clip-on lens, local sensitivity/specificity validation, and MDA-aware deployment a genuine localisation opportunity. Risks to weigh: Remidio (HSA-registered in Singapore) could enter via a regional distributor, and the MDA route for AI software plus an adapter is unverified. No generic app-store listing for clip-on lens DR grading turned up in my searches; I did not search app stores directly.",
+        "featureSuggestions": [
+          "Malay and English UI (and ideally Iban, Kadazan-Dusun prompts for patient counselling); no competitor I found has local-language support",
+          "Referral queue that syncs to Malaysian hospital ophthalmology clinics and the existing MOH diabetic eye screening records, with confidence scores for triaging false referrals",
+          "Open, locally validated sensitivity/specificity on Malaysian multi-ethnic populations, published per deployment",
+          "Real-time ungradable-frame rejection and capture coaching so lightly trained medical assistants can use it",
+          "Works on any mid-range Android phone with a low-cost generic clip-on lens, rather than a locked device or specific phone models (Eyer 2 supports only certain Samsung models)",
+          "Low-bandwidth, store-and-forward sync designed for interior Sabah and Sarawak, including boat or helicopter-reached communities",
+          "Per-site calibration or drift monitoring so accuracy is tracked as phones and lenses vary",
+          "Mydriasis-versus-non-mydriasis guidance in the capture flow, with its effect on gradability logged"
+        ],
+        "verdict": "keep",
+        "reason": "Keep the proposed research branch, not a validated product. Proprietary camera bundles are documented; no Malaysian registration, language support or local validation was confirmed for Remidio or Phelcom, but limited search is not proof of absence. Phelcom Eyer 2's January 16, 2026 US camera clearance does not approve autonomous DR AI. Remidio's jurisdiction-specific camera/software approvals remain vendor claims requiring separate checks. The MOH screening pathway is a local incumbent; historical coverage does not establish current rural shortages. Generic-lens accuracy, regulation and local demand remain open."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "CNN grading of lens-adapter smartphone fundus images",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Outreach Retina Kit (phone + clip-on lens, offline CNN grader for rural nurses)"
+        }
+      ],
+      "result": {
+        "laymanSummary": "Retinal photographs can help detect diabetes-related eye damage early. This idea proposes an offline phone-and-adapter tool for outreach nurses, but cheap generic hardware, phone execution and Malaysian accuracy still need validation. Rajalakshmi 2018 tested dilated Remidio photographs with cloud EyeArt, not this proposed offline kit. Later offline studies are separate evidence. Sabah's 2022 paper analyzed 2008–2015 records and hypothesized access barriers; it does not establish today's camera shortages.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the official NHMS 2023 report: 15.6% overall adult diabetes is 9.7% known plus 5.9% previously unknown/raised glucose, not self-reported diabetes alone. For 2019, 18.3% overall and 9.4% known are distinct categories. About 3.6 million is corroborated public-report framing, not a precise primary headcount.",
+            "resource": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+            "minutes": 15
+          },
+          {
+            "step": 2,
+            "action": "Read the Sabah study published in 2022: 22,345 patients at 46 clinics from the 2008–2015 registry, with 13.5% recorded DR. Separate these historical results from discussion hypotheses about access, utilisation and missing cameras. They are not causally measured barriers, a 2022 cohort or a current equipment inventory; a proposed rural niche needs a fresh site assessment.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8797256",
+            "minutes": 40
+          },
+          {
+            "step": 3,
+            "action": "Skim the Malaysian MOH health technology assessment of handheld fundus cameras. Find out whether it recommends or rejects handheld devices and what the Pahang study found. The earlier stages read only a search summary of this document, so it is your most important local source.",
+            "resource": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/mahtas/FR%20HANDHELD%20FUNDUS%20CAMERA%20AN%20UPDATE.pdf",
+            "minutes": 45
+          },
+          {
+            "step": 4,
+            "action": "Read Rajalakshmi 2018: 301 Chennai adults with type 2 diabetes enrolled, 296 analyzed after five inadequate-photo exclusions. Tropicamide-dilated Remidio Fundus on Phone images were graded by cloud EyeArt. Keep sensitivity/specificity endpoints separate: any DR 95.8%/80.2%, referable DR 99.3%/68.8%, sight-threatening DR 99.1%/80.4%. Later offline/non-mydriatic studies are different protocols.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/",
+            "minutes": 60
+          },
+          {
+            "step": 5,
+            "action": "Read the offline, health-worker-operated smartphone AI study (255 patients). Note the wide confidence interval on the 100% sensitivity, which rests on few positive cases, and how the offline on-device design works. That design is the one your app copies.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692680",
+            "minutes": 50
+          },
+          {
+            "step": 6,
+            "action": "Read the Eyer single-image study (n=327), which reported 97.8% sensitivity but only 61.4% specificity. This is your clearest example of the false-referral problem, and it shows why the confidence score in the referral queue is needed. Check the claim against the paper.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11060947",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Diabetic retinopathy (DR)",
+            "plainMeaning": "Damage to the tiny blood vessels in the retina caused by long-term high blood sugar. It can cause blindness if it is not caught and treated."
+          },
+          {
+            "term": "Fundus photo",
+            "plainMeaning": "A picture of the back of the inside of the eye (the retina), where DR damage shows up."
+          },
+          {
+            "term": "Clip-on condensing lens",
+            "plainMeaning": "A small lens held in front of the phone camera that focuses light into the eye, so the phone can photograph the retina. It works like a simple eye-examination tool."
+          },
+          {
+            "term": "Referable DR",
+            "plainMeaning": "DR bad enough that the patient should see an eye specialist. The app's 'refer' result means this."
+          },
+          {
+            "term": "Sensitivity",
+            "plainMeaning": "Of the people who really have the disease, the share the system correctly flags. High sensitivity means few missed cases."
+          },
+          {
+            "term": "Specificity",
+            "plainMeaning": "Of the people who do not have the disease, the share the system correctly clears. Low specificity means many unnecessary referrals."
+          },
+          {
+            "term": "Ungradable image",
+            "plainMeaning": "A photo too blurry, dark or badly framed to judge. The app should reject it so the nurse retakes it."
+          },
+          {
+            "term": "Mydriasis / non-mydriatic",
+            "plainMeaning": "Mydriasis means widening the pupil with eye drops to get a clearer view. Non-mydriatic means taking the photo without drops."
+          },
+          {
+            "term": "On-device (offline) inference",
+            "plainMeaning": "The AI runs on the phone itself, so no internet is needed to get a result."
+          },
+          {
+            "term": "CNN (convolutional neural network)",
+            "plainMeaning": "A type of AI program that learns to recognise patterns in images, here the small bleeds and spots that signal DR."
+          },
+          {
+            "term": "Store-and-forward sync",
+            "plainMeaning": "The phone saves cases and images and sends them to the clinic automatically when it next has signal."
+          },
+          {
+            "term": "MDA registration",
+            "plainMeaning": "Approval from Malaysia's Medical Device Authority. Software and devices that screen for disease are likely to need it. This is not verified for this product."
+          },
+          {
+            "term": "Positive predictive value",
+            "plainMeaning": "Of the people the app flags, the share who really have the disease. It falls when specificity is low or the disease is rare in the group screened."
+          }
+        ],
+        "openQuestions": [
+          "How accurate is the app on Malaysian patients, including different skin and retinal pigmentation and different rates of DR? No Malaysian validation was found, and this is the central gap.",
+          "What exactly do the MOH handheld fundus camera assessment and the Pahang study conclude? Earlier stages read only search summaries of them.",
+          "How do Rajalakshmi 2018's endpoint-specific results transfer to an outreach pilot? Any DR was 95.8%/80.2%, referable DR 99.3%/68.8% and sight-threatening DR 99.1%/80.4%, using dilation and cloud EyeArt among 296 analyzed patients. Generic-lens, non-dilated or offline equivalence is not established.",
+          "Can a generic clip-on lens on an ordinary mid-range phone match the results from the regulated, purpose-built devices (Remidio, Eyer)? The MAILOR study found performance dropped on a different device, and I did not open that paper.",
+          "What registration route does the Medical Device Authority require for AI screening software plus a lens adapter? Could Remidio enter Malaysia first through a distributor? The MDA register was not checked.",
+          "How many unusable images will lightly trained nurses and medical assistants produce, and how many false referrals can hospital ophthalmology clinics absorb?",
+          "What would the health service pay for this? No Malaysian or smartphone-specific figure was found, only a Brazilian teleophthalmology cost study.",
+          "Is there enough open phone-captured fundus data (such as mBRSET) to train and test a model without proprietary data? This was not verified."
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "CNN grading of lens-adapter smartphone fundus images",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Optometrist Diabetic Eye Check Add-on (paid private-sector screening on a laptop and phone)"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Remidio Fundus on Phone + Medios AI (offline DR AI)",
+            "url": "https://www.prnewswire.com/in/news-releases/remidios-revolutionary-ai-on-a-smartphone-for-referable-diabetic-retinopathy-dr-receives-eu-mdr-class-ii-regulatory-approval-301753950.html",
+            "readiness": "mature",
+            "markets": "CE-marked (EU MDR Class II), CDSCO-approved in India, reportedly HSA-cleared in Singapore; not FDA-approved for the AI. No Malaysian MDA registration or distributor found.",
+            "presentInTargetLocale": false,
+            "notes": "Closest direct competitor: smartphone-based, offline AI, sold to clinics and screening programmes. I found no evidence it is sold in Malaysia, but I did not check the MDA registry or contact Remidio. It is the biggest threat if a Malaysian distributor appears. No Malay or Mandarin patient letters were found. Source: search results only."
+          },
+          {
+            "name": "Phelcom Eyer / Eyer 2 with Eyer Cloud",
+            "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251353.pdf",
+            "readiness": "shipping",
+            "markets": "Brazil is the home market. FDA 510(k) letter for Eyer 2 (used with Samsung Galaxy S21-S23). An unreliable AI-generated Dealroom profile lists the US, Japan, Chile and Colombia. Malaysia not found.",
+            "presentInTargetLocale": false,
+            "notes": "A 2019 report put the price at about US$5,000 including a phone, which is expensive for an independent Malaysian optometrist. Funding is mainly FAPESP PIPE grants. The country list is unverified. Source: FAPESP/Dealroom/FDA search results."
+          },
+          {
+            "name": "DR.MATA System (Malaysia)",
+            "url": "https://hello.qmed.asia/intelligence-suite/dr-mata",
+            "readiness": "prototype",
+            "markets": "Malaysia (MOH-linked presentation). Commercial availability unconfirmed.",
+            "presentInTargetLocale": true,
+            "notes": "Qmed's official DR MATA page advertises fundus grading, referral, tracking and recall. Malaysian vendor offering, but current deployments and MDA registration were not verified; an MDA footer logo is not a registration record. Whether this is the same system as the MOH DR.MATA presentation is unconfirmed. Phone execution and private-optometrist availability remain unknown."
+          },
+          {
+            "name": "EyRIS (SELENA+) at OasisEye",
+            "url": "https://nst.com.my/amp/lifestyle/heal/2020/10/634539/ai-detect-retinal-diseases",
+            "readiness": "beta",
+            "markets": "Malaysia (a 2020 agreement with the OasisEye centre). Current status unverified.",
+            "presentInTargetLocale": true,
+            "notes": "A 2020 news report of one Malaysian eye centre agreeing to use EyRIS screening software. EyRIS grades images from desktop fundus cameras, not phone lens adapters, so it is a different hardware setup. It shows that a private-sector AI DR screening offering already existed in Malaysia in 2020. I did not verify current availability or price, and the snippet did not name the product."
+          },
+          {
+            "name": "RETINA-AI Galaxy (unverified trial lead)",
+            "url": "https://www.e-mjm.org/2026/v81n1/AI-and-diabetic-retinopathy.pdf",
+            "readiness": "research-only",
+            "markets": "Trial location and registration identifier not verified; a Malaysian journal URL is not proof of a Malaysian trial.",
+            "presentInTargetLocale": false,
+            "notes": "An unverified lead, not evidence of local deployment or measured performance. The review was surfaced by search; an actual trial identifier and site record are needed before treating it as Malaysian activity."
+          }
+        ],
+        "localizationOpportunity": "Remidio/Medios is CE-marked, CDSCO-approved in India and (per one report) HSA-approved in Singapore, but a search turned up no Malaysian MDA registration or distributor. Eyer is FDA 510(k) cleared with a Brazil base, and its country list is unverified and comes from a 2019 article and an AI-generated profile. Neither shows a Malay/English/Mandarin referral letter, a klinik kesihatan referral flow, WhatsApp sharing, or Malaysian pricing or payment. The opportunity is a private-optometrist add-on that fits MOC scope and local referral pathways, with Malaysian validation across Malay, Chinese, Indian and indigenous patients. The Malaysian MOH screening pathway uses non-mydriatic desktop cameras in public primary care, so the private-sector niche is open as far as I could verify. Caveat: absence is based on search snippets, not the MDA registry.",
+        "featureSuggestions": [
+          "Malay, English and Mandarin patient-facing result and referral letters, sharable via WhatsApp, aimed at klinik kesihatan or private ophthalmologist referral. None of the products I found offered this, though I did not read their documentation.",
+          "False-referral tracking per clinic, with the clinic's own specificity logged against ophthalmologist outcomes. Reported specificity ranges from 61% to 92%, so many false referrals are possible.",
+          "A per-image gradability check that coaches the optometrist to retake before upload, since operator skill drives ungradable-image rates.",
+          "Validation and calibration on Malaysian multi-ethnic fundus images, published as an open local benchmark.",
+          "Browser-based use on the optometrist's existing laptop or phone with no proprietary device or cloud subscription, priced against the RM 60 to RM 360 eye-test anchors in the node, rather than a ~US$5,000 camera bundle.",
+          "A built-in patient-fee and receipt flow for the clinic to charge an add-on fee, plus MDA and MOC compliance documentation, such as scope-of-practice notes, to help optometrists use the tool legally.",
+          "Integration with the patient's MOH annual-screening record so a private check can be recognised by the public pathway. This is an idea; I did not verify whether such an interface exists."
+        ],
+        "verdict": "keep",
+        "reason": "No product I found is confirmed on sale to Malaysian optometrists or private GP clinics. The mature products (Remidio/Medios, Eyer) have regulatory clearance elsewhere, and I found no Malaysian MDA registration, distributor or Malay/Mandarin referral letters for them. The local candidates (DR.MATA, EyRIS at OasisEye) are a research or enterprise deployment and a 2020 single-clinic agreement, not products aimed at this buyer. This rests on search snippets only; I did not open the pages or check the MDA registry, so absence is unproven. Existing competitors are not fatal. The real risks are regulatory (MDA registration for AI software; optometrist reporting scope) and the lens-adapter hardware rule, not market saturation."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "CNN grading of lens-adapter smartphone fundus images",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Optometrist Diabetic Eye Check Add-on (paid private-sector screening on a laptop and phone)"
+        }
+      ],
+      "result": {
+        "laymanSummary": "A small lens clipped onto a phone camera can photograph the back of the eye, and software trained on thousands of labelled eye images can flag patients whose diabetes is damaging their vision. The idea is to let private optometrists and GP clinics in Malaysia offer this as a paid add-on check and hand the patient a referral letter in Malay, English or Mandarin. Studies elsewhere, mostly in India, show it catches most serious cases but also wrongly flags many healthy people, and nobody has yet tested it on Malaysian patients or confirmed it is legal for optometrists to use.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Learn what referable diabetic retinopathy means and why sensitivity and specificity trade off against each other (search-result summaries of ICDR and NHS grading and of AI screening studies). Read one or two of the linked open-access papers' abstracts to see the over-referral trade-off.",
+            "resource": "https://bjo.bmj.com/content/105/5/723.full",
+            "minutes": 30
+          },
+          {
+            "step": 2,
+            "action": "Read Rajalakshmi 2018: 301 adults with type 2 diabetes enrolled at a Chennai tertiary centre; 296 analyzed after five inadequate-photo exclusions. Remidio Fundus on Phone used tropicamide dilation and cloud EyeArt. Sensitivity/specificity: any DR 95.8%/80.2%, referable DR 99.3%/68.8%, sight-threatening DR 99.1%/80.4%. Do not attribute later offline or non-mydriatic protocols to this study.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5997766",
+            "minutes": 60
+          },
+          {
+            "step": 3,
+            "action": "Read the offline smartphone AI study. Check the 100% sensitivity figure and its wide confidence interval, which reflects few positive cases, and the specificity of about 88%. I have not opened this paper myself, so verify the numbers against the full text.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692680",
+            "minutes": 45
+          },
+          {
+            "step": 4,
+            "action": "Read the Dominica real-world primary-care study to see how phone AI performs inside an ordinary clinic pathway rather than a research setting.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10749075/",
+            "minutes": 40
+          },
+          {
+            "step": 5,
+            "action": "Open the Malaysian Optical Council guideline on private optometry facilities and services, and find the diabetic retinopathy screening wording. Then check the Medical Device Authority (MDA) site for current AI and software-as-medical-device guidance, and call the MDA hotline to ask about registering smartphone-fundus AI.",
+            "resource": "https://hq.moh.gov.my/moc/wp-content/uploads/2024/07/GP-FASILITI-DAN-SERVIS-OPTOMETRI-SWASTA.pdf and https://mda.gov.my",
+            "minutes": 60
+          },
+          {
+            "step": 6,
+            "action": "Read the Malaysian Medical Journal review on AI and diabetic retinopathy. Confirm the local screening pathway, the RETINA-AI Galaxy details and any private-sector coverage figures. Then check the Remidio and Phelcom pages for Malaysian availability.",
+            "resource": "https://www.e-mjm.org/2026/v81n1/AI-and-diabetic-retinopathy.pdf",
+            "minutes": 60
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Diabetic retinopathy (DR)",
+            "plainMeaning": "Damage to the tiny blood vessels at the back of the eye caused by long-term high blood sugar. It can cause blindness if it is not caught early."
+          },
+          {
+            "term": "Referable DR",
+            "plainMeaning": "DR bad enough that the patient should see an eye specialist. On the international ICDR scale this means moderate disease or worse."
+          },
+          {
+            "term": "Fundus image",
+            "plainMeaning": "A photo of the back inside of the eye, where the retina is."
+          },
+          {
+            "term": "Lens adapter (condensing lens)",
+            "plainMeaning": "A small clip-on lens that lets a phone camera and flash photograph the retina. It is an accessory, so it is a borderline fit for the consumer-hardware rule."
+          },
+          {
+            "term": "Sensitivity",
+            "plainMeaning": "Of the people who truly have the disease, the share the test catches. A high value means few missed cases."
+          },
+          {
+            "term": "Specificity",
+            "plainMeaning": "Of the people who do not have the disease, the share the test correctly clears. A low value, such as 61% in one study, means many healthy people are sent for needless referrals."
+          },
+          {
+            "term": "CNN (convolutional neural network)",
+            "plainMeaning": "A type of image-recognition AI that learns patterns such as bleeds and deposits from many labelled retinal photos."
+          },
+          {
+            "term": "Ungradable image",
+            "plainMeaning": "A photo too blurry or dark for the software or a human grader to judge. Operator skill strongly affects how often this happens."
+          },
+          {
+            "term": "Mydriatic / non-mydriatic",
+            "plainMeaning": "Mydriatic imaging uses eye drops to widen the pupil; non-mydriatic imaging does not. Rajalakshmi 2018 used tropicamide dilation. Later non-mydriatic studies used separate protocols and cannot establish non-dilated performance for the 2018 study."
+          },
+          {
+            "term": "Software as a Medical Device (SaMD)",
+            "plainMeaning": "Software that counts as a medical device in its own right under regulators such as Malaysia's MDA, so it may need registration before it is sold."
+          },
+          {
+            "term": "MOC and MDA",
+            "plainMeaning": "The Malaysian Optical Council regulates optometrists. The Medical Device Authority regulates medical devices, including diagnostic software."
+          },
+          {
+            "term": "Klinik kesihatan",
+            "plainMeaning": "A government primary-care health clinic in Malaysia. It is where the public annual diabetic eye screening happens and the likely place for referrals."
+          }
+        ],
+        "openQuestions": [
+          "Can a proposed private-clinic tool reproduce Rajalakshmi 2018's results with different hardware or inference? Its any-DR sensitivity/specificity was 95.8%/80.2%, referable DR 99.3%/68.8%, sight-threatening DR 99.1%/80.4%, using dilation and cloud EyeArt; equivalence remains untested.",
+          "Can a Malaysian optometrist legally operate and report AI-graded DR screening? The MOC guideline lists DR screening as a specialty service, but I did not read it in full and it does not confirm AI grading.",
+          "What is the MDA registration route and timeline for smartphone-fundus AI software? I found only leads, including a possible draft AI guidance that I could not confirm.",
+          "How well does the approach perform on Malaysian multi-ethnic patients? I found no local validation of lens-adapter phone AI.",
+          "Will private-clinic patients pay for this proposed DR-AI add-on? Sunway Medical Penang's 2026 package is RM88, or RM138 with dry-eye screening, including fundus photography and optometrist consultation and valid through 31 December 2026. It is not a DR-AI fee or willingness-to-pay measurement.",
+          "What is current nationwide and private-sector annual DR screening coverage? The 2019 conference abstract (https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf) reports only MOH health-clinic T2 diabetes coverage: 55.9% in 2018 versus 50.0% in 2015. Do not combine it with NHMS 2023 prevalence to estimate today's underserved market.",
+          "Is the Remidio or Phelcom product sold in Malaysia? My absence finding rests on search snippets and not on the MDA registry.",
+          "How would a clip-on adapter and a trained optometrist keep ungradable-image and false-referral rates acceptable? Open phone-captured fundus datasets are small, and I did not verify them.",
+          "I could not verify citation counts for any paper here, and the 10-citation bar is unchecked."
+        ]
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "DR signs detectable in external eye photographs",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00867-5.pdf"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "Deep learning on external eye photographs can detect diabetic retinopathy, diabetic macular oedema and poor glycaemic control.",
+            "evidence": "Babenko 2022 developed models using 145,832 patients with diabetes at 301 California screening sites, not the entire evaluation population. External-eye photos were acquired with fundus cameras in external-eye mode. Separate validation is reported as 48,644 patients in the abstract versus 49,141 in the tables; this discrepancy remains unresolved. The models beat a demographics/history baseline.",
+            "source": {
+              "title": "Detection of signs of disease in external photographs of the eyes via deep learning (PMC)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963675",
+              "note": "Verified primary source: development cohort and separate validation, distinct DR/DME/HbA1c ≥9% endpoints, clinical-camera acquisition and abstract/table validation-count discrepancy."
+            }
+          },
+          {
+            "claim": "Babenko 2022 reports task- and dilation-specific AUCs; HbA1c ≥9% discrimination is modest at 0.676–0.734.",
+            "evidence": "Moderate-or-worse DR/DME/vision-threatening DR AUCs respectively: undilated validation A 0.750/0.779/0.792; dilated validation B 0.840/0.847/0.867. HbA1c ≥9% AUC is 0.676–0.734. These are separate endpoints and settings, not a single generic DR accuracy range. Lipid estimates from a related study should not be substituted for these endpoints.",
+            "source": {
+              "title": "Detection of signs of disease in external photographs of the eyes via deep learning (Babenko 2022, PMC)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963675",
+              "note": "Supplied verified primary-study metrics replace the inaccurate secondary HbA1c range. Smartphone capture remains unvalidated."
+            }
+          },
+          {
+            "claim": "The signal was found in preprint form before publication and in a related systemic-biomarker study, which is a second result from the same group.",
+            "evidence": "The arXiv preprint (2011.11732) and the Lancet Digital Health 2023 paper on systemic markers. The latter used 123,130 images from 38,398 patients at 11 Los Angeles county sites. Both come from the same Google-led group, so they do not count as independent reproduction.",
+            "source": {
+              "title": "Detecting hidden signs of diabetes in external eye photographs (arXiv)",
+              "url": "https://arxiv.org/pdf/2011.11732",
+              "note": "Preprint of the same work. It also says validation on other devices, such as webcams and front-facing phone cameras, is still needed."
+            }
+          },
+          {
+            "claim": "External-eye input avoids retinal imaging, suggesting a consumer-device implementation to test; ordinary smartphone capture and phone/browser inference were not validated.",
+            "evidence": "Development and validation used photographs captured by clinical fundus cameras in external-eye mode. An ordinary smartphone implementation is a proposal, not a demonstrated equivalent acquisition system or measured execution result. It needs camera-domain, latency and clinical validation before satisfying the consumer-hardware claim.",
+            "source": {
+              "title": "Detection of signs of disease in external photographs of the eyes via deep learning (Nature)",
+              "url": "https://www.nature.com/articles/s41551-022-00867-5.pdf",
+              "note": "Primary paper. Image acquisition and model details were not read in full."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "citations",
+            "detail": "The paper's citation count was not verified. The pipeline recorded 0, and I did not retrieve a real figure. The 10-citation bar could not be checked from my searches. A 2022 Nature Biomedical Engineering paper from Google would very likely exceed it, but I have not confirmed that.",
+            "severity": "low",
+            "closable": false
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "I found no independent reproduction. The companion Lancet Digital Health paper (2023) comes from the same group. The training data came from a US screening network, and the code and data are not open. Performance rests on one lab's retrospective data.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "feasibility",
+            "detail": "The training and validation images came from tabletop cameras in a screening setting, not smartphones. The authors and the preprint both say validation on other cameras, webcams and front-facing phone cameras is still needed. I found no published smartphone validation. Lighting, resolution, framing and lay-user capture could erase or change the signal.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "conclusion",
+            "detail": "Performance depends on target and dilation: moderate-or-worse DR/DME/vision-threatening DR AUCs are 0.750/0.779/0.792 in undilated validation A and 0.840/0.847/0.867 in dilated B; HbA1c ≥9% is 0.676–0.734. The model does not image retinal lesions. These clinical-camera results motivate triage research, not validated phone-based diagnosis or proof that the score adds value over a clinic's existing data.",
+            "severity": "medium",
+            "closable": false
+          },
+          {
+            "kind": "dataset",
+            "detail": "The 145,832-patient dataset is not public, so a team building this would need its own paired external-photo and DR-grade data. Smartphone external-eye photos paired with DR grades barely exist in public form.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "The cohort is US patients in one state's screening network. Malaysian patients differ in ethnic mix (Malay, Chinese, Indian), skin and iris pigmentation, and conjunctival and scleral appearance. I did not verify how the Malaysian diabetic population differs on these. The model may have learned US-specific correlates, and no Malaysian external-eye data exists that I found.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Malaysia already runs DR screening with non-mydriatic fundus cameras in health clinics, operated by paramedical staff. MOH has recommended them since the 2000s and has offered them in health clinics since 1997. The 2017 MOH module notes that the competence of medical officers in reading images remains an issue. The realistic niche for an external-photo tool is therefore pre-screening or reaching people outside the clinic network. It is not a substitute for that existing pathway, so any product would need to show it adds value over it.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "The MOH 2017 module cites historical National Diabetic Eye Registry 2007 DR prevalence of 36.8%; its original denominator is unverified. The cited 12.3–16.9% primary-care figures also have unverified source years. Neither supplies a current local calibration target. Predictive values and thresholds would need Malaysian data rather than treating historical registry prevalence as current population prevalence.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Regulation and standards of practice in Malaysia were not researched here. A DR risk tool would likely be a medical device needing registration with the Medical Device Authority. I did not verify the pathway. Local clinical guidance (the Malaysian guidelines for DR screening) assumes fundus-camera grading, so referral rules based on an external-photo score would have no established local standard.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Language and environment: the model itself is image-only, so language matters only for app text, which would need Bahasa Malaysia and probably English, Mandarin and Tamil. Phone use is widespread in Malaysia, but I did not verify that figure. Lighting and capture conditions in rural clinics and homes differ from a controlled tabletop setting.",
+            "severity": "low",
+            "closable": true
+          }
+        ],
+        "transfer": "Transfer is a research hypothesis, not established hardware independence. Babenko's development and validation images used fundus cameras in external-eye mode; ordinary smartphone capture and phone/browser execution are unvalidated. Malaysian ocular pigmentation, prevalence and capture conditions may differ. Any proposed pre-screening tool must add value to the existing fundus-camera pathway rather than replace it. Malaysian regulatory status is unknown. A paired smartphone-photo and clinical-grade study could address camera and population transfer, while the abstract/table validation-count discrepancy remains disclosed.",
+        "verdict": "keep",
+        "reason": "Keep as a research-stage triage proposal. Clinical external-eye images carry a signal: moderate-or-worse DR/DME/vision-threatening DR AUCs are 0.750/0.779/0.792 undilated and 0.840/0.847/0.867 dilated; HbA1c ≥9% is 0.676–0.734. These fundus-camera external-mode results do not validate ordinary smartphone capture, phone execution or Malaysian performance. Independent reproduction and local regulation remain unverified. Consumer-hardware feasibility must be demonstrated, and the proposal is not a diagnostic product."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "DR signs detectable in external eye photographs",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00867-5.pdf"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "Mata Kenal: self-serve phone prompt to get tested",
+            "pitch": "A Bahasa Malaysia-first web app where an adult takes an external eye photo and answers a few questions, then gets a low/raised/high prompt to get an HbA1c blood test and an eye check. It is a risk prompt, not a diagnosis.",
+            "targetUser": "Malaysian adults aged 30+ who have never been diagnosed with diabetes but have risk factors. Around two in five Malaysian adults with diabetes don't know they have it.",
+            "form": "Mobile-first web app (PWA) with on-device CNN inference in the browser. No install, and photos are not uploaded by default.",
+            "hardware": "Any smartphone with a rear camera and a browser. Nothing else.",
+            "coreLoop": "The user opens a link from a WhatsApp message or a clinic-poster QR code. A guided capture (daylight, framing overlay, blur and glare check) takes an external eye photo. The model runs on the phone and is combined with a short risk questionnaire (age, waist, family history). The result is a plain-language band such as 'get a blood sugar test at your nearest Klinik Kesihatan', with a clinic-finder link and a reminder card. Users can opt in to donate paired photos and later HbA1c results to build the missing Malaysian dataset. GAPS RECORDED: (1) smartphone capture and on-device execution are unvalidated; Babenko 2022 used fundus cameras in external-eye mode, not ordinary phone capture; (2) no Malaysian external-eye data was found, and the study developed on patients already known to have diabetes, not undiagnosed consumers; (3) the verified HbA1c ≥9% AUC is 0.676–0.734; whether a photo adds value beyond a questionnaire needs a head-to-head test and cannot be inferred from that range; (4) the app would probably count as a medical device under the Malaysian Medical Device Authority, which I did not research. It should never be framed as DR detection.",
+            "marketData": [
+              {
+                "claim": "Size of the demographic: Malaysian adults with diabetes, with a large undiagnosed share.",
+                "number": "NHMS 2023: 15.6% overall adult diabetes = 9.7% known + 5.9% previously unknown/raised glucose. About 3.6 million is a corroborated public estimate, not a precise primary count. 5.9/15.6 is about 38%, commonly framed as two in five. NHMS 2019: 18.3% overall versus 9.4% known, distinct categories rather than a contradiction.",
+                "source": {
+                  "title": "National Health and Morbidity Survey 2023 report (MOH IKU)",
+                  "url": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+                  "note": "Official verified prevalence categories. Previously unknown/raised-glucose prevalence is not self-reported known diabetes or a registry enrolment count. Cross-year comparisons must use matching categories."
+                }
+              },
+              {
+                "claim": "The device is already in people's hands: smartphone ownership is near-universal among Malaysian internet users.",
+                "number": "MCMC 2015: 90.7% of internet users owned a smartphone. GlobalWebIndex 2019: 99.1% of internet users aged 16-64. Statista 2020: 98.7% of respondents. These figures are old and cover internet users, not the whole population. I found no recent MCMC figure.",
+                "source": {
+                  "title": "MCMC: smartphone most popular device for internet access (The Edge Malaysia)",
+                  "url": "https://theedgemalaysia.com/article/mcmc-smartphone-most-popular-device-malaysia-internet-access",
+                  "note": "Establishes the 2015 MCMC figure only. The later figures come from the search summary of the Statista and GlobalWebIndex pages listed in the same search."
+                }
+              },
+              {
+                "claim": "A verified hospital eye-screening package is a price context for a service the proposed prompt might encourage, not evidence of willingness to pay for the phone tool or a DR-AI fee.",
+                "number": "Sunway Medical Penang 2026: RM88 for fundus photography and optometrist consultation; RM138 with additional dry-eye screening; valid through 31 December 2026. Previously cited Columbia Asia Puchong RM200 and Assunta RM268 are different-hospital packages and remain unverified, not current validated price comparators. Consumer-app willingness to pay and clinic/employer/insurer revenue are unknown.",
+                "source": {
+                  "title": "Sunway Medical Penang Eye Screening Package (2026 offer)",
+                  "url": "https://www.sunwaymedicalpenang.com.my/en/promotion/eye-screening-package/",
+                  "note": "Verified Penang offer only; do not attribute another Sunway hospital's unchecked promotion to Penang. Package pricing is neither a DR-AI fee nor measured willingness to pay."
+                }
+              }
+            ]
+          },
+          {
+            "name": "Triage Queue: nurse-side phone pre-screen to prioritise fundus-camera slots",
+            "pitch": "A phone tool for Klinik Kesihatan nurses and community health volunteers that takes a quick external eye photo of patients already on the diabetes register and ranks who should get the limited fundus-camera slot and specialist referral first.",
+            "targetUser": "Primary-care nurses, assistant medical officers and community outreach teams in Malaysian government health clinics who run diabetic follow-up. Their problem is that screening coverage of registered patients is incomplete.",
+            "form": "Offline-capable Android app or PWA used by staff on their own or clinic-issued phone, with on-device inference. Output is a priority list or queue tag, with a CSV export for the clinic's records.",
+            "hardware": "A staff member's ordinary smartphone. It does not need the fundus camera. The fundus camera stays as the confirmatory step.",
+            "coreLoop": "At a diabetes follow-up visit or an outreach event (surau, community hall, workplace), the nurse takes a 10-second external eye photo of each patient on the register and enters the latest HbA1c if available. The app gives a priority tag (earlier fundus-camera slot or ophthalmology referral for high-score patients, routine recall for the rest). A weekly list is exported so that overdue high-score patients are chased first. The key output is queue order, not a diagnosis, and it only adds value if the score predicts DR better than the HbA1c, duration and age the clinic already has. That was NOT tested by the original paper, which compared against self-reported demographics and history, and is the central gap. OTHER GAPS RECORDED: no smartphone validation; no Malaysian data; calibration to local prevalence (36.8% is a historical National Diabetic Eye Registry 2007 figure with original denominator unverified; the 12.3–16.9% primary-care figures have unverified years, so neither is a current calibration target); no local referral standard built on an external-photo score. A pilot would collect paired phone photos and the fundus-camera grade the clinic produces anyway, which would close the dataset gap as a by-product.",
+            "marketData": [
+              {
+                "claim": "Historical MOH health-clinic T2 diabetes DR screening coverage was partial. These registry results do not establish current nationwide or private-sector coverage or the size of a current underserved market.",
+                "number": "2019 conference abstract: 55.9% in 2018 versus 50.0% in 2015, with variation by state (MOH health-clinic T2 diabetes patients only).",
+                "source": {
+                  "title": "MOH DR screening coverage: National Diabetes Registry analysis (Med J Malaysia 2019 conference abstract)",
+                  "url": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+                  "note": "Verified source for clinic coverage; PMC7590874 is a separate Selangor awareness-programme paper. Do not combine 2018 clinic coverage with 2023 prevalence to estimate today's underserved population."
+                }
+              },
+              {
+                "claim": "The proposed tool serves clinic-registered diabetes patients, whose count is not supplied by national survey prevalence. Known diabetes is not equivalent to National Diabetes Registry enrolment.",
+                "number": "NHMS 2023: 15.6% overall adult diabetes = 9.7% known + 5.9% previously unknown/raised glucose; about 3.6 million is a public-report estimate. The clinic-registered pool and current registry count remain unknown.",
+                "source": {
+                  "title": "National Health and Morbidity Survey 2023 report (MOH IKU)",
+                  "url": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+                  "note": "Official verified prevalence categories, not a clinic roster or buyer count. NHMS 2019 18.3% overall and 9.4% known are different categories, not contradictory estimates."
+                }
+              },
+              {
+                "claim": "Documented impact of the underlying intervention and the existing pathway: the Ministry of Health already evaluated alternative low-cost screening tools (handheld fundus cameras) for DR, so a payer-side appetite exists. This is a different tool, and no cost-effectiveness number for an external-photo score exists.",
+                "number": "No effect size or price found. A 2024 MOH Health Technology Assessment on handheld fundus cameras exists, and I saw only its title in the search results. Willingness to pay for this specific tool: unknown. The buyer would be MOH or state health departments through procurement, which I did not research.",
+                "source": {
+                  "title": "MOH MaHTAS: Handheld fundus camera for diabetic retinopathy screening, an update",
+                  "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/mahtas/ES%20HANDHELD%20FUNDUS%20CAMERA%20AN%20UPDATE.pdf",
+                  "note": "I did not open this document, so its findings are not claimed here. It is listed only as evidence that MOH is assessing cheaper DR screening hardware."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "DR signs detectable in external eye photographs",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00867-5.pdf"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Mata Kenal: self-serve phone prompt to get tested"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "DR.MATA (MOH Malaysia / Qmed Asia)",
+            "url": "https://hello.qmed.asia/intelligence-suite/dr-mata",
+            "readiness": "shipping",
+            "markets": "Malaysian vendor offering on Qmed's official DR MATA page. Routine deployments, MDA registration and identity with MOH's similarly named system were not verified.",
+            "presentInTargetLocale": true,
+            "notes": "Different layer: grades fundus images from non-mydriatic cameras for diagnosed diabetics already in the screening pathway. Not a self-serve phone prompt for undiagnosed adults. Independent accuracy data not found; unclear whether MOH's DR.MATA and Qmed's product are the same. Sources: https://web11.bernama.com/en/news.php?id=2371068 and https://events.development.asia/system/files/materials/2026/05/ppt-session-1-f-ngah.pdf"
+          },
+          {
+            "name": "Airdoc Occu-AI at Alpro Pharmacy",
+            "url": "https://alpropharmacy.com/news_post/alpro-group-offers-free-health-screening-with-occu-ai-2",
+            "readiness": "shipping",
+            "markets": "Malaysia, at Alpro outlets (free preliminary screening).",
+            "presentInTargetLocale": true,
+            "notes": "Closest real competitor. It screens at the pharmacy using retinal imaging, and says it flags early signs of diseases such as diabetes. It needs an in-store device, so it isn't a home phone tool, and I found nothing on its consumer app or Bahasa Malaysia support. I did not verify its MDA status or accuracy. It competes for the same user and could be a distribution partner."
+          },
+          {
+            "name": "Acer Medical VeriSee DR",
+            "url": "https://biospectrumasia.com/news/120/25805/taiwans-startup-acer-medical-debuts-verisee-ai-assisted-screening-solutions.html",
+            "readiness": "beta",
+            "markets": "Taiwan, Thailand, Indonesia and Philippines certifications reported; Malaysia only in trials (UMS Hospital, IMU Hospital) and a Malaysian Ophthalmology Society congress showcase. No MDA approval found.",
+            "presentInTargetLocale": false,
+            "notes": "Clinical fundus-image software, not a smartphone or consumer tool. Malaysian use is limited to trials."
+          },
+          {
+            "name": "Remidio Fundus on Phone / Medios AI",
+            "url": "https://www.prnewswire.com/in/news-releases/smartphone-based-remidio-fundus-on-phone-camera-developed-by-remidio-innovative-solutions-outperforms-traditional-table-top-system-in-detecting-diabetic-retinopathy-700794051.html",
+            "readiness": "mature",
+            "markets": "Vendor reports international camera/software authorizations; these require separate checks by jurisdiction. The December 2025 US camera clearance claim is unverified and cannot be supported by a 2018 press release. Malaysian deployment and MDA status were not confirmed.",
+            "presentInTargetLocale": false,
+            "notes": "Needs a lens adapter and a clinician operator, so it fails the consumer-hardware constraint for this product. It is not a self-serve competitor. The cited 2018 release cannot substantiate later regulatory approvals. Malaysian procurement was not verified."
+          },
+          {
+            "name": "BioTransport (Pasadena) free eye-photo diabetes risk tool",
+            "url": "https://diabeticfootonline.com/2026/04/24/your-eye-may-know-before-you-do-ai-diabetesscreening-from-a-single-photo-biotransportai/",
+            "readiness": "prototype",
+            "markets": "Web-based, English, US-origin. Availability in Malaysia, regulatory status and validation not verified.",
+            "presentInTargetLocale": false,
+            "notes": "Closest in form: upload a close-up eye photo plus age, sex and conditions, and get a diabetes risk estimate. I only saw a secondary blog post. I found no developer page, validation or clearance. It has no Bahasa Malaysia, clinic finder or Malaysian calibration."
+          },
+          {
+            "name": "Google external-eye research (Babenko et al.)",
+            "url": "https://ai.googleblog.com/2022/03/detecting-signs-of-disease-from.html",
+            "readiness": "research-only",
+            "markets": "None. Research publication, not a product.",
+            "presentInTargetLocale": false,
+            "notes": "This is the evidence base, not a competitor. AUC for elevated HbA1c is about 0.67-0.70 per Google's summary."
+          },
+          {
+            "name": "Smartphone-camera diabetes detection (Nature Medicine paper)",
+            "url": "https://cardiovascularbusiness.com/topics/lipids-metabolic/smartphone-cameras-use-ai-detect-diabetes",
+            "readiness": "research-only",
+            "markets": "Research only. Result reported as AUC 0.76 and 0.74 in two cohorts.",
+            "presentInTargetLocale": false,
+            "notes": "I did not verify the modality. It may be a fingertip or face video rather than an eye photo. It shows a phone-camera diabetes signal exists, but it is not a product."
+          }
+        ],
+        "localizationOpportunity": "Nothing found sells a Bahasa Malaysia-first, home, phone-only diabetes risk prompt. Malaysian offerings are clinic- or pharmacy-based and need a device: DR.MATA grades fundus images in MOH clinics, and Alpro's Occu-AI uses an in-store retinal imager. The only consumer-style tool found (BioTransport) is an English-language, US-origin web page whose validation and Malaysian availability I could not confirm. The gap is the home step before clinic: an undiagnosed adult gets a plain-language prompt in Bahasa Malaysia, with a Klinik Kesihatan finder and a WhatsApp or QR route, linked to the MOH pathway. Regulation (MDA device classification) was not researched, and I found no evidence either way on whether such a tool is permitted. Treat it as the main unknown.",
+        "featureSuggestions": [
+          "Bahasa Malaysia-first interface, with English, Mandarin and Tamil options",
+          "On-device inference with no photo upload by default, which suits PDPA privacy concerns",
+          "Clinic-finder and referral link into the MOH Klinik Kesihatan pathway, which no consumer tool found offers",
+          "Questionnaire-weighted risk band, honest about the modest eye-photo AUC, rather than a diagnosis claim",
+          "Guided capture with blur, glare and lighting checks for lay users on varied phones",
+          "Opt-in consented donation of paired photos and later HbA1c results to build the missing Malaysian dataset",
+          "Follow-up reminder card with a tracked outcome (did the user get the blood test), which none of the products found appear to offer",
+          "Distribution via WhatsApp, clinic-poster QR codes and pharmacy partners such as Alpro, instead of in-store hardware"
+        ],
+        "verdict": "keep",
+        "reason": "No product found delivers this specific thing in Malaysia. The documented DR MATA and Alpro/Airdoc offerings use clinical or pharmacy retinal imaging; Remidio needs its camera bundle. Remidio's Malaysian availability was not confirmed, not proven absent. The only phone-photo risk tool (BioTransport) is English and US-origin, with unverified validation and regulatory status. Caveats: my search was shallow (about five searches, search summaries only), I opened no vendor pages, and I did not check the MDA registry. Alpro/Airdoc is a real competitor for the same user and could be a partner. The accuracy and regulatory gaps from earlier stages remain open and are not closed by this stage.\""
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "DR signs detectable in external eye photographs",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00867-5.pdf"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Mata Kenal: self-serve phone prompt to get tested"
+        }
+      ],
+      "result": {
+        "laymanSummary": "Google researchers found disease-related signals in outside-of-eye photographs captured with clinical fundus cameras in external-eye mode. Mata Kenal proposes using a phone photo and health questions to prompt a blood test, not diagnose diabetes or DR. HbA1c ≥9% AUC was 0.676–0.734 in the study, which enrolled people already known to have diabetes. Ordinary smartphone capture, on-phone execution, undiagnosed-user applicability, Malaysian transfer and medical-device approval remain unvalidated.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read Babenko 2022's primary-study metrics, not a pooled blog range. Moderate-or-worse DR/DME/vision-threatening DR AUCs: undilated validation A 0.750/0.779/0.792; dilated B 0.840/0.847/0.867. HbA1c ≥9% AUC is 0.676–0.734. AUC is discrimination, not percent diagnostic accuracy; related lipid work is separate.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963675",
+            "minutes": 15
+          },
+          {
+            "step": 2,
+            "action": "Read the official NHMS 2023 report: 15.6% overall = 9.7% known + 5.9% previously unknown/raised glucose. The ratio 5.9/15.6 is about 38%, commonly framed as two in five. About 3.6 million is a corroborated public estimate, not a precise primary count. NHMS 2019 18.3% overall versus 9.4% known reflects different categories, not conflicting sources.",
+            "resource": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+            "minutes": 25
+          },
+          {
+            "step": 3,
+            "action": "Read Babenko's PMC full text. Development used 145,832 diabetic patients at 301 California sites; validation is separate, with 48,644 in the abstract versus 49,141 in the tables. Keep that unresolved discrepancy visible. Examine the demographics/history baseline, dilation-specific metrics and fundus-camera external-eye acquisition; ordinary smartphone capture was not validated.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963675",
+            "minutes": 60
+          },
+          {
+            "step": 4,
+            "action": "Read the Lancet Digital Health follow-up (Google's blog summary first). It shows the signal covers other body markers and used a different, smaller set of 11 Los Angeles sites. Ask yourself whether it counts as independent confirmation. The authors overlap, so it does not.",
+            "resource": "https://research.google/blog/detecting-novel-systemic-biomarkers-in-external-eye-photos/",
+            "minutes": 20
+          },
+          {
+            "step": 5,
+            "action": "Study the Malaysian regulatory route. Skim the MDA guidance list and the product classification guideline (5th edition, 2025) to see how they decide whether a product is a medical device. Then email classification@mda.gov.my with your exact claim wording (risk prompt, not diagnosis). The search found no dedicated guidance on standalone software or apps, so you need a direct answer.",
+            "resource": "https://www.mda.gov.my/index.php/doc-list/guidance-document",
+            "minutes": 60
+          },
+          {
+            "step": 6,
+            "action": "Check your closest competitor and partner. Read the Alpro Pharmacy Occu-AI page and the DR.MATA page. Work out what they do (retinal imaging in a pharmacy or clinic) and what your phone-only home step adds. Be ready to say why a user would choose yours.",
+            "resource": "https://alpropharmacy.com/news_post/alpro-group-offers-free-health-screening-with-occu-ai-2",
+            "minutes": 30
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Diabetic retinopathy (DR)",
+            "plainMeaning": "Damage to the light-sensing back of the eye caused by long-term high blood sugar. It can cause blindness, and it often has no early symptoms."
+          },
+          {
+            "term": "External eye photo",
+            "plainMeaning": "An ordinary picture of the outside of the eye: lids, white of the eye and surface vessels. It is not a picture of the retina inside the eye."
+          },
+          {
+            "term": "Fundus camera",
+            "plainMeaning": "A clinic device that photographs the retina through the pupil. Malaysian health clinics use these for DR screening."
+          },
+          {
+            "term": "HbA1c",
+            "plainMeaning": "A blood test that shows your average blood sugar over about 3 months. It is the test the app would send users to get."
+          },
+          {
+            "term": "AUC",
+            "plainMeaning": "A score from 0.5 (chance ranking) to 1.0 (perfect ranking) for discrimination, not percent accuracy. Babenko's HbA1c ≥9% AUC was 0.676–0.734 on clinical-camera images, which does not establish reliable phone-only prediction."
+          },
+          {
+            "term": "Risk prompt vs diagnosis",
+            "plainMeaning": "A prompt says 'you may be at higher risk, get tested'. A diagnosis says 'you have the disease'. The app should only do the first."
+          },
+          {
+            "term": "On-device inference",
+            "plainMeaning": "The AI model runs inside the user's phone browser, so the photo never has to leave the phone."
+          },
+          {
+            "term": "Domain shift / transfer",
+            "plainMeaning": "A model can get worse when used on different cameras, lighting or populations than it was trained on. Here that means US clinic cameras versus Malaysian phone photos."
+          },
+          {
+            "term": "PWA",
+            "plainMeaning": "A website that behaves like an app on your phone without being installed from an app store."
+          },
+          {
+            "term": "MDA / Act 737",
+            "plainMeaning": "The Medical Device Authority and the Medical Device Act 2012 that governs which products in Malaysia must be registered as medical devices."
+          },
+          {
+            "term": "Calibration",
+            "plainMeaning": "Whether a model's 'high risk' label matches how often people really have the condition. It has to be re-tuned when the local rate of disease differs."
+          }
+        ],
+        "openQuestions": [
+          "Does the eye-photo signal survive smartphone capture by untrained users? No published validation was found, and the authors say other cameras still need testing.",
+          "Does it work on Malaysian eyes (Malay, Chinese, Indian; different pigmentation)? No Malaysian external-eye dataset was found.",
+          "Does an eye-photo score add value beyond age, waist and family-history questions? The verified HbA1c ≥9% AUC of 0.676–0.734 does not establish which component would contribute most. A head-to-head study in the intended undiagnosed-user population is needed.",
+          "How do confidence intervals and thresholds affect practical use of the verified HbA1c ≥9% AUC range (0.676–0.734)? Keep DR/DME/vision-threatening endpoints and undilated/dilated validation separate, and retain the abstract/table count discrepancy of 48,644 versus 49,141.",
+          "Would the app count as a medical device in Malaysia, and at which class? The MDA search found general classification guidance but nothing specific to standalone software or apps, so an answer from the MDA is still needed.",
+          "What is the paper's real citation count? It was never verified; the pipeline recorded 0, which is a placeholder.",
+          "Who would pay for a phone risk prompt? No willingness-to-pay evidence was found. Sunway Medical Penang's RM88/RM138 2026 fundus-photography and optometrist package is only price context for a different service, not a DR-AI fee. Other hospital prices and clinic/employer/insurer revenue remain unverified.",
+          "Will users actually get the blood test after a prompt? No evidence was gathered on follow-through. This is the real success measure.",
+          "How should unawareness be communicated without conflating categories? NHMS 2023 gives 15.6% overall adult diabetes = 9.7% known + 5.9% previously unknown/raised glucose; 5.9/15.6 is about 38% (two in five). NHMS 2019's 18.3% overall and 9.4% known are separate categories, not contradictory estimates.",
+          "Smartphone ownership figures are old (2015-2020) and cover internet users only. I found no recent MCMC figure."
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "DR signs detectable in external eye photographs",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00867-5.pdf"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Triage Queue: nurse-side phone pre-screen to prioritise fundus-camera slots"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Remidio Medios AI (NM-FOP smartphone fundus camera + offline AI)",
+            "url": "https://www.prnewswire.com/in/news-releases/path-breaking-study-reports-high-sensitivity-in-diabetic-retinopathy-screening-using-smartphones-and-automated-ai-in-primary-care-remidio-innovative-solutions-833302982.html",
+            "readiness": "shipping",
+            "markets": "India, Singapore (HSA), EU (MDR Class II, Feb 2023) per search summaries. Malaysian availability NOT verified.",
+            "presentInTargetLocale": false,
+            "notes": "Offline on-device AI, referable DR in ~10s, but needs Remidio's retinal camera attachment (a clinical device) and images the retina. It is a different mechanism from an external-eye photo with a plain phone. Not confirmed to be MDA-registered or sold in Malaysia. Closest in workflow (offline phone, community screening) but not a like-for-like competitor. Evidence from press releases and secondary coverage (https://cbinsights.com/company/remidio/alternatives-competitors lists Eyenuk, Digital Diagnostics and Spect as its competitors)."
+          },
+          {
+            "name": "Eyenuk EyeArt",
+            "url": "https://physicsworld.com/a/commercial-ai-system-enables-autonomous-detection-of-vision-threatening-diabetic-retinopathy/",
+            "readiness": "mature",
+            "markets": "Clinical markets; Malaysian availability not verified.",
+            "presentInTargetLocale": false,
+            "notes": "Clinic-grade AI on fundus images, not a smartphone external-photo tool. It needs a fundus camera, so it does not meet the consumer-hardware constraint. It grades; it does not triage who gets the camera slot."
+          },
+          {
+            "name": "Acer Medical VeriSee DR (AI grading of fundus images)",
+            "url": "https://www.prnewswire.com/apac/news-releases/acer-medical-debuts-verisee-ai-assisted-screening-solutions-at-the-malaysian-ophthalmology-society-annual-congress-302415100.html",
+            "readiness": "shipping",
+            "markets": "Certifications reported in Thailand, Indonesia and the Philippines. Press releases from 2025 mention Malaysian hospitals (UMS Hospital, IMU Hospital) but no MDA registration was found.",
+            "presentInTargetLocale": true,
+            "notes": "Acer's March 31, 2025 press release reports Malaysian trials/partnerships at HUMS and IMU Hospital and a congress showcase. This is vendor evidence, not nationwide rollout or MDA registration; the foreign certification list does not establish Malaysian approval. It grades fundus photographs after capture, not ordinary-phone external-eye photos. Showing a Core Ultra laptop does not prove exclusive Acer hardware requirements."
+          },
+          {
+            "name": "DR.MATA (Malaysian AI DR detection system)",
+            "url": "https://hello.qmed.asia/intelligence-suite/dr-mata",
+            "readiness": "prototype",
+            "markets": "Malaysia (local research/deployment, scale unverified)",
+            "presentInTargetLocale": true,
+            "notes": "Qmed's official DR MATA page advertises fundus grading, referrals, tracking and recall, not external-eye-photo prioritisation. It is more than an unidentified slide deck, but deployment scale, MDA registration and identity with the MOH presentation remain unverified."
+          },
+          {
+            "name": "Google external-eye-photo models (Babenko et al.)",
+            "url": "https://www.research.google/blog/detecting-novel-systemic-biomarkers-in-external-eye-photos/",
+            "readiness": "research-only",
+            "markets": "None. Not a product.",
+            "presentInTargetLocale": false,
+            "notes": "Google says it is still working on smartphone datasets with partners. No product or app was found. This is the source research, not a competitor."
+          },
+          {
+            "name": "EasyGlucose (UCLA student, Imagine Cup 2019)",
+            "url": "https://ajmc.com/view/ucla-freshman-wins-microsoft-prize-with-glucose-test-that-snaps-eye-photo",
+            "readiness": "prototype",
+            "markets": "None found",
+            "presentInTargetLocale": false,
+            "notes": "Iris imaging adapter on a phone for glucose estimation, self-reported error rate. It does not target DR and no clearance was found. Tangential."
+          }
+        ],
+        "localizationOpportunity": "No product found that does phone-only, external-eye-photo DR prioritisation for Malaysian primary care. The shipping products (Remidio, EyeArt, VeriSee) all need retinal images, so they sit at or after the fundus step. They are not confirmed to be registered or sold in Malaysia, except that VeriSee has hospital links there. The opportunity is a nurse-side queue tool tuned to the Klinik Kesihatan workflow. It would use Malaysian paired data (Malay, Chinese, Indian patients), Bahasa Malaysia and English text, a CSV export for clinic records, and the National Diabetes Registry's coverage gap (55.9% in 2018). The MDA registration route is unverified and would need checking. This is a recorded gap, not a blocker. Searches did not cover the MDA register directly, Phelcom, or Malaysian startups beyond DR.MATA, so a competitor could still exist.",
+        "featureSuggestions": [
+          "Triage by queue order for the limited fundus-camera slots, not a diagnosis. Every product found grades images after the camera step.",
+          "Works from an ordinary phone with no lens attachment or retinal camera.",
+          "Combines the photo score with HbA1c, diabetes duration and age that the clinic already holds, and shows whether the photo adds anything beyond them.",
+          "Overdue-recall list for patients on the diabetes register, exported as CSV for chasing.",
+          "Collects paired phone photos and the clinic's own fundus grade, so the model can be recalibrated to local data over time.",
+          "Local prevalence calibration and thresholds, with a Malaysian referral standard.",
+          "Bahasa Malaysia first, with English, Mandarin and Tamil options, and offline-first for outreach events."
+        ],
+        "verdict": "keep",
+        "reason": "No shipping competitor does phone-only, external-eye-photo DR prioritisation. The shipping products (Remidio, EyeArt, VeriSee) need retinal images, so they sit at or after the fundus step, and most are not confirmed to be sold in Malaysia. Keep the idea. The central gap stays open: no smartphone validation, no Malaysian data, and no test of whether the score beats HbA1c, duration and age. The evidence here is thin. It comes from three web searches and summaries, and I did not open most pages. I did not check the MDA register or Phelcom."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "DR signs detectable in external eye photographs",
+          "paperUrl": "https://www.nature.com/articles/s41551-022-00867-5.pdf"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Triage Queue: nurse-side phone pre-screen to prioritise fundus-camera slots"
+        }
+      ],
+      "result": {
+        "laymanSummary": "A 2019 conference abstract reports that 55.9% of MOH health-clinic patients with type 2 diabetes received DR screening in 2018, versus 50.0% in 2015; current nationwide and private-sector coverage are unknown. Babenko found disease signals in external-eye photos captured with clinical fundus cameras, not ordinary phones. This proposal would test whether nurse-captured phone photos help prioritise screening, but smartphone capture, phone execution, Malaysian transfer and added value over existing blood-test/history data remain unvalidated. Historical coverage does not quantify today's underserved market.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the verified primary-study results: moderate-or-worse DR/DME/vision-threatening DR AUCs were 0.750/0.779/0.792 in undilated validation A and 0.840/0.847/0.867 in dilated B; HbA1c ≥9% AUC was 0.676–0.734. Keep targets and dilation settings separate rather than using a generic blog range.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963675",
+            "minutes": 15
+          },
+          {
+            "step": 2,
+            "action": "Read the arXiv preprint of the same work, focusing on the abstract, the discussion and its limitations. Find the passage saying other devices such as webcams and front-facing phone cameras still need validation. This is the core evidence gap.",
+            "resource": "https://arxiv.org/pdf/2011.11732",
+            "minutes": 40
+          },
+          {
+            "step": 3,
+            "action": "Read the published PMC paper's methods and tables. Development used 145,832 diabetic patients at 301 California sites, not the entire evaluation. Validation totals differ: 48,644 in the abstract versus 49,141 in the tables. Images came from fundus cameras in external-eye mode. Examine the demographics/history baseline, dilation-specific AUCs and confidence intervals; determine whether it matches the proposed clinic-data baseline rather than claiming incremental value has been established.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8963675",
+            "minutes": 90
+          },
+          {
+            "step": 4,
+            "action": "Read the 2019 conference abstract reporting MOH health-clinic T2 diabetes DR screening coverage of 55.9% in 2018 versus 50.0% in 2015. It is the verified coverage source; PMC7590874 is a separate Selangor awareness paper. Current national/private coverage is unknown; do not combine historical clinic coverage with NHMS 2023 burden to estimate today's underserved market.",
+            "resource": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+            "minutes": 30
+          },
+          {
+            "step": 5,
+            "action": "Skim the MOH MaHTAS report on handheld fundus cameras to see how Malaysia assesses cheaper DR screening tools. Look at what evidence MOH asks for, which tells you what a pilot would need to produce. The prior stage did not open this document.",
+            "resource": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/mahtas/ES%20HANDHELD%20FUNDUS%20CAMERA%20AN%20UPDATE.pdf",
+            "minutes": 45
+          },
+          {
+            "step": 6,
+            "action": "Write a one-page pilot protocol. Collect a phone photo and the clinic's own fundus grade for each patient, together with HbA1c, diabetes duration and age. Fit a baseline model on HbA1c, duration and age alone. Then add the photo score and test whether AUC and ranking improve. This is the test the idea depends on. Also decide the sample size and a consent route.",
+            "resource": "No external link. Use the Babenko et al. PMC paper (PMC8963675) as the model for the analysis design, and the clinic's own registry fields for the baseline.",
+            "minutes": 90
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Diabetic retinopathy (DR)",
+            "plainMeaning": "Damage to the light-sensing layer at the back of the eye caused by long-term high blood sugar. It can cause blindness if not found early."
+          },
+          {
+            "term": "Fundus camera",
+            "plainMeaning": "A specialised camera that photographs the back of the eye. Malaysian clinics have a limited number, and appointments for it are the scarce resource this idea would prioritise."
+          },
+          {
+            "term": "External eye photo",
+            "plainMeaning": "An ordinary photo of the visible outside of the eye (white of the eye, lids, iris), not the retina."
+          },
+          {
+            "term": "AUC",
+            "plainMeaning": "A discrimination-ranking score, not percent accuracy. For moderate-or-worse DR/DME/vision-threatening DR, Babenko reported 0.750/0.779/0.792 in undilated validation A and 0.840/0.847/0.867 in dilated B; HbA1c ≥9% was 0.676–0.734. These clinical-camera results do not validate smartphone triage."
+          },
+          {
+            "term": "HbA1c",
+            "plainMeaning": "A blood test showing average blood sugar over about 3 months. Clinics already record it, so the photo score has to add something beyond it."
+          },
+          {
+            "term": "Triage / queue order",
+            "plainMeaning": "Deciding who is seen first, not diagnosing. This is the role the tool is meant to have."
+          },
+          {
+            "term": "Baseline comparison",
+            "plainMeaning": "Checking whether the new tool beats what you already have. Here that means HbA1c, diabetes duration and age. The original paper did not test against this."
+          },
+          {
+            "term": "Calibration",
+            "plainMeaning": "Whether a predicted risk matches real-world frequency. A model built where DR prevalence differs, as in the US, will give wrong risk levels in Malaysia unless it is recalibrated."
+          },
+          {
+            "term": "External validation",
+            "plainMeaning": "Testing a model on new people, places or devices it was not trained on. For this idea that means phone cameras and Malaysian patients."
+          },
+          {
+            "term": "MDA registration",
+            "plainMeaning": "Approval from Malaysia's Medical Device Authority. A DR risk tool would probably need it, but I did not verify the pathway."
+          }
+        ],
+        "openQuestions": [
+          "Does the photo score predict DR better than HbA1c, diabetes duration and age together? Nobody has tested this. If not, the product has no value.",
+          "Does the signal survive on ordinary smartphone photos taken by nurses in varied lighting? I found no published smartphone validation, and the authors say it is still needed.",
+          "Does the signal transfer to Malay, Chinese and Indian patients with different pigmentation? No Malaysian external-eye data was found.",
+          "Which thresholds and confidence intervals support a safe clinic pilot? The supplied check verifies DR/DME/vision-threatening AUCs of 0.750/0.779/0.792 undilated and 0.840/0.847/0.867 dilated, and HbA1c ≥9% 0.676–0.734. The abstract/table validation counts remain 48,644 versus 49,141; smartphone performance is unknown.",
+          "What is the paper's real citation count? The pipeline recorded 0 as a placeholder, and the 10-citation bar is unchecked.",
+          "What are current local DR prevalence and calibration targets? The module's 36.8% is attributed to the National Diabetic Eye Registry 2007 with original denominator unverified; 12.3–16.9% primary-care source years are unverified. These historical figures do not supply current targets.",
+          "What is current MOH, nationwide and private-sector screening coverage? The verified 55.9% in 2018 versus 50.0% in 2015 comes from the 2019 conference abstract at https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf, for MOH health-clinic T2 diabetes only; PMC7590874 is not that coverage source.",
+          "What would the MDA registration pathway be for a risk-ranking tool, and would MOH accept a referral rule based on an external-photo score? Neither was researched.",
+          "Is there a competitor not found so far? The MDA register, Phelcom and Malaysian startups beyond DR.MATA were not searched.",
+          "Is it ethical and safe to rank patients by an imperfect score? A missed high-risk patient who is put on routine recall is the main safety risk, and the pilot needs a plan for that."
+        ]
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Compact self-supervised retinal foundation models for phones",
+          "paperUrl": "https://arxiv.org/abs/2405.00117"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "The 2024 RETFound-Green preprint reports 75,000 public fundus images and pretraining under US$100. Half-the-data compares with DERETFound (~150,000 images), while ~400x less compute compares with RETFound-MEH (~900,000 images). The Nature Communications publication appeared July 25, 2025; do not label all preprint results as published metrics.",
+            "evidence": "2024 preprint metrics: 75k images, pretraining under US$100, 2.7x faster embedding extraction and 2.6x less embedding storage. Embedding storage is not model size or proof of phone execution. Its 68/119 wins belong to that preprint benchmark; the 2025 publication reports different main-benchmark statistical-significance counts.",
+            "source": {
+              "title": "Training a high-performance retinal foundation model with half-the-data and 400 times less compute (arXiv)",
+              "url": "https://arxiv.org/abs/2405.00117",
+              "note": "2024 primary preprint (Engelmann & Bernabeu). Keep its metrics and benchmark version distinct from the July 25, 2025 Nature Communications publication."
+            }
+          },
+          {
+            "claim": "RETFound-Green's 2024 preprint and July 25, 2025 publication use different benchmark versions: 68/119 preprint wins versus 36 statistically significant published main-benchmark wins, with comparator counts 11/7.",
+            "evidence": "The supplied source check confirms 68/119 wins (comparators 21/13) in the 2024 preprint and 36 statistically significant main-benchmark wins (comparators 11/7) in the July 25, 2025 Nature Communications publication. These are different benchmark versions and counting criteria, not contradictory results or interchangeable headline counts. Secondary coverage discusses task dependence, but aggregate wins do not establish smartphone DR performance.",
+            "source": {
+              "title": "Greener AI Pastures (The Ophthalmologist)",
+              "url": "https://theophthalmologist.com/issues/2025/articles/september/greener-ai-pastures/",
+              "note": "Secondary coverage of the 2025 published benchmark, not independent experimental replication. Supplied verified research distinguishes the published main-benchmark count from the 2024 preprint count."
+            }
+          },
+          {
+            "claim": "RETFound degrades as image quality worsens and is affected by dataset bias. Whole-model fine-tuning reduces the impact of degradation.",
+            "evidence": "An arXiv preprint tested RETFound on quality subsets of iSee and EyeQ. Performance falls with lower quality, though RETFound is relatively stable. This is not smartphone data and not RETFound-Green. I read it only through a search summary.",
+            "source": {
+              "title": "RETFound under image quality degradation and dataset bias (arXiv 2405.12584)",
+              "url": "https://arxiv.org/html/2405.12584v1",
+              "note": "Closest available test of foundation-model robustness to degraded images."
+            }
+          },
+          {
+            "claim": "Smartphone fundus photography with AI grading can detect DR with high sensitivity, but only with task-specific CNNs on lens-adapter hardware, not foundation models.",
+            "evidence": "Rajalakshmi 2018 enrolled 301 adults with type 2 diabetes at a Chennai tertiary centre and analyzed 296 after five inadequate-photo exclusions. Tropicamide-dilated Remidio Fundus on Phone images were graded by cloud EyeArt. Sensitivity/specificity: any DR 95.8%/80.2%, referable DR 99.3%/68.8%, sight-threatening DR 99.1%/80.4%. This supports a different model/protocol, not RETFound-Green, generic non-dilated capture or offline inference.",
+            "source": {
+              "title": "Automated diabetic retinopathy detection in smartphone-based fundus photography using AI",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/",
+              "note": "Shows smartphone fundus plus AI is viable for DR, with a different model family."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "dataset",
+            "detail": "No evaluation of RETFound-Green, or any retinal foundation model I found, on smartphone-captured retinal images. The benchmarks use clinical fundus photographs. Smartphone images have lower resolution, narrower field, glare and operator-dependent quality, so DR performance on them is unknown.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "Independent replication was not established. The 68/119 wins are from the 2024 preprint; 36 statistically significant main-benchmark wins versus 11/7 are from the July 25, 2025 publication. Different benchmark versions explain the counts, not a contradiction. DR-specific results and independent replication still need evaluation; aggregate wins do not validate smartphone images or deployment.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "citations",
+            "detail": "I could not verify a citation count. The node records 0, which is a placeholder, not a measurement. The Nature Communications version (2025) may be over the 10-citation bar, but I did not confirm this and will not guess.",
+            "severity": "low",
+            "closable": true
+          },
+          {
+            "kind": "feasibility",
+            "detail": "The claim that it runs on a standard smartphone is unverified. The measured results are faster embeddings and smaller storage than RETFound, and I found no on-device benchmark, quantisation or latency test. A ViT-based model is plausibly feasible on a modern phone or in a browser, but this is an engineering inference. Hardware constraint not shown to be broken, and not shown to be met.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "conclusion",
+            "detail": "The robustness evidence (quality degradation, dataset shift) is about RETFound, not RETFound-Green, and comes from a preprint I read only as a summary. It does not support a claim of reliable DR screening on degraded phone images. The idea needs image-quality gating and a fine-tuned head.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "No Malaysian validation was established. Clinical fundus benchmarks from Brazil, India and China do not establish performance across Malay, Chinese, Indian and East Malaysian patients. NHMS 2023 overall adult diabetes prevalence is 15.6% = 9.7% known + 5.9% previously unknown/raised glucose (https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf). NHMS 2019 18.3% overall versus 9.4% known is a category distinction, not a contradiction. Prevalence cannot establish model transfer or a current underserved-market size.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Regulation and practice: I found no MDA (Malaysian Medical Device Authority) registration of any smartphone AI DR tool. A vendor press release (Acer Medical VeriSee DR) reports use in Malaysian hospitals and certifications in Thailand, Indonesia and the Philippines but not Malaysia, and is vendor-sourced. Screening in Malaysia runs through MOH primary care clinics. A MOH health technology assessment (MaHTAS) of handheld fundus cameras found image quality and operator skill drive performance and asked for more validation. Any app would likely count as software as a medical device needing MDA registration, which I did not verify.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Equipment and environment: the MaHTAS review concerns handheld fundus cameras. A phone alone cannot take a retinal photo without a lens adapter or a non-mydriatic setup, so the realistic Malaysian use is a foundation-model backend behind a low-cost adapter at clinics, not a person's own phone. Language is a minor issue, since the model works on images, but any user interface needs Bahasa Malaysia. Connectivity differs between urban and rural Sabah and Sarawak, which favours on-device inference.",
+            "severity": "low",
+            "closable": true
+          }
+        ],
+        "transfer": "Partly transfers. The method is image-based, so language does not matter for the model, and Malaysia's high diabetes burden makes label-efficient DR screening relevant. Nothing was tested in Malaysia, and the benchmarks used clinical fundus photographs from Brazil, India and China, not smartphone images or Malaysian patients. Several differences remain open. Fundus pigmentation across Malay, Chinese and Indian groups is untested. Image quality from lens-adapter phone capture in MOH primary care clinics is untested. The MDA regulatory route for AI software is unverified. A phone cannot photograph the retina unaided. These are recorded as gaps, not reasons to eliminate. A local fine-tuning and validation study on Malaysian smartphone-captured images would close most of them.",
+        "verdict": "keep",
+        "reason": "Keep as a proposed, unvalidated implementation. Self-supervised retinal features and a light DR head have benchmark support, but phone execution, smartphone-image performance and Malaysian transfer are not demonstrated. The 2024 preprint's 68/119 wins and the 2025 publication's 36 statistically significant main-benchmark wins versus 11/7 describe different benchmark versions, not a contradiction. Faster embeddings and reduced embedding storage do not prove phone feasibility. Independent replication and local regulatory status remain open."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Compact self-supervised retinal foundation models for phones",
+          "paperUrl": "https://arxiv.org/abs/2405.00117"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "Klinik Triage Lite: nurse-side DR pre-grader",
+            "pitch": "A browser and phone app that lets an MOH primary-care nurse or medical assistant run a compact retinal foundation-model DR check on fundus photos at the point of care. It gates out poor-quality images and sorts patients into refer or routine. Nurses use it in Bahasa Malaysia and English.",
+            "targetUser": "Nurses and medical assistants running annual diabetic eye screening at MOH Klinik Kesihatan, especially in districts with low screening coverage such as rural Sabah, Sarawak and Pahang.",
+            "form": "Offline-capable web app (PWA) on a phone or clinic laptop. Embeddings are computed in the browser or on the device. A light DR head is fine-tuned locally on Malaysian images.",
+            "hardware": "A smartphone or laptop with a modern browser. Images come from the clinic's existing non-mydriatic fundus camera or from a clip-on phone lens adapter. A phone alone cannot photograph the retina. The adapter or camera is clinic equipment, not something a normal person owns, so this is a clinic-side product on consumer-grade compute.",
+            "coreLoop": "The nurse captures or uploads a fundus photo. The app scores image quality first and asks for a retake if it is poor. This addresses the recorded gap that foundation models degrade on low-quality images. It then computes embeddings on-device with a RETFound-Green-style model and applies a DR head. The head returns no DR, mild, or refer, with an uncertainty flag. The nurse sees the result in BM or English and queues referral for flagged patients. Every case with a human or ophthalmologist grade feeds a local validation set. That set closes the Malaysian-pigmentation and smartphone-image gaps, and it is the evidence an MDA software-as-medical-device registration would need. Accuracy on smartphone-captured images is untested today.",
+            "marketData": [
+              {
+                "claim": "A 2025 Penang diagnostic-audit paper quotes the National Diabetes Registry's 2020 recorded DR proportion; this is not a 2025 whole-population prevalence estimate.",
+                "number": "11.52% (NDR 2020, report published in 2021)",
+                "source": {
+                  "title": "Credentialing & privileging an important factor for diagnostic accuracy of diabetic retinopathy screening in the health clinics of Penang",
+                  "url": "https://e-mjm.org/2025/v80n3/diabetic-retinopathy-screening.pdf",
+                  "note": "Source identity and quoted registry figure verified. The paper's own analysis concerns a 2019 Penang audit; the registry denominator is not all Malaysian adults."
+                }
+              },
+              {
+                "claim": "DR screening coverage among registered diabetics at MOH clinics is low and varies widely by state and district.",
+                "number": "55.9% in 2018, up from 50.0% in 2015",
+                "source": {
+                  "title": "MOH analysis of National Diabetes Registry data (Med J Malaysia 2019 supplement)",
+                  "url": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+                  "note": "Seen via search summary only. Data are from 2018 and may be out of date."
+                }
+              },
+              {
+                "claim": "NHMS 2023 measured overall adult diabetes, including known and previously unknown cases. Historical prevalence is context, not a count of current paying screening customers.",
+                "number": "15.6% overall in 2023 = 9.7% known + 5.9% previously unknown/raised glucose; 2019 overall was 18.3%, with 9.4% known",
+                "source": {
+                  "title": "National Health and Morbidity Survey 2023",
+                  "url": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+                  "note": "Verified categories. Comparing 2023 overall prevalence with 2019 known diabetes alone would incorrectly imply an increase."
+                }
+              },
+              {
+                "claim": "A 2023 Thai lifetime economic model compared deep-learning DR screening with trained human graders; this is modeled cost-effectiveness, not observed pricing or patient willingness to pay.",
+                "number": "Societal base-case saving about US$2.70 per patient; assumed AI prices of US$1–4 remained cost-effective in the model",
+                "source": {
+                  "title": "Cost-utility analysis of deep learning and trained human graders for diabetic retinopathy screening in a nationwide program",
+                  "url": "https://research.google/pubs/cost-utility-analysis-of-deep-learning-and-trained-human-graders-for-diabetic-retinopathy-screening-in-a-nationwide-program/",
+                  "note": "Verified abstract/model framing. Thailand and task-specific deep learning, not Malaysian foundation-model deployment. The currency formatting/conversion of the stated QALY threshold was not independently confirmed. Malaysian patient willingness to pay remains unknown."
+                }
+              },
+              {
+                "claim": "The MOH operates a DR screening module for primary care.",
+                "number": "Not a number. A MOH DR screening module exists.",
+                "source": {
+                  "title": "MOH Diabetic Retinopathy Screening Module",
+                  "url": "https://www.moh.gov.my/moh/resources/Penerbitan/2017/Rujukan/NCD 2017/Diabetic_Retinopathy_Screening_Module.pdf",
+                  "note": "Appeared in search results. I did not read it."
+                }
+              }
+            ]
+          },
+          {
+            "name": "Mata Saya: patient-side result explainer and recall reminder",
+            "pitch": "A Bahasa Malaysia-first phone app. A person with diabetes photographs or uploads the fundus image from an optometrist or health-screening visit. The app runs a compact retinal model on the phone to give a plain-language risk read and reminders to book the annual eye exam. It supports the screening decision and does not diagnose.",
+            "targetUser": "Adults in Malaysia with type 2 diabetes who have had a retinal photo taken at a private optometrist or health-screening package. Many of them skip annual exams because the result was not explained to them.",
+            "form": "Mobile PWA with on-device inference. Consent-based result sharing with the family doctor or clinic. Reminders are by push or WhatsApp-style links.",
+            "hardware": "The user's own smartphone only. It handles an existing photo of a fundus image, such as a file or a photo of a printout. It does not capture the retina. The fundus image must come from a camera at the optometrist or clinic.",
+            "coreLoop": "After a retinal photo is taken at a visit, the person opens the app and imports the image. The app checks quality and warns if a photo of a printout is too degraded to read. Quality gating is essential because the recorded gap is that foundation models degrade on lower-quality images and that smartphone images are untested. On-device embeddings and a DR head produce a risk band with an uncertainty flag. The app explains the result in BM, English, Chinese or Tamil, and nudges a clinic visit if the band is above routine. It sets a 12-month recall reminder. Output is advisory. It likely needs MDA review as software as a medical device, which I did not verify. Performance on re-photographed or screen-captured images is the key unknown.",
+            "marketData": [
+              {
+                "claim": "Historical overall adult diabetes prevalence, including known and previously unknown cases, in Malaysia.",
+                "number": "15.6% in NHMS 2023 = 9.7% known + 5.9% previously unknown/raised glucose",
+                "source": {
+                  "title": "National Health and Morbidity Survey 2023",
+                  "url": "https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf",
+                  "note": "Verified categories; prevalence alone does not establish current screening demand or a paying customer headcount."
+                }
+              },
+              {
+                "claim": "Documented gap this serves: a large share of registered diabetics miss annual DR screening.",
+                "number": "55.9% coverage in 2018, so about 44% not screened that year",
+                "source": {
+                  "title": "MOH analysis of National Diabetes Registry data (Med J Malaysia 2019 supplement)",
+                  "url": "https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf",
+                  "note": "Seen via search summary only. The registry covers MOH clinic patients, not private-sector patients, and it is from 2018."
+                }
+              },
+              {
+                "claim": "DR's share of blindness causes among Malaysian adults aged 50 and over in the 2014 National Eye Survey II.",
+                "number": "10.4% of blindness causes, not DR prevalence or the percentage of older adults who were blind",
+                "source": {
+                  "title": "Estimates of visual impairment and its causes from the National Eye Survey in Malaysia (NESII)",
+                  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0198799",
+                  "note": "Chew et al., PLOS ONE 2018, reporting the 2014 survey. Source and denominator verified; the previously cited news article did not substantiate this number."
+                }
+              },
+              {
+                "claim": "Willingness to pay by patients: not found.",
+                "number": "No data found for Malaysia or the region. I will not estimate one.",
+                "source": {
+                  "title": "Economic evaluation for medical AI: accuracy vs cost-effectiveness in a DR screening case",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10881978/",
+                  "note": "Wang et al., npj Digital Medicine 2024: economic model using 251,535 Chinese patients from 2014–2019 and a 30-year horizon. Tested sensitivity/specificity pairs included 88.2%/90.3% and 96.3%/80.4%, not independent universal minimums of 88.2% and 80.4%. This does not establish a deployment accuracy threshold, Malaysian transfer or patient willingness to pay."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Compact self-supervised retinal foundation models for phones",
+          "paperUrl": "https://arxiv.org/abs/2405.00117"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Klinik Triage Lite: nurse-side DR pre-grader"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Acer Medical VeriSee DR",
+            "url": "https://www.prnewswire.com/apac/news-releases/acer-medical-debuts-verisee-ai-assisted-screening-solutions-at-the-malaysian-ophthalmology-society-annual-congress-302415100.html",
+            "readiness": "shipping",
+            "markets": "Taiwan, Thailand, Indonesia, Malaysia and others (Intel says 13+ countries). In Malaysia, shown at the April 2025 Malaysian Ophthalmology Society congress and being implemented at HUMS (Sabah) and IMU Hospital, per a search summary. MDA registration not confirmed. Vendor says it is certified in Thailand, Indonesia and the Philippines.",
+            "presentInTargetLocale": true,
+            "notes": "Vendor-reported fundus grading and Malaysian hospital trials; not independent performance or national deployment evidence. Acer/Intel demonstrations show a Core Ultra laptop but do not prove exclusive Acer hardware requirements. The marketed 93% accuracy is unverified, as are BM support and MDA registration. Source: https://www.prnewswire.com/apac/news-releases/acer-medical-debuts-verisee-ai-assisted-screening-solutions-at-the-malaysian-ophthalmology-society-annual-congress-302415100.html"
+          },
+          {
+            "name": "Remidio Fundus on Phone FOP NM-10 + Medios AI",
+            "url": "https://valuedsupplier.iapb.org/products/fundus-on-phone-non-mydriatic-fop-nm-10-integrated-artifical-intelligence-solution/",
+            "readiness": "mature",
+            "markets": "India and international markets per vendor sources. EU MDR and Singapore HSA software claims require checking separately from camera clearance; the December 2025 US FOP NM-10 claim was not verified. FDA K251353 is Phelcom Eyer 2, not Remidio or autonomous DR software. Malaysian distribution and MDA registration remain unconfirmed.",
+            "presentInTargetLocale": false,
+            "notes": "Offline on-phone AI on a proprietary smartphone fundus camera, with a JAMA Ophthalmology pilot of offline referable-DR detection. Costs about US$8,000 per one IAPB listing (others say on request). A task-specific CNN bundled with its own hardware, so no device-agnostic or BM nurse workflow. Sources: https://www.prnewswire.com/in/news-releases/remidios-revolutionary-ai-on-a-smartphone-for-referable-diabetic-retinopathy-dr-receives-eu-mdr-class-ii-regulatory-approval-301753950.html ; https://pubmed.ncbi.nlm.nih.gov/31393538/"
+          },
+          {
+            "name": "DR MATA (Qmed vendor platform; MOH identity unconfirmed)",
+            "url": "https://hello.qmed.asia/intelligence-suite/dr-mata",
+            "readiness": "prototype",
+            "markets": "Malaysian vendor offering; routine deployments and MDA registration not verified.",
+            "presentInTargetLocale": true,
+            "notes": "The official Qmed page advertises fundus grading, referral, tracking and recall. It is not merely an unidentified slide deck. Identity with the MOH DR.MATA presentation remains unconfirmed; an MDA footer logo is not registration evidence. Verify procurement and integration before assuming it occupies the MOH pathway."
+
+          },
+          {
+            "name": "DeepDR-type AI-assisted grading systems (MaHTAS review context)",
+            "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/mahtas/FR%20HANDHELD%20FUNDUS%20CAMERA%20AN%20UPDATE.pdf",
+            "readiness": "research-only",
+            "markets": "Reviewed in a 2024 MOH health technology review. No Malaysian commercial deployment found.",
+            "presentInTargetLocale": false,
+            "notes": "Shows high accuracy in the literature. The MaHTAS review concerns handheld fundus cameras and says image quality and operator skill drive performance. It is a technology reference, not a purchasable Malaysian product."
+          }
+        ],
+        "localizationOpportunity": "The proposed niche is a BM/English nurse-facing grader with image-quality gating and local validation, but competitive absence is not established. Acer's March 31, 2025 vendor release reports HUMS/IMU trials and a congress showcase, not nationwide deployment or MDA registration; a displayed Acer laptop does not establish an exclusive hardware dependency. Remidio is a proprietary camera/AI bundle; the US clearance claim was not verified and camera/software authorizations must be checked separately. Qmed's DR MATA advertises grading, referrals, tracking and recall; its identity with MOH slides and routine deployments remain unknown. Language support, local regulation, procurement, hardware feasibility and current pricing require direct checks.",
+        "featureSuggestions": [
+          "Bahasa Malaysia and English UI written for nurses and medical assistants (none of the products found shows BM support; unverified)",
+          "Device-agnostic input: works with the MOH's existing non-mydriatic cameras and cheap clip-on adapters, where Remidio/Medios is bundled with its own camera",
+          "Test an offline-first PWA on intended phones and laptops; neither RETFound-Green phone feasibility nor an exclusive Acer hardware requirement for VeriSee has been established",
+          "Image-quality gate with guided retake before grading, since the MaHTAS review found image quality and operator skill drive performance",
+          "Calibrated uncertainty flag that routes uncertain cases to an ophthalmologist, not forcing a binary result",
+          "Local validation loop: each human-graded case feeds a Malaysian validation set across Malay, Chinese, Indian and East Malaysian populations, which builds the evidence an MDA registration needs",
+          "Referral queue integrated with the MOH DR screening workflow and the National Diabetes Registry (integration feasibility not verified)",
+          "Open, auditable foundation-model backbone (RETFound-Green) with reported subgroup performance by ethnicity and device"
+        ],
+        "verdict": "keep",
+        "reason": "Keep as a proposed validation branch. No competitor's MDA registration, BM interface and routine MOH-clinic deployment were confirmed, which is not proof that none exists. Acer's vendor release establishes Malaysian trial/partnership claims, not broad rollout or exclusive laptop dependence. Remidio's approvals remain jurisdiction-specific vendor claims; Qmed's DR MATA is a documented offering with unverified deployment and MOH identity. Phone execution, adapter-image performance, local validation and procurement remain open. A phone alone cannot photograph the retina."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Compact self-supervised retinal foundation models for phones",
+          "paperUrl": "https://arxiv.org/abs/2405.00117"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Klinik Triage Lite: nurse-side DR pre-grader"
+        }
+      ],
+      "result": {
+        "laymanSummary": "This proposal would help clinic nurses assess retinal photographs and identify cases needing an eye doctor, using a retinal foundation model with a locally trained DR head and quality checks. The model must be tested on Malaysian patients, smartphone-adapter images and the intended phone or laptop; execution on an ordinary phone is not verified. RETFound-Green's cheaper pretraining and embedding metrics do not prove phone readiness. Historical MOH coverage and Sabah registry data do not establish current rural equipment or unmet demand.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the secondary RETFound-Green explainer, distinguishing it from experimental replication. The 2024 preprint reports 75k images, 68/119 wins, 2.7x faster embeddings, 2.6x less embedding storage and pretraining under US$100. Half-the-data compares with DERETFound (~150k); ~400x less compute compares with RETFound-MEH (~900k). The July 25, 2025 publication reports 36 statistically significant main-benchmark wins versus 11/7, a different benchmark version.",
+            "resource": "https://theophthalmologist.com/issues/2025/articles/september/greener-ai-pastures/",
+            "minutes": 15
+          },
+          {
+            "step": 2,
+            "action": "Read the Malaysian context: the MOH DR screening module and the 2025 Med J Malaysia DR screening article. Note who screens, how often, and which referral rules apply. Write down the referral thresholds the app must match.",
+            "resource": "https://www.moh.gov.my/moh/resources/Penerbitan/2017/Rujukan/NCD 2017/Diabetic_Retinopathy_Screening_Module.pdf ; https://e-mjm.org/2025/v80n3/diabetic-retinopathy-screening.pdf",
+            "minutes": 40
+          },
+          {
+            "step": 3,
+            "action": "Read Rajalakshmi 2018: 301 Chennai adults with type 2 diabetes enrolled, 296 analyzed after five inadequate-photo exclusions; tropicamide-dilated Remidio photos used cloud EyeArt. Sensitivity/specificity: any DR 95.8%/80.2%, referable DR 99.3%/68.8%, sight-threatening DR 99.1%/80.4%. This is a different model and protocol, not proof of RETFound-Green phone execution or offline/non-dilated capture.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/",
+            "minutes": 30
+          },
+          {
+            "step": 4,
+            "action": "Read the MaHTAS review of handheld fundus cameras. Focus on the finding that image quality and operator skill drive performance, which justifies your quality gate, and on what validation MOH asked for.",
+            "resource": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/mahtas/FR%20HANDHELD%20FUNDUS%20CAMERA%20AN%20UPDATE.pdf",
+            "minutes": 45
+          },
+          {
+            "step": 5,
+            "action": "Read the RETFound image-quality and dataset-bias preprint. Understand how performance falls with poorer images and why whole-model fine-tuning helps. Note that it tests RETFound, not RETFound-Green.",
+            "resource": "https://arxiv.org/html/2405.12584v1",
+            "minutes": 40
+          },
+          {
+            "step": 6,
+            "action": "Read the 2024 RETFound-Green preprint and the July 25, 2025 Nature Communications version. Distinguish 68/119 preprint wins from 36 statistically significant published main-benchmark wins versus 11/7; different benchmark versions explain the counts. Examine DR-specific tasks rather than the aggregate. The preprint's 2.7x embedding speed and 2.6x embedding-storage reduction are not model size or phone latency. Measure browser execution separately, and treat DR.MATA slides as unverified competitor leads.",
+            "resource": "https://arxiv.org/abs/2405.00117 ; https://events.development.asia/system/files/materials/2026/05/ppt-session-1-f-ngah.pdf",
+            "minutes": 75
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Diabetic retinopathy (DR)",
+            "plainMeaning": "Damage to the small blood vessels at the back of the eye caused by diabetes. It can cause blindness if not caught early."
+          },
+          {
+            "term": "Fundus photo",
+            "plainMeaning": "A picture of the back of the eye. A phone camera alone cannot take one. It needs a fundus camera or a clip-on lens adapter."
+          },
+          {
+            "term": "Non-mydriatic camera",
+            "plainMeaning": "A fundus camera that works without eye drops to widen the pupil. Many MOH clinics already have these."
+          },
+          {
+            "term": "Foundation model",
+            "plainMeaning": "An AI model first taught on a large pile of unlabelled images to learn general features. It is then adapted to a specific task with only a few labelled examples."
+          },
+          {
+            "term": "RETFound / RETFound-Green",
+            "plainMeaning": "RETFound and RETFound-Green learn reusable retinal-image features. The 2024 Green preprint reports cheaper pretraining and reduced embedding storage, not verified phone execution or a measured reduction in model storage."
+          },
+          {
+            "term": "Embedding",
+            "plainMeaning": "A list of numbers the model produces to summarise an image. A small DR classifier (the head) reads these numbers."
+          },
+          {
+            "term": "Fine-tuning / DR head",
+            "plainMeaning": "Fine-tuning is lightly retraining a model on your own labelled images. The DR head is the small final layer that outputs no DR, mild, or refer."
+          },
+          {
+            "term": "Image-quality gating",
+            "plainMeaning": "Checking whether a photo is good enough and asking for a retake if not, before any grading happens."
+          },
+          {
+            "term": "Dataset shift",
+            "plainMeaning": "When the images a model meets in real use look different from its training images, for example different cameras, lighting or skin and retina pigmentation. Accuracy usually drops."
+          },
+          {
+            "term": "Sensitivity / specificity",
+            "plainMeaning": "Sensitivity is the share of people with the disease the tool catches. Specificity is the share of healthy people it correctly clears."
+          },
+          {
+            "term": "Referable DR",
+            "plainMeaning": "DR bad enough that the patient should be sent to an eye specialist."
+          },
+          {
+            "term": "PWA (progressive web app)",
+            "plainMeaning": "A website that installs like an app and keeps working offline."
+          },
+          {
+            "term": "MDA / SaMD",
+            "plainMeaning": "MDA is the Malaysian Medical Device Authority. SaMD is software that counts as a medical device and so needs registration. Whether this app needs it is unverified."
+          },
+          {
+            "term": "MaHTAS",
+            "plainMeaning": "The Malaysian Health Technology Assessment Section, which reviews whether health technologies work and are worth buying for the MOH."
+          }
+        ],
+        "openQuestions": [
+          "Does RETFound-Green, or any retinal foundation model, work for DR on smartphone or lens-adapter images? No study was found. Only your own validation data can answer this.",
+          "What is RETFound-Green's DR-specific performance and independent reproducibility? The win counts are version-specific, not contradictory: 68/119 in the 2024 preprint versus 36 statistically significant main-benchmark wins, with comparator counts 11/7, in the July 25, 2025 publication. Neither validates smartphone execution or captures.",
+          "Does it run fast enough in a phone browser or on a clinic laptop? No on-device latency or quantisation benchmark was found. You have to measure it.",
+          "How does it perform across Malay, Chinese, Indian and East Malaysian patients? There is no Malaysian data.",
+          "What is the status of DR.MATA? It could occupy the MOH slot. Ask MOH or MaHTAS before building.",
+          "Does the app need MDA registration as software as a medical device, and what evidence would the MDA accept? This was not verified.",
+          "Do any competitors, such as Acer VeriSee DR, have a Bahasa Malaysia interface or MDA registration? Not confirmed.",
+          "Would MOH or clinics pay for this, and how much? No Malaysian willingness-to-pay data was found. The Thailand cost-utility study uses a different model type.",
+          "What is the real citation count of the RETFound-Green Nature Communications paper? It was never measured, and the recorded 0 is a placeholder."
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Compact self-supervised retinal foundation models for phones",
+          "paperUrl": "https://arxiv.org/abs/2405.00117"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Mata Saya: patient-side result explainer and recall reminder"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "Acer Medical VeriSee DR",
+            "url": "https://www.biospectrumasia.com/index.php/news/55/25805/taiwans-startup-acer-medical-debuts-verisee-ai-assisted-screening-solutions.html",
+            "readiness": "shipping",
+            "markets": "Certifications listed by the company are Thailand, Indonesia and the Philippines. In Malaysia it is in trial or partnership at HUMS and IMU Hospital, and it was shown at the MSO congress in April 2025. I found no MDA registration. All of this is vendor press-release sourcing (also https://www.taiwannews.com.tw/news/6072861).",
+            "presentInTargetLocale": true,
+            "notes": "Clinician-facing software that grades fundus images in hospitals. It is not patient-facing, has no explainer or recall, and I saw nothing on BM support. It is a partial competitor on screening AI, not on the patient-side use case."
+          },
+          {
+            "name": "EyRIS SELENA+ (Singapore)",
+            "url": "https://nst.com.my/amp/lifestyle/heal/2020/10/634539/ai-detect-retinal-diseases",
+            "readiness": "mature",
+            "markets": "Singapore is its home market. In Malaysia, OasisEye Specialists signed an MoU with EyRIS in 2020 (NST). Another source says Topcon will distribute it in 18 Southeast and South Asian countries. I did not confirm a Malaysian rollout or MDA status.",
+            "presentInTargetLocale": true,
+            "notes": "Clinic-deployed cloud AI that reads retinal images and returns a clinician report. There is no patient-owned app, no on-device inference and no recall reminders in what I read. The deployment is a single private ophthalmology centre, as far as I found."
+          },
+          {
+            "name": "Remidio Medios DR AI (India)",
+            "url": "https://valuedsupplier.iapb.org/products/fundus-on-phone-non-mydriatic-fop-nm-10-integrated-artifical-intelligence-solution/",
+            "readiness": "shipping",
+            "markets": "Vendor/listing evidence for a clinician-facing camera and AI bundle. Malaysian availability and jurisdiction-specific software authorization were not verified.",
+            "presentInTargetLocale": false,
+            "notes": "Documented as an integrated smartphone-fundus camera offering, not a validated patient-owned printout-import app. The previous PMC6166894 mapping did not substantiate the claimed authorization or performance. No universal sensitivity/specificity threshold for this proposed app follows from the listing. Patient explanations, recall features and current regulatory status require direct verification."
+          },
+          {
+            "name": "SMART (Simple Mobile AI Retina Tracker)",
+            "url": "https://endocrinenews.endocrine.org/ai-powered-mobile-retina-tracker-screens-for-diabetic-eye-disease-with-99-accuracy/",
+            "readiness": "research-only",
+            "markets": "US research-group conference coverage (ENDO 2025); public release, Malaysian availability and independent validation were not verified.",
+            "presentInTargetLocale": false,
+            "notes": "Closest in concept to an upload-and-get-a-result app. The 99% accuracy figure comes from a conference interview, not a peer-reviewed validation, and I could not verify it."
+          },
+          {
+            "name": "Oculus3n (AI Tinkerers KL hackathon entry)",
+            "url": "https://kuala-lumpur.aitinkerers.org/hackathons/h_2YdqIPR1yZs/entries/ht_YaECyjAOd7s",
+            "readiness": "prototype",
+            "markets": "Kuala Lumpur hackathon concept. It is not a commercial product.",
+            "presentInTargetLocale": true,
+            "notes": "Community health workers capture images and AI flags people for referral. It is not patient-facing and is not a company."
+          }
+        ],
+        "localizationOpportunity": "I found no patient-side product in Malaysia that does these things. The patient imports an existing optometrist or screening-package fundus photo, gets a plain-language result in Bahasa Malaysia, English, Chinese or Tamil, and gets a 12-month recall reminder. The AI products I found (VeriSee, EyRIS SELENA+) are clinician-facing, run in hospitals or private clinics, and send results to the clinic, not the patient. Remidio and SMART are tied to hardware or are research-only, and are not shown to be available in Malaysia. This is a limited search: five standard queries, and I did not check the MDA registry, the Malaysian app stores, or private-sector screening packages directly. The absence of a patient app is therefore unconfirmed. Two risks could change the answer. Clinic vendors could add a patient portal or reminder layer. MDA registration as software as a medical device is unverified for any of these tools, including this one.",
+        "featureSuggestions": [
+          "Patient-owned import of an existing fundus photo, including a photo of a printout, with no dedicated camera hardware",
+          "Image-quality gating that refuses to give a risk band when a re-photographed printout is too degraded, which none of the products I found were reported to do for patient-supplied images",
+          "Plain-language results in Bahasa Malaysia, English, Chinese and Tamil. I found no BM patient output on any competitor",
+          "A 12-month recall reminder that books the next annual exam, covering the private optometrist and screening-package patients that MOH registry follow-up misses",
+          "Consent-based sharing of the result with the family doctor or clinic, controlled by the patient",
+          "On-device inference so the image never leaves the phone, which suits patients with poor connectivity in rural Sabah and Sarawak",
+          "An explicit uncertainty flag on every risk band, with advice to see a clinician when the model is unsure"
+        ],
+        "verdict": "keep",
+        "reason": "Keep. Competitors that exist (VeriSee, EyRIS) are clinician-facing and sit in hospitals or clinics. Remidio is hardware-tied and not shown to be in Malaysia. SMART is research-only. I found no patient-facing, multilingual, on-device explainer with recall reminders for Malaysia, but my search was limited to five standard queries. I did not check the MDA registry or app stores, so I cannot confirm that no such app exists. The main risks are MDA software-as-a-medical-device registration, which I did not verify, and unproven accuracy on re-photographed or screen-captured images. The second is a recorded research gap, not a reason to eliminate."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Compact self-supervised retinal foundation models for phones",
+          "paperUrl": "https://arxiv.org/abs/2405.00117"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Mata Saya: patient-side result explainer and recall reminder"
+        }
+      ],
+      "result": {
+        "laymanSummary": "This idea proposes a Malaysian phone app that imports an existing retinal photograph, explains an advisory risk result and reminds the user about the next eye check. A RETFound-Green-style model is a candidate, but ordinary-phone execution, Malaysian accuracy and performance on re-photographed printouts or screens are unverified. Its 2024 cheaper-pretraining and embedding-storage results do not prove phone readiness. Quality rejection, clinical validation and regulatory review are needed; it must not diagnose or replace clinical screening.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read how AI grading of retinal photos performs in DR screening (systematic review): sensitivity of at least 85% for referable DR, with specificity varying. This is the accuracy bar your app must respect. Read the abstract and discussion only.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10399100/",
+            "minutes": 30
+          },
+          {
+            "step": 2,
+            "action": "Read Rajalakshmi 2018 as a specific historical pipeline, not proof of today's generic phone AI: 301 adults enrolled/296 analyzed in Chennai after five inadequate-photo exclusions, tropicamide dilation, Remidio Fundus on Phone and cloud EyeArt. Sensitivity/specificity was 95.8%/80.2% any DR, 99.3%/68.8% referable DR and 99.1%/80.4% sight-threatening DR. It does not validate offline RETFound-Green or printout imports.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5997766/",
+            "minutes": 30
+          },
+          {
+            "step": 3,
+            "action": "Compare RETFound-Green versions, not conflicting headlines. The 2024 preprint reports 75k images, 68/119 wins (comparators 21/13), 2.7x faster embedding extraction, 2.6x less embedding storage and pretraining under US$100. Half-the-data is relative to DERETFound (~150k), while ~400x less compute is relative to RETFound-MEH (~900k). The July 25, 2025 publication reports 36 statistically significant main-benchmark wins versus 11/7, a different benchmark version. Neither measures phone execution.",
+            "resource": "https://theophthalmologist.com/issues/2025/articles/september/greener-ai-pastures/ then https://arxiv.org/abs/2405.00117",
+            "minutes": 60
+          },
+          {
+            "step": 4,
+            "action": "Read the RETFound image-quality and dataset-bias study. Pull out which quality degradations hurt performance, and use that to design your quality gate and your test set of re-photographed printouts.",
+            "resource": "https://arxiv.org/html/2405.12584v1",
+            "minutes": 45
+          },
+          {
+            "step": 5,
+            "action": "Skim the original RETFound paper (Nature 2023) for what self-supervised pretraining and fine-tuning mean, and how a DR head is trained from few labels.",
+            "resource": "https://www.nature.com/articles/s41586-023-06555-x",
+            "minutes": 60
+          },
+          {
+            "step": 6,
+            "action": "Check the Malaysian regulatory path: start at the MDA product classification guideline (5th edition, 2025) and the SaMD training announcement, then confirm with MDA whether an advisory-only explainer app counts as a medical device.",
+            "resource": "https://mda.gov.my/index.php/documents/ukk/3918-gd-of-product-classification-5th-ver-2025/file and https://portal-cloud.mda.gov.my/index.php/announcement/1584-youre-invited-to-our-upcoming-training-session-fundamentals-of-software-as-a-medical-device-samd",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Diabetic retinopathy (DR)",
+            "plainMeaning": "Damage to the tiny blood vessels at the back of the eye caused by high blood sugar. It can lead to blindness, but early treatment prevents the worst outcomes."
+          },
+          {
+            "term": "Fundus photo",
+            "plainMeaning": "A picture of the back of the inside of the eye, taken by a special camera at an optometrist or clinic. A phone alone cannot take one."
+          },
+          {
+            "term": "Referable DR",
+            "plainMeaning": "DR bad enough that the person should be sent to an eye specialist. This is the usual thing screening AI tries to detect."
+          },
+          {
+            "term": "Sensitivity / specificity",
+            "plainMeaning": "Sensitivity is the share of people with the disease that the test catches. Specificity is the share of healthy people it correctly clears."
+          },
+          {
+            "term": "Foundation model",
+            "plainMeaning": "A large AI model first trained on lots of unlabelled images to learn general features, then adapted to a specific task with little labelled data."
+          },
+          {
+            "term": "Self-supervised pretraining",
+            "plainMeaning": "Training an AI by having it fill in or reconstruct hidden parts of images, so it learns without human-written labels."
+          },
+          {
+            "term": "RETFound / RETFound-Green",
+            "plainMeaning": "RETFound-Green's 2024 preprint used 75,000 public images: half DERETFound's ~150,000, with ~400x less compute than RETFound-MEH (~900,000 images). Faster embeddings and less embedding storage do not establish phone execution or model-storage savings."
+          },
+          {
+            "term": "Embedding",
+            "plainMeaning": "A list of numbers a model produces to summarise an image. A small DR classifier can then be trained on those numbers."
+          },
+          {
+            "term": "Linear probe / DR head",
+            "plainMeaning": "A small, simple classifier added on top of the frozen model's embeddings to predict the DR grade."
+          },
+          {
+            "term": "Dataset shift",
+            "plainMeaning": "When the images the model sees in real use look different from its training images, for example photos of printouts or different ethnic groups, so accuracy drops."
+          },
+          {
+            "term": "Quality gating",
+            "plainMeaning": "A check that rejects blurry, glary or too-degraded images instead of giving a possibly wrong answer."
+          },
+          {
+            "term": "On-device inference",
+            "plainMeaning": "Running the AI on the user's phone, so the image never leaves it and it works without internet."
+          },
+          {
+            "term": "SaMD (software as a medical device)",
+            "plainMeaning": "Software that counts as a medical device in law because of what it is meant to do. In Malaysia the regulator is the Medical Device Authority (MDA)."
+          }
+        ],
+        "openQuestions": [
+          "How well does RETFound-Green, or any retinal foundation model, detect DR on photos of printouts or screens? I found no study, and this is the central unknown.",
+          "What is RETFound-Green's DR-specific performance on patient-supplied images? The counts describe different benchmark versions: 68/119 wins with comparators 21/13 in the 2024 preprint, versus 36 statistically significant main-benchmark wins with comparators 11/7 in the July 25, 2025 publication. Neither validates printout/screen inputs or phone execution.",
+          "Does RETFound-Green actually run fast enough on a normal phone or in a browser (quantised, with latency numbers)? I found no on-device benchmark.",
+          "What is its citation count? I could not verify one, so the 0 in the node is a placeholder, not a measurement.",
+          "Does it work on Malay, Chinese and Indian Malaysian eyes? Nothing was tested on Malaysian data.",
+          "Does an advisory-only explainer app need MDA registration as SaMD? My search did not find MDA's AI-specific guidance. Two podcast promos mention draft AI guidance, which I could not confirm. Ask MDA directly.",
+          "Is there really no patient-side competitor in Malaysia? My checks were limited to a few searches and I did not check app stores or the MDA registry.",
+          "Will patients pay for it or follow reminders? I found no willingness-to-pay data, and I will not estimate one.",
+          "What do clinics and optometrists do with patient-shared results, and who is liable if the app says 'low risk' wrongly?",
+          "Use NHMS 2023 categories correctly: 15.6% overall adult diabetes = 9.7% known + 5.9% previously unknown/raised glucose; about 3.6 million is a public estimate, not a precise primary count (https://iku.nih.gov.my/images/nhms2023/report-nhms-2023.pdf). NHMS 2019 18.3% overall versus 9.4% known is not a contradiction. MOH health-clinic T2 diabetes coverage of 55.9% in 2018 versus 50.0% in 2015 comes from https://www.e-mjm.org/2019/v74s2/pst-83-84.pdf. Current national/private coverage is unknown; do not combine these years/populations into an underserved-market count. The unrelated 10.4% blindness statistic remains unverified."
+        ]
+      }
+    }
+  ]
+}

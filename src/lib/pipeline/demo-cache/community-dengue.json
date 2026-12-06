@@ -1,0 +1,1222 @@
+{
+  "version": 1,
+  "sampleKey": "community-dengue",
+  "topic": "early warning of dengue outbreaks from community reports",
+  "params": {
+    "localization": "Malaysia",
+    "language": "english, malay",
+    "gapsAllowed": true,
+    "goodHardwareOnly": true,
+    "initBranch": 2,
+    "productBranch": 2,
+    "citationCount": 10
+  },
+  "capturedAt": "2026-12-01T02:44:01.138Z",
+  "model": "sonnet",
+  "costUsd": 2.2563707,
+  "records": [
+    {
+      "action": "SEARCH",
+      "lineage": [],
+      "result": {
+        "ideas": [
+          {
+            "title": "Search and social-media activity leads reported dengue cases",
+            "summary": "Dengue-related Google searches can help estimate current case counts before official reporting is complete. In Brazil, Google Trends alone had the lowest RMSE in 12 of 26 reporting units, RMSPE in 17 and log score in 18. Combining official data and Google Trends was not uniformly better. Social-media timing varies by city; these results do not validate future outbreak alarms or Malaysian transfer.",
+            "mechanism": "Symptom-related searches may provide a timely proxy while clinical notifications remain incomplete. A nowcast learns the relationship between search interest and reported incidence to estimate current cases. News coverage and unequal internet use can also drive the signal, so lead time cannot be assumed.",
+            "whatIsNew": "The 2025 Brazil study evaluates rolling state-level current-case nowcasts and provides the public Dengue Tracker dashboard. Earlier social-media work shows retrospective associations with variable timing, not a universal forecast horizon.",
+            "evidence": {
+              "design": "Source-checked Xiao et al. rolling weekly evaluation of case-only (DC), Google Trends-only (GT), combined DC+GT, InfoDengue and naive previous-week nowcasts. Training uses a rolling 156-week window excluding the latest four incomplete weeks.",
+              "population": "Brazil, March 3, 2024–January 12, 2025: 46 scheduled weekly windows, skipping week 24; 26 units comprising 25 states plus the Federal District, excluding Espirito Santo. Nsoesie et al. additionally studied retrospective tweet-case relationships in Rio, Belo Horizonte and Sao Paulo.",
+              "result": "GT had the lowest RMSE in 12/26 units, RMSPE in 17/26 and log score in 18/26. Rio RMSE: GT 1903.36, DC+GT 2068.78, DC 6044.89, InfoDengue 8468.87, naive previous week 4372.11. Rio RMSPE: GT 0.28 versus naive 1.24; GT 95%/50% interval coverage 0.98/0.53. Nsoesie et al. reported Rio tweets peaking two weeks before cases, but cases preceded tweets by one week in Sao Paulo and Belo Horizonte.",
+              "limitations": "These are current-case nowcasts, not validated future outbreak alarms. The evaluation is in Brazil over March 2024–January 2025, not a held-out multi-season Malaysian validation. Combined models are not uniformly better. Search and social users are not representative and media attention can confound signals. The paper's Methods says case completeness takes 15 weeks while Discussion says 10 weeks; this discrepancy remains unresolved. Malaysian transfer and citation counts remain unverified."
+            },
+            "maturity": "replicated",
+            "paper": {
+              "title": "Dengue nowcasting in Brazil by combining official surveillance data and Google Trends information",
+              "authors": "Yang Xiao, Guilherme Soares, Leonardo Bastos, Rafael Izbicki, Paula Moraga",
+              "year": 2025,
+              "venue": "PLOS Neglected Tropical Diseases 19(8):e0012501, August 18, 2025",
+              "citations": 0,
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/",
+              "language": "english"
+            }
+          },
+          {
+            "title": "Citizen-submitted mosquito reports as early-warning signal",
+            "summary": "Expert-reviewed citizen mosquito reports can detect vector presence and invasion beyond trap coverage. In Spain, Mosquito Alert contributed to detection in 175 of 274 newly detected municipalities, including overlap with other methods. The source-checked study supports mosquito surveillance, not dengue-incidence prediction.",
+            "mechanism": "Residents act as distributed sensors for mosquito presence. Geolocated, expert-reviewed reports with reporting-effort adjustment help estimate encounters and detect invasion. Whether changes in these reports precede dengue cases in endemic Malaysia remains an untested hypothesis.",
+            "whatIsNew": "Citizen reporting expands the geographic reach of professional vector sampling. A reported Bangladesh rollout in 2025 remains unverified and is not evidence of validated dengue early warning.",
+            "evidence": {
+              "design": "Source-checked Palmer et al. comparison of expert-reviewed citizen reports with ovitrap surveillance and reporting-effort-adjusted encounter models in Spain, 2014–2015.",
+              "population": "Spain, Aedes albopictus: 1,558 ovitraps; 1,976 expert-confirmed/probable reports for early warning; 4,767 reliable reports for the encounter model.",
+              "result": "Of 274 newly detected municipalities, citizen reports alone detected 108 (39%); including overlap they contributed to 175 (64%). Encounter AUC was 0.78 against observed eggs and 0.85 against modeled ovitrap results. Early detection was 53/112 (47% sensitivity), with approximately 97% specificity conditional on trap assumptions. Estimated costs were €1.23 versus €9.36/km²/month under sampled-area/time and Murcia trap-cost assumptions.",
+              "limitations": "The study measures mosquito presence/invasion, not dengue-incidence prediction. Sensitivity and specificity depend on ovitrap assumptions. Costs use sampled area and time, not national area or a national-budget calculation, and do not establish Malaysian willingness to pay. Reporting effort, engagement, geography and species identification bias the data. Malaysian transfer, Bangladesh rollout and citation counts remain unverified."
+            },
+            "maturity": "single-study",
+            "paper": {
+              "title": "Citizen science provides a reliable and scalable tool to track disease-carrying mosquitoes",
+              "authors": "John R. B. Palmer, Aitana Oltra, Francisco Collantes, Juan Antonio Delgado, Javier Lucientes, Sarah Delacour, Mikel Bengoa, Roger Eritja, Frederic Bartumeus",
+              "year": 2017,
+              "venue": "Nature Communications 8:916, October 24, 2017",
+              "citations": 0,
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+              "language": "english"
+            }
+          }
+        ],
+        "searchNotes": "Research was captured once and source-checked for offline use. Findings are deduplicated by mechanism: symptom-seeking digital traces and citizen vector sightings. Xiao et al. 2025 (PMC12373277), Palmer et al. 2017 (PMC5655677) and Nsoesie et al. (PMC5222536) have verified primary identities and the reported findings described here. Citation counts remain 0 as unverified placeholders, not measured counts or threshold judgments. Verified 2025 Malaysian case totals and DataReportal metrics are distinguished from unchecked search figures, historical competitor announcements and search-indexed later work. Malaysian predictive transfer, future outbreak-alarm performance, current non-portal app availability and willingness to pay remain unresolved."
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Search and social-media activity leads reported dengue cases",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "Google Trends improves current-case nowcasts in many Brazilian reporting units; combining it with official counts is not uniformly better. Dengue Tracker presents these nowcasts, not validated future outbreak alarms.",
+            "evidence": "Yang Xiao, Guilherme Soares, Leonardo Bastos, Rafael Izbicki and Paula Moraga, PLOS NTD 19(8):e0012501, August 18, 2025. Evaluation: March 3, 2024–January 12, 2025, 46 scheduled weekly windows with week 24 skipped, 25 states plus the Federal District (26 units), excluding Espirito Santo. Rolling 156-week training excludes the latest four incomplete weeks. GT had the lowest RMSE in 12/26 units, RMSPE in 17/26 and log score in 18/26. Rio RMSE: GT 1903.36, DC+GT 2068.78, case-only DC 6044.89, InfoDengue 8468.87, naive previous week 4372.11. Rio RMSPE: GT 0.28 versus naive 1.24; GT 95%/50% interval coverage 0.98/0.53. Methods says 15 weeks to case completeness while Discussion says 10 weeks; unresolved discrepancy. No validated Malaysian transfer or future outbreak alarms; citation count remains unverified.",
+            "source": {
+              "title": "Dengue nowcasting in Brazil by combining official surveillance data and Google Trends information",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/",
+              "note": "Source-checked primary PMC paper; current-case nowcasts, not validated future outbreak alarms. Citation count unverified."
+            }
+          },
+          {
+            "claim": "Combining Google and Twitter signals gave slightly better dengue estimates in Rio de Janeiro than either alone. Official data are slow: about 25% of cases are entered after a week, and under 50% after two weeks.",
+            "evidence": "Mizzi et al., arXiv 2112.12101, a preprint. I saw only search-summary text, and the peer-review status and citation count are unverified. The result is one city in one country.",
+            "source": {
+              "title": "Faster indicators of dengue fever case counts using Google and Twitter",
+              "url": "https://arxiv.org/pdf/2112.12101",
+              "note": "Rio de Janeiro Google plus Twitter models. Reporting delay figures."
+            }
+          },
+          {
+            "claim": "Dengue tweet volume is retrospectively associated with cases, but timing differs between Brazilian cities; there is no universal two-week forecast.",
+            "evidence": "Nsoesie et al., PLOS Currents, December 7, 2016 (copyright 2017), reported Belo Horizonte 81.41% variance explained with r=0.90 and Rio 56.36% with r=0.68. These are as reported; the Rio percentage/correlation pair is internally inconsistent. Rio's social-media peak preceded cases by two weeks, whereas Sao Paulo and Belo Horizonte case peaks preceded tweets by one week. Retrospective associations do not validate prospective outbreak alarms; citation count unverified.",
+            "source": {
+              "title": "Social Media as a Sentinel for Disease Surveillance: What Does Sociodemographic Status Have to Do with It?",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5222536",
+              "note": "Source-checked Nsoesie et al. primary paper; city-specific retrospective timing and reported sociodemographic associations."
+            }
+          },
+          {
+            "claim": "Search-based dengue tracking has a long history, but its usefulness varies by place and climate. Google Dengue Trends was launched in 2011, and a Mexico study found its state-level usefulness highly variable.",
+            "evidence": "Review of internet-search dengue tracking. Related studies in India and Indonesia reported high correlations with surveillance data. These are in-sample correlations, and I did not verify the details.",
+            "source": {
+              "title": "Advances in using Internet searches to track dengue",
+              "url": "https://arxiv.org/pdf/1612.02812",
+              "note": "Review of Google Dengue Trends and the variability of results across settings."
+            }
+          },
+          {
+            "claim": "Malaysia has the digital substrate for the signal. Social media identities were about 25.1 million in January 2025, equal to 70.2% of the population.",
+            "evidence": "DataReportal January 2025: 34.9 million internet users (97.7%) and 25.1 million social-media identities (70.2%). Identities are deduplicated estimates that may not represent unique people, not raw account counts. Platform-level X or TikTok figures were not verified.",
+            "source": {
+              "title": "Digital 2025: Malaysia",
+              "url": "https://datareportal.com/reports/digital-2025-malaysia",
+              "note": "National social media and internet penetration."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "transfer",
+            "detail": "No study I found links Google Trends or social-media volume to dengue in Malaysia. Three searches turned up none, though I could not search Google Scholar or PubMed directly. The evidence is Brazil-heavy, with some from India, Indonesia and Mexico. Malaysia differs in several ways. Dengue circulates year-round with its own seasonality. The country is far smaller than Brazil and has fewer reporting units, so there are fewer data points per state. Official notifications feed MOH surveillance and the MYSA iDengue portal, whose reporting delay needs local measurement; the MyDengue alias and app availability are unverified. Brazil's current-case nowcasts and city-specific retrospective tweet timing do not establish a Malaysian two-week lead.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Language. The Brazilian work uses Portuguese keywords. Malaysian queries and posts mix Malay, English, Chinese and Tamil, with code-switching and slang (for example 'demam denggi', 'denggi', 'sakit denggi'). Keyword lists and classifiers must be built and validated for this mix. Google Trends also has a minimum volume threshold for small areas, and Malaysian state-level search volume may be too low for reliable weekly series.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Platform mix and data access. The Twitter/X evidence comes from Brazil, where Twitter was widely used and its API was open at the time. Malaysian conversation is probably concentrated on Facebook, WhatsApp, TikTok and Instagram, which do not offer open research APIs. X's free API access has also been restricted since the Brazilian studies. I could not confirm Malaysian X or TikTok user numbers. The practical signal in Malaysia is therefore probably Google Trends or opt-in community reports, not tweets.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "citations",
+            "detail": "Citation counts for the anchor paper and related studies remain 0 as unverified placeholders. No count was measured, so the 10-citation threshold cannot be assessed; age is not evidence of a count.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "The source-checked Xiao evaluation spans March 3, 2024–January 12, 2025, with 46 scheduled windows and week 24 skipped, not a validated multi-season Malaysian test. Rolling 156-week training excludes four incomplete weeks. Combined models are not uniformly better. The Methods' 15-week versus Discussion's 10-week case-completeness statement is unresolved. Broader transfer, seasonal stability and media-driven false alarms need testing.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "conclusion",
+            "detail": "The evidence supports nowcasting case counts. It does not show validated outbreak-onset alerts, which are what an 'early warning' needs. Lead time over official data is shown by correlation and cross-correlation, not by tested alert performance (sensitivity, false-alarm rate, lead days). This is a gap in the idea's central claim, not a fatal flaw.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "dataset",
+            "detail": "Malaysian data are the bottleneck. Weekly district-level case counts are not freely available at the granularity needed. Public MOH figures and the official MYSA iDengue portal exist; iDengue displays MOH case data updated daily. Research access and granularity remain unverified. The MyDengue alias, current app availability and citizen fever-report capability are not established. Google Trends data are free and a normal laptop can pull them, but the series are sampled and normalised, so results can vary between pulls.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "other",
+            "detail": "Bias. Search and social-media users are not representative. Rural and older people are under-represented, and the authors say queries do not replace surveillance where internet access is limited. Malaysia has high internet penetration, so this is a smaller concern than in many countries, but I did not quantify it.",
+            "severity": "low",
+            "closable": false
+          }
+        ],
+        "transfer": "The mechanism (people search and post within days of symptoms, and official reporting lags) is plausible in Malaysia and does not depend on Brazil. It has not been tested there. The biggest differences are language (Malay, English, Chinese and Tamil mixed, with code-switching), platform mix (Facebook, WhatsApp and TikTok are closed to researchers, and X access is now restricted), small-area Google Trends volume, and Malaysia's national reporting system and its lag. Dengue in Malaysia is endemic and year-round, and tropical dengue in Brazil is also endemic, so the dynamics are similar. Lead times and accuracy cannot be assumed to carry over. Google Trends is the most portable signal, because it is free and needs no platform API. Inference runs on a laptop or in a browser. The Brazilian model is a regression or ML nowcast on a few series, so the hardware constraint is met. No Malaysia-specific evidence was found, so this is a recorded transfer gap, not a reason to eliminate the idea.",
+        "verdict": "keep",
+        "reason": "The mechanism is plausible and replicated in Brazil across several studies. A Google Trends nowcast is light enough for a laptop or browser, so the hardware constraint holds. There is no fatal flaw. The gaps are recorded for Malaysia and are closable by building it: no local validation, Malay and mixed-language keywords, closed platforms, no tested outbreak-onset alarms, and unverified citation counts. Primary Xiao and Nsoesie findings are source-checked; other search-summarized evidence and citation counts remain unverified. No validated Malaysian transfer or future outbreak alarms are established."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Search and social-media activity leads reported dengue cases",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "DenggiRadar: Google Trends nowcast dashboard for health officers",
+            "pitch": "A free web dashboard that combines public Malay/English dengue search-interest series with lagged MOH weekly counts to show a state-level nowcast, with its own running validation scorecard.",
+            "targetUser": "District and state health officers, local-council vector-control teams, and health journalists who track dengue week by week.",
+            "form": "Web app (browser dashboard, no install). A weekly refresh job feeds a small regression that runs on a laptop or in the browser.",
+            "hardware": "A laptop or phone with a web browser. Nothing else.",
+            "coreLoop": "Once a week an officer opens the dashboard. It pulls Google Trends series for a curated Malay/English/Chinese/Tamil keyword list (e.g. 'denggi', 'demam denggi', 'sakit denggi', 'dengue symptoms') and pairs them with the latest public MOH epidemiological-week counts, which lag. A regression nowcast estimates the current week's cases per region and flags when the signal crosses a threshold. The officer sees the nowcast, the lead the signal had in past seasons, and the false-alarm rate, then exports a chart for a briefing. Every flag is stored and compared with the later official count, and a public scorecard is published. The scorecard is intended to test Malaysian nowcast accuracy and prospective alarm performance; use alone does not establish either. The Brazilian source validates current-case nowcasts, not future outbreak alarms. Open gaps: Google Trends minimum-volume limits may force aggregation to multi-state regions; series are sampled and normalised so pulls vary; media coverage can cause false alarms; I did not verify what weekly district-level MOH data can be accessed for research.",
+            "marketData": [
+              {
+                "claim": "A 2026 epidemiological-week-35 search figure remains unverified; it does not establish growth or market size.",
+                "number": "Unchecked: 65,979 cases and 62 deaths; 32 prior-period deaths search-corroborated only. Case comparator and +66% claim not established.",
+                "source": {
+                  "title": "Dengue cases soar 66pc, deaths hit 62 in Malaysia, almost double 2025 toll (Malay Mail)",
+                  "url": "https://www.malaymail.com/amp/news/malaysia/2026/09/09/dengue-cases-soar-66pc-deaths-hit-62-in-malaysia-almost-double-2025-toll/234576",
+                  "note": "Direct article access was blocked. Search corroborated 32 comparison deaths only; 65,979 cases and 62 deaths remain unverified. No checked case comparator or percentage increase."
+                }
+              },
+              {
+                "claim": "Cases swing sharply year to year, which is why an early signal is wanted. 2025 vs 2024 totals.",
+                "number": "55,399 (2025) vs 122,423 (2024), a 54.7% fall",
+                "source": {
+                  "title": "Malaysia records steep drop in dengue cases in 2025 - Zahid (NST)",
+                  "url": "https://www.nst.com.my/amp/news/nation/2026/02/1383729/malaysia-records-steep-drop-dengue-cases-2025-zahid",
+                  "note": "Source-checked NST report dated February 23, 2026: 55,399 cases in 2025 versus 122,423 in 2024, a 54.7% decline. The 118,291 snapshot remains unreconciled, not an interchangeable annual total."
+                }
+              },
+              {
+                "claim": "Historical search-summarized Malaysian illness-cost estimates remain unverified and are not current willingness to pay or a software market.",
+                "number": "Unverified historical estimates: about US$56 million / US$2.03 per capita (adjusted) and about US$102 million for 2009; their reconciliation is not established.",
+                "source": {
+                  "title": "Use of multiple data sources to estimate the economic cost of dengue illness in Malaysia (Shepard et al.)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3516253",
+                  "note": "Historical search-summarized estimates from PMC3516253, not independently confirmed. No draft-report explanation is established. Keep separate from 2010 control costs; not current willingness to pay or software-market sizing."
+                }
+              },
+              {
+                "claim": "Historical search-summarized 2010 vector-control costs remain unverified, not a demonstrated software budget or willingness to pay.",
+                "number": "Unverified historical search figures: US$73.5 million (2010), 0.03% of GDP, US$1,591 per reported case.",
+                "source": {
+                  "title": "Dengue vector control cost study (PMC4703248)",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4703248",
+                  "note": "Historical search-summarized figures, not independently confirmed from PMC4703248. Not current willingness to pay or software-market sizing; do not add to 2009 illness costs."
+                }
+              },
+              {
+                "claim": "Willingness to pay is not established. The buyers would be government agencies. I found no price data for similar surveillance tools in Malaysia.",
+                "number": "Not found",
+                "source": {
+                  "title": "Not found",
+                  "url": "https://www.moh.gov.my",
+                  "note": "No evidence of willingness to pay; I could not verify one."
+                }
+              }
+            ]
+          },
+          {
+            "name": "Jiran Denggi: neighbourhood symptom and breeding-site reporting for resident associations",
+            "pitch": "A phone web app (no app-store install) where residents of a taman or flat log fever clusters and Aedes breeding spots, so Rukun Tetangga and residents' committees get an early 'cluster forming here' alert before official notifications arrive.",
+            "targetUser": "Rukun Tetangga committees, residents' associations and joint management bodies (JMB) that already run anti-dengue gotong-royong, and their members.",
+            "form": "Mobile-first progressive web app, with a WhatsApp-style share card for the community group chat. No platform API is needed, which sidesteps the closed-platform gap.",
+            "hardware": "A smartphone with a browser; no extra hardware or claimed adoption percentage.",
+            "coreLoop": "A resident opens the link from their neighbourhood group chat and taps a one-minute form in Malay or English: 'someone in my household has fever', or 'found stagnant water here', with an optional photo and a pinned lane or block, not a house. The app aggregates reports by neighbourhood. When fever reports in a small area pass a threshold within a few days, the committee gets a digest and a suggested gotong-royong checklist, and residents get an alert. Neighbourhoods see only counts, never names. Reporters are told that the app is not a diagnosis and should see a doctor if symptoms persist. This builds the opt-in 'community report' dataset the research is missing. Open gaps: no evidence yet that self-reported fever predicts dengue (many fevers are not dengue); the signal needs enough users per neighbourhood to work; false alarms and privacy under PDPA need design and legal review; no validated lead time over MOH notifications or iDengue; sustaining reports is untested.",
+            "marketData": [
+              {
+                "claim": "The digital substrate exists. Social media identities in Malaysia in January 2025 and internet users.",
+                "number": "25.1 million social media identities (70.2% of population); 34.9 million internet users (97.7%)",
+                "source": {
+                  "title": "Digital 2025: Malaysia (DataReportal)",
+                  "url": "https://datareportal.com/reports/digital-2025-malaysia",
+                  "note": "Source-checked DataReportal January 2025: 34.9M internet users (97.7%) and 25.1M social-media identities (70.2%). Identities are deduplicated estimates that may not equal unique people, not raw accounts."
+                }
+              },
+              {
+                "claim": "Phone/browser access is the hardware requirement; the indexed device-use figures do not establish its population reach.",
+                "number": "Device-use percentages omitted: indexed DOSM figures and their denominator remain unchecked.",
+                "source": {
+                  "title": "DOSM ICT release (indexed data; denominator unverified)",
+                  "url": "https://www.dosm.gov.my/uploads/release-content/file_20260423113121.pdf",
+                  "note": "Unchecked indexed DOSM data, not verified theSun evidence. No phone or laptop percentage is asserted."
+                }
+              },
+              {
+                "claim": "A Melaka official attributed a reported dengue decline to community action; this is not controlled evidence of causation.",
+                "number": "52% decline headline confirmed; no verified case-count pair or causal effect estimate.",
+                "source": {
+                  "title": "Bernama: Melaka Rukun Tetangga and dengue cases",
+                  "url": "https://www.bernama.com/en/news.php/?id=2468897",
+                  "note": "Bernama article 2468897 headline confirms 52%. Official attribution only, not a controlled study; the inconsistent 800-versus-2,200 pair is not used."
+                }
+              },
+              {
+                "claim": "A search-summarized residential-breeding share remains unverified and cannot establish neighbourhood-market size.",
+                "number": "Unchecked search figure: more than 70% of breeding sites in residential premises.",
+                "source": {
+                  "title": "Dengue on the rise: Over 42,000 cases, 34 deaths reported so far this year (The Star)",
+                  "url": "https://www.thestar.com.my/news/nation/2026/07/10/dengue-on-the-rise-over-42000-cases-34-deaths-reported-so-far-this-year-says-health-ministry",
+                  "note": "Search-summarized MOH statement, not independently verified. The residential share is not proven sizing or causal evidence."
+                }
+              },
+              {
+                "claim": "The size of the Rukun Tetangga / residents' association market and willingness to pay were not found. I found no count of RT areas or JMBs and no price points.",
+                "number": "Not found",
+                "source": {
+                  "title": "Not found",
+                  "url": "https://www.thestar.com.my/news/nation/2026/06/15/community-dengue-control",
+                  "note": "Page returned for community dengue control, but I could not confirm any count or WTP figure."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Search and social-media activity leads reported dengue cases",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "DenggiRadar: Google Trends nowcast dashboard for health officers"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "iDengue (official MYSA portal with MOH case data)",
+            "url": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "readiness": "shipping",
+            "markets": "Malaysia; official portal confirmed. MyDengue alias, current mobile-app availability and download counts unverified.",
+            "presentInTargetLocale": true,
+            "notes": "The official MYSA portal displays MOH case data updated daily, confirmed by the Malaysian PLOS reference. It is a case-based baseline and possible data partner. No verified search-interest nowcast, prospective alarm scorecard or citizen fever-report feature is established. Historical mobile GPS-alert coverage does not prove current app availability."
+          },
+          {
+            "name": "Contageo (student-built citizen-reporting / prediction app)",
+            "url": "https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "readiness": "prototype",
+            "markets": "Malaysia. Press articles only (2014–2016 era); I could not confirm it is still available or maintained.",
+            "presentInTargetLocale": true,
+            "notes": "Historic GovInsider announcement describes citizen breeding-ground, bite and fogging reports combined with government data for proposed hotspot prediction. This is not the Malaysian PLOS field study or proof of current validated deployment. Present availability, accuracy and operation remain unverified."
+          },
+          {
+            "name": "AIME (Dr Dhesi Baha Raja, AI outbreak forecasting)",
+            "url": "https://govinsider.asia/innovation/malaysian-creates-dengue-prediction-app/",
+            "readiness": "beta",
+            "markets": "Malaysian founder. Press says it was used in Rio de Janeiro and São Paulo. Whether it is deployed or sold in Malaysia is unverified.",
+            "presentInTargetLocale": false,
+            "notes": "Claims 84–88% accuracy and 2–3 months' warning. These figures come from the developer and press and have no independent validation that I could find. It appears to use climate and other data, not search interest. It is a paid or commercial model, not a free public dashboard with a scorecard. I did not confirm the product is on sale in Malaysia."
+          },
+          {
+            "name": "Academic Malaysian forecasting models (Selangor LSTM / Bayesian early-warning, IMR/MOH climate model)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11570709",
+            "readiness": "research-only",
+            "markets": "Malaysia (Selangor and Central Region), published papers only. I found no deployed tool.",
+            "presentInTargetLocale": true,
+            "notes": "These models use climate and case data, not search or community signals. I did not confirm that MOH runs any of them operationally. They are research demos and not competing products. They show that officers are interested in forecasts."
+          },
+          {
+            "name": "Mosqlimate (arbovirus forecasting platform)",
+            "url": "https://www.eurekalert.org/news-releases/1110126",
+            "readiness": "beta",
+            "markets": "Brazil-focused research platform. Not available for Malaysia as far as I can tell.",
+            "presentInTargetLocale": false,
+            "notes": "A web dashboard with a data store and model and prediction registries. It is a research platform and is not commercial. Its model registry and forecast comparison idea resembles the public scorecard, but it has no Malaysian data, no Malay keywords and no Google Trends nowcast that I could confirm."
+          },
+          {
+            "name": "OUCRU dengue forecasting platform (Vietnam) and LSHTM Global Dengue Observatory",
+            "url": "https://www.lshtm.ac.uk/newsevents/news/2026/first-global-early-warning-system-dengue-launches",
+            "readiness": "beta",
+            "markets": "OUCRU: Vietnam with local partners. LSHTM: a global monthly dashboard, which I did not confirm covers Malaysia at state or district level.",
+            "presentInTargetLocale": false,
+            "notes": "Both are academic. They run on official data, climate and models, not search interest. They have no Malay-language search layer and no Malaysian state-level weekly view that I could verify. The global dashboard is monthly, so it is too slow for weekly officer briefings."
+          },
+          {
+            "name": "UC San Diego DIRE dashboard",
+            "url": "https://today.ucsd.edu/story/uc-san-diego-turns-research-into-tool-governments-can-use-to-predict-and-plan-for-disease",
+            "readiness": "prototype",
+            "markets": "Built for governments, with Bangalore a reported case-study location. I found no Malaysian availability.",
+            "presentInTargetLocale": false,
+            "notes": "Estimates the commodities, personnel and costs needed for outbreak response. It is a planning tool and does not nowcast from search data. Not a direct competitor."
+          },
+          {
+            "name": "Dengue Tracker (Brazil, Xiao et al.)",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/",
+            "readiness": "shipping",
+            "markets": "Brazil only, with Portuguese keywords. This is the closest match in mechanism: Google Trends plus official counts for state-level nowcasts.",
+            "presentInTargetLocale": false,
+            "notes": "Xiao et al.'s verified 2025 Brazilian current-case nowcasts are the model for the idea. GT was best on RMSE in 12/26, RMSPE in 17/26 and log score in 18/26; combined models were not uniformly better. The evaluation does not validate Malaysian transfer or future outbreak alarms. Malaysian deployment and localisation are unconfirmed, not proven absent."
+          }
+        ],
+        "localizationOpportunity": "No verified Malaysian product in the captured evidence combines multilingual Google Trends with MOH counts and a public weekly nowcast scorecard. Xiao et al.'s Brazilian current-case nowcasts do not validate future alarms or Malaysian transfer, and combining signals was not uniformly better. The official MYSA iDengue portal displays MOH cases updated daily; MyDengue alias and current mobile-app availability remain unverified. Contageo is a historical concept announcement, not the Malaysian PLOS study or proof of current deployment. AIME and other unopened competitor claims remain historical/search-summarized and unverified. Opportunity: validate local keywords, reporting delays, uncertainty and alarm performance. Weekly district-level research access and willingness to pay remain unknown. Readiness labels outside the confirmed portal are historical assessments; false locale flags mean unconfirmed availability, not proven absence.",
+        "featureSuggestions": [
+          "Weekly state-level nowcast from Malay, English, Chinese and Tamil search terms. No product I found does this.",
+          "A public running scorecard that stores each flag and later compares it with the official count: sensitivity, false-alarm rate and lead time. No competitor publishes this.",
+          "Outbreak-onset alerts with measured lead days, not only case-count curves or hotspot maps.",
+          "A media-hype filter that separates news-driven search spikes from symptom-driven ones, to cut false alarms.",
+          "Uncertainty bands and repeated Google Trends pulls averaged to handle sampling variation.",
+          "One-click briefing export (chart and short Malay/English summary) for officers and journalists.",
+          "Test whether official iDengue case/hotspot data and climate inputs improve the nowcast; combining signals is not uniformly better in the Brazilian study.",
+          "Free to use on a laptop or phone browser with no install and no platform API keys."
+        ],
+        "verdict": "keep",
+        "reason": "Keep: no verified Malaysian multilingual search-nowcast scorecard was established. iDengue is a confirmed official case-based portal; Contageo and other non-portal deployment claims are historical/unverified. Xiao's Brazilian current-case nowcasts support testing, not validated Malaysian transfer or future outbreak alarms. MOH data access, present incumbent availability and willingness to pay remain open; unconfirmed availability is not absence."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Search and social-media activity leads reported dengue cases",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "DenggiRadar: Google Trends nowcast dashboard for health officers"
+        }
+      ],
+      "result": {
+        "laymanSummary": "When people feel sick or worried about dengue, they often search for it online days before the health ministry's official case count catches up, because official reports lag by weeks. This tool would track how much Malaysians search for dengue words in Malay, English, Chinese and Tamil, combine that with the latest official counts, and show health officers a guess of how many cases there are right now in each region. It would also keep a public record of every warning it gave and whether it turned out right, so people can see whether it can be trusted, because this has not yet been tested in Malaysia.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read Google's own FAQ on what Trends numbers mean: sampling, the 0-100 scaling, and why low-volume terms show 0 or look noisy. This explains the tool's main limits (small states, pull-to-pull variation) before any paper.",
+            "resource": "https://support.google.com/trends/answer/4365533",
+            "minutes": 20
+          },
+          {
+            "step": 2,
+            "action": "Read the review of using internet searches to track dengue. Focus on the history (Google Dengue Trends, shut down in 2015), where search signals worked, and where they failed.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519005/",
+            "minutes": 45
+          },
+          {
+            "step": 3,
+            "action": "Read Xiao et al. 2025: March 3, 2024–January 12, 2025, 46 scheduled windows with week 24 skipped, 26 units (25 states plus Federal District; Espirito Santo excluded), rolling 156-week training excluding four incomplete weeks. GT wins RMSE in 12/26, RMSPE in 17/26 and log score in 18/26. Rio RMSE: GT 1903.36, DC+GT 2068.78, DC 6044.89, InfoDengue 8468.87, naive 4372.11; RMSPE GT 0.28 versus naive 1.24, GT 95%/50% coverage 0.98/0.53. Distinguish current-case nowcasts from future outbreak alarms; examine the unresolved Methods 15-week versus Discussion 10-week case-completeness discrepancy.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/",
+            "minutes": 90
+          },
+          {
+            "step": 4,
+            "action": "Look at the live Dengue Tracker publications page for the Brazilian system. Note how it presents nowcasts and what a Malaysian version would need to copy or change.",
+            "resource": "https://diseasesurveillance.github.io/dengue-tracker/publications.html",
+            "minutes": 30
+          },
+          {
+            "step": 5,
+            "action": "Read the Yang et al. 2017 five-country search-plus-case-count study (Mexico, Brazil, Thailand, Singapore, Taiwan) and the Philippines Google Trends dengue study. These are the nearest to Malaysia's setting. Compare how the signal behaves in Southeast Asia against Brazil.",
+            "resource": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306840/",
+            "minutes": 60
+          },
+          {
+            "step": 6,
+            "action": "Pull the Google Trends series for 'denggi', 'demam denggi' and 'dengue symptoms' for Malaysia, by state, at https://trends.google.com. Check by hand which states return usable weekly data. Then check what weekly MOH dengue counts are publicly available at the Ministry of Health site. This tests the two biggest unknowns, data volume and data access.",
+            "resource": "https://trends.google.com/trends/explore?geo=MY&q=denggi",
+            "minutes": 60
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Nowcast",
+            "plainMeaning": "An estimate of what is happening right now, made before official numbers arrive. It is different from a forecast, which looks ahead."
+          },
+          {
+            "term": "Reporting lag",
+            "plainMeaning": "The delay between someone getting sick and that case showing up in official statistics. In the Brazil work, about a quarter of cases were entered after a week, and fewer than half after two weeks (Mizzi et al. preprint; I saw only a summary)."
+          },
+          {
+            "term": "Google Trends index",
+            "plainMeaning": "A relative 0-100 score of search interest, scaled so that the peak in the chosen time and place is 100. It is not a count of searches. It comes from a sample, so repeated pulls can differ, especially for rarely searched words (Google's FAQ)."
+          },
+          {
+            "term": "Epidemiological week (epi week)",
+            "plainMeaning": "The standard numbered week used in health reporting, so counts from different years line up."
+          },
+          {
+            "term": "Outbreak-onset alarm",
+            "plainMeaning": "A flag saying an outbreak has started. This is different from estimating case counts. The evidence found supports the second, not the first."
+          },
+          {
+            "term": "Sensitivity and false-alarm rate",
+            "plainMeaning": "Sensitivity is the share of real outbreaks the alarm caught. The false-alarm rate is how often it fired when there was no outbreak. The planned public scorecard would track both."
+          },
+          {
+            "term": "Lead time",
+            "plainMeaning": "How much earlier a signal moves than case counts. Nsoesie et al.'s retrospective Rio social peak led cases by two weeks, but Sao Paulo and Belo Horizonte case peaks led tweets by one week. This is not a universal two-week forecast; Malaysia is untested."
+          },
+          {
+            "term": "Media-driven spike",
+            "plainMeaning": "A jump in searches caused by news coverage rather than by people who are ill. It causes false alarms."
+          },
+          {
+            "term": "Naive baseline",
+            "plainMeaning": "A deliberately simple comparison, such as assuming this week equals last week's official figure. A model must beat it to be worth using."
+          },
+          {
+            "term": "Endemic",
+            "plainMeaning": "Present all year round in a place, as dengue is in Malaysia, rather than arriving in clear seasonal waves."
+          }
+        ],
+        "openQuestions": [
+          "Does the search signal lead MOH counts in Malaysia, and by how long? Malaysian validation remains absent from the captured evidence.",
+          "Is Malaysian search volume high enough for usable weekly series at state level, or only for groups of states? This is the Google Trends minimum-volume limit, and only a test pull will settle it.",
+          "What weekly MOH dengue data can be accessed for research, at what geographic level, and how long does it lag? I could not verify this.",
+          "Do Brazil's March 2024–January 2025 nowcast results hold across later seasons and in Malaysia, and how should the paper's 15-week versus 10-week case-completeness discrepancy be resolved?",
+          "Can the system issue outbreak-onset alarms with a tolerable false-alarm rate? The evidence found supports estimating case counts, not alarms.",
+          "How can news-driven search spikes be told apart from illness-driven ones?",
+          "Do Malay, Chinese and Tamil search terms and code-switched spellings need separate handling, and which keywords actually work?",
+          "Would government buyers pay for a nowcast dashboard, at what price and with what procurement requirements? Historical illness/control costs and unchecked 2026 figures do not establish a software market.",
+          "What are the verified citation counts for the anchor and related papers? Recorded zeros are unverified placeholders, so the 10-citation threshold remains unknown.",
+          "Is AIME (the Malaysian-founded forecaster) or any other incumbent already used by MOH? I could not confirm."
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Search and social-media activity leads reported dengue cases",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Jiran Denggi: neighbourhood symptom and breeding-site reporting for resident associations"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "iDengue (official MYSA portal with MOH case data)",
+            "url": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "readiness": "mature",
+            "markets": "Malaysia; official MYSA portal confirmed. Current mobile-app availability, MyDengue alias and install counts unverified.",
+            "presentInTargetLocale": true,
+            "notes": "MOH case data are displayed and updated daily, confirmed by the Malaysian PLOS reference. This is the official case-based baseline; a citizen fever-report feature is not established. Historical GPS-alert app announcements do not confirm present features or availability. Any lead over official notifications must be measured locally."
+          },
+          {
+            "name": "Contageo",
+            "url": "https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "readiness": "prototype",
+            "markets": "Malaysia (described as built by students on government data)",
+            "presentInTargetLocale": true,
+            "notes": "Closest historical concept overlap: GovInsider describes a student app proposing case, breeding-ground, bite and fogging reports with government data for hotspot prediction. Not the PLOS field study or proof of current validated deployment. Current listing, user base, funding, maintenance, install requirements and resident-association workflows remain unverified."
+          },
+          {
+            "name": "Fight the Bite (Universiti Malaya)",
+            "url": "https://spm.um.edu.my/2018/07/05/fight-the-bite-version-1-1-1/",
+            "readiness": "prototype",
+            "markets": "Malaysia (university project, version 1.1.1 dated 2018)",
+            "presentInTargetLocale": true,
+            "notes": "Universiti Malaya's historical July 5, 2018 announcement for version 1.1.1, not UNIMAS. Current availability and maintenance are unverified. Education/search-and-destroy features are historical descriptions; no verified fever-cluster signal or neighbourhood aggregation is established."
+          },
+          {
+            "name": "mDengue (Monash Malaysia / SEACO)",
+            "url": "https://www.monash.edu.my/seaco/news/2016/soft-launch-of-mdengue-application-and-website-in-segamat",
+            "readiness": "research-only",
+            "markets": "Malaysia; historical 2016 Segamat soft launch. Current rollout and maintenance unverified.",
+            "presentInTargetLocale": true,
+            "notes": "Official Monash Malaysia/SEACO historical announcement of an application and website. It is not automatically the same project as the UTM journal M-Dengue proposal. Current availability and feature overlap remain unverified."
+          },
+          {
+            "name": "Mosquito Alert",
+            "url": "https://www.ages.at/en/research/project-highlights/mosquito-alert",
+            "readiness": "shipping",
+            "markets": "Spain/Europe; historical Bangladesh September 2025 rollout claim at https://www.gavi.org/vaccineswork/bangladesh-has-dengue-fighting-mobile-app and Hong Kong localisation remain unverified. Malaysian availability not established.",
+            "presentInTargetLocale": false,
+            "notes": "Citizen-science app for reporting Aedes sightings and breeding sites, with expert review. It is research-led and covers vectors, not human fever symptoms, and is not aimed at resident committees. Not confirmed available in Malay or in Malaysia. I did not check the app stores, so a Malaysian listing may exist."
+          },
+          {
+            "name": "Kidenga (University of Arizona)",
+            "url": "https://guides.uflib.ufl.edu/zika",
+            "readiness": "beta",
+            "markets": "US and Mexico border region, launched 2016 (Skoll Foundation and CDC grants). Current status unverified.",
+            "presentInTargetLocale": false,
+            "notes": "Combines mosquito activity with user-reported symptoms, which is the same mechanism as Jiran Denggi. It is a 2016-era grant-funded project, not available in Malaysia or in Malay as far as I found. Possibly discontinued; I could not confirm."
+          },
+          {
+            "name": "Brazil Dengue Tracker / Google Trends nowcasting",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/",
+            "readiness": "prototype",
+            "markets": "Brazil only",
+            "presentInTargetLocale": false,
+            "notes": "Verified Xiao et al. 2025 Brazilian Google Trends/current-case nowcasts, not a validated social-media forecast or citizen fever-report product. GT was best on RMSE in 12/26, RMSPE in 17/26 and log score in 18/26; combined models were not uniformly better. Malaysian transfer and future outbreak-alarm performance are unverified; current Malaysian availability is unconfirmed, not proven absent."
+          }
+        ],
+        "localizationOpportunity": "Malaysia has a confirmed official iDengue case-based portal and historical citizen-reporting concepts, including Contageo, not verified present deployments. The proposed niche is committee-first, no-install, opt-in fever/breeding-site reporting with gotong-royong workflows and privacy-aware counts. MozzHub is a 2023 web-based development/user-testing project, so a blanket claim that all incumbents require installation is unsupported. Monash/SEACO mDengue and Universiti Malaya Fight the Bite are distinct historical projects; current availability remains unverified. Mosquito Alert's verified Spanish presence/invasion evidence does not validate dengue prediction; Bangladesh rollout and foreign localisation/availability claims remain unchecked. No verified committee-market size or willingness to pay is established. False locale flags mean unconfirmed availability, not proven absence.",
+        "featureSuggestions": [
+          "Committee-first workflow: digest and suggested gotong-royong checklist for Rukun Tetangga, residents' associations and JMBs, rather than individual-user alerts",
+          "No-install PWA and share card for committee workflows; do not assume all competitors need installation, since MozzHub is web-based development",
+          "Household fever-cluster counts at lane or block level, aggregated with a threshold, with no names shown (PDPA-friendly)",
+          "Combines fever reports and breeding-site reports in one neighbourhood view; existing products do one or the other",
+          "Malay-first UI with English, and Chinese and Tamil options, fitted to local housing types (taman, flat, JMB)",
+          "Validate against accessible MOH notifications/iDengue data and prospectively report lead time and false alarms; incumbent scorecard availability is unverified",
+          "Follow-up loop: show residents what the committee did after an alert (fogging requested, checklist done) to sustain reporting",
+          "Clear not-a-diagnosis messaging and a link to official MOH notification channels, with an escalation path to the district health office"
+        ],
+        "verdict": "keep",
+        "reason": "Keep: a committee-first fever-cluster workflow remains worth testing against the confirmed iDengue case-based portal and historical reporting concepts. Current Contageo and other non-portal app availability are unverified, not absent. Palmer's Spanish study supports mosquito presence/invasion, not dengue prediction. No validated Malaysian lead time, association-market size or willingness to pay is established. An ordinary phone browser meets the hardware requirement."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Search and social-media activity leads reported dengue cases",
+          "paperUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12373277/"
+        },
+        {
+          "stage": "IMPL",
+          "title": "Jiran Denggi: neighbourhood symptom and breeding-site reporting for resident associations"
+        }
+      ],
+      "result": {
+        "laymanSummary": "Dengue case reports can be incomplete at first, but the delay in Malaysia must be measured rather than assumed from Brazil. Brazilian searches help estimate current cases and Spanish citizen photos help detect mosquitoes; neither proves future dengue-outbreak warning in Malaysia. Jiran Denggi would let neighbours report fevers and standing water through a shared phone link, with any committee warning treated as an unvalidated signal until tested against later official cases.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the official MYSA iDengue portal displaying MOH cases updated daily. Distinguish the confirmed case-based portal from unverified MyDengue aliases and mobile-app availability. Measure local reporting delay before claiming an earlier fever-cluster signal.",
+            "resource": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "minutes": 20
+          },
+          {
+            "step": 2,
+            "action": "Read the historical GovInsider alert-app and Contageo announcements. Treat described report types as historical concepts, not proof of present availability or validation. Compare the proposed committee-first, no-install fever-cluster workflow; Contageo is not the Malaysian PLOS field study.",
+            "resource": "https://govinsider.asia/intl-en/article/malaysia-launches-dengue-alerts-app and https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "minutes": 30
+          },
+          {
+            "step": 3,
+            "action": "Read the verified Palmer et al. 2017 Mosquito Alert study: Spain 2014–2015, 1,558 ovitraps, 1,976 early-warning reports and 4,767 encounter-model reports. Citizen-only detection was 108/274 municipalities (39%), including overlap 175/274 (64%); encounter AUC 0.78/0.85 and conditional early-detection sensitivity 53/112 (47%), specificity approximately 97%. It tests mosquito presence, not fever reports or dengue prediction. The Bangladesh rollout, identification-accuracy claims and retention figures remain unchecked.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+            "minutes": 30
+          },
+          {
+            "step": 3.5,
+            "action": "Reference: Abdullah et al., PLOS ONE 20(2):e0316564, February 3, 2025. Fieldwork at two Selangor hostels, February 6–August 6, 2023, found dengue-case associations inconclusive because cases were underreported. This is not Contageo validation.",
+            "resource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316564",
+            "minutes": 0
+          }
+        ],
+        "keyTerms": [],
+        "openQuestions": []
+      }
+    },
+    {
+      "action": "BREAK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Citizen-submitted mosquito reports as early-warning signal",
+          "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677"
+        }
+      ],
+      "result": {
+        "support": [
+          {
+            "claim": "Expert-reviewed citizen reports extend mosquito-presence and invasion detection beyond ovitrap coverage; this does not demonstrate dengue-incidence prediction.",
+            "evidence": "John R. B. Palmer, Aitana Oltra, Francisco Collantes, Juan Antonio Delgado, Javier Lucientes, Sarah Delacour, Mikel Bengoa, Roger Eritja and Frederic Bartumeus, Nature Communications 8:916, October 24, 2017. Spain 2014–2015: 1,558 ovitraps, 1,976 expert-confirmed/probable early-warning reports and 4,767 reliable encounter-model reports. Of 274 newly detected municipalities, citizen reports alone detected 108 (39%); including overlap, 175 (64%). Encounter AUC 0.78 against observed eggs and 0.85 against modeled ovitrap results. Early detection 53/112 (47% sensitivity), approximately 97% specificity conditional on trap assumptions. €1.23 versus €9.36/km²/month uses sampled area/time and Murcia trap-cost assumptions, not a national budget/area calculation or Malaysian willingness to pay.",
+            "source": {
+              "title": "Citizen science provides a reliable and scalable tool to track disease-carrying mosquitoes (PMC5655677)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+              "note": "Spain 2014–2015 Mosquito Alert vs ovitrap comparison; supports the vector-presence claim only, not dengue incidence."
+            }
+          },
+          {
+            "claim": "Citizen-science vector reporting has been sustained and adopted at national level in Spain, but is viewed as a complement to field sampling.",
+            "evidence": "Later indexed work in Insects 16(9):904 (2025) reports Mosquito Alert integration into Spain's national plan in 2023 and supports combining citizen and professional surveillance. This is search-indexed verification only, not a primary full-text check or a finding of the 2017 paper. The one-third-discoveries figure remains unchecked and is not asserted.",
+            "source": {
+              "title": "Insects 16(9):904 (2025), later Mosquito Alert analysis; indexed verification only",
+              "url": "https://www.mdpi.com/2075-4450/16/9/904",
+              "note": "2023 national-plan integration is supported only by later indexed 2025 work. DOI 10.1038/s41598-024-52040-4 belongs to Garrido et al.'s 2024 Spanish trap study, not this analysis."
+            }
+          },
+          {
+            "claim": "A Malaysian residence-level field study found dengue-case associations with adult Aedes indices inconclusive because cases were underreported.",
+            "evidence": "Mohd Hardy Abdullah et al., PLOS ONE 20(2):e0316564, February 3, 2025. Fieldwork February 6–August 6, 2023, at two hostels in Jeram and Bukit Raja, Selangor, over 26 weeks. Dengue-case associations were inconclusive due to underreporting. This is a field study, not a Contageo validation or evidence that citizen reports predict cases.",
+            "source": {
+              "title": "Temporal associations between microclimate, adult Aedes mosquito indices, and dengue cases at the residence level in Malaysia: Implications for targeted interventions",
+              "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316564",
+              "note": "Source-checked Abdullah et al. field study; the historic GovInsider Contageo announcement is a separate source, not this paper."
+            }
+          }
+        ],
+        "gaps": [
+          {
+            "kind": "conclusion",
+            "detail": "The evidence concerns Aedes albopictus presence and encounter probability, not dengue incidence. I found no published test that citizen mosquito reports predict or lead dengue case counts. 'Vector density precedes cases' is plausible but unshown for this signal. A Malaysian 2025 PLOS ONE field study found the link between Aedes indices and dengue cases inconclusive because cases were underreported, so the vector-to-case link is weak even with professional data.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "citations",
+            "detail": "The paper's citation count remains 0 as an unverified placeholder, not a measured zero. The 10-citation threshold is unconfirmed; no count is inferred from the paper's age.",
+            "severity": "low",
+            "closable": false
+          },
+          {
+            "kind": "reproducibility",
+            "detail": "The Spain result comes from the Mosquito Alert team that also runs the system, and later Spanish work is from the same group. I found no independent reproduction by another team or in another country, and none for Aedes aegypti.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "other",
+            "detail": "Reporting bias: reports cluster where people live and are engaged. Lay species identification is error-prone, so AI plus expert validation is needed. Effort correction is required before reports can serve as a time series. The Spanish evidence shows the method finds invasions, not that it tracks week-to-week density in an endemic setting.",
+            "severity": "medium",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "No published test of this approach in Malaysia. The only Malaysian citizen-reporting app I found, Contageo, had not been officially launched when reported and I found no published results. Dengue-case-linked validation is entirely missing there.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Spain studied an invading, seasonal Aedes albopictus in a temperate climate. Malaysia is tropical with year-round endemic Aedes aegypti and albopictus, so the main Spanish success (detecting invasion) does not apply. Value would have to come from density or hotspot change, which was not tested. Malaysia also already has dense official dengue case notification, so the citizen signal must add value over it.",
+            "severity": "high",
+            "closable": true
+          },
+          {
+            "kind": "transfer",
+            "detail": "Localization: apps would need Malay, English, and likely Chinese and Tamil interfaces. Photo species identification may need retraining on Aedes aegypti images from Malaysian housing. Reporting bias patterns in high-rise urban housing are unknown. Data-sharing and privacy rules for geolocated reports and coordination with Ministry of Health vector-control practice were not verified.",
+            "severity": "medium",
+            "closable": true
+          }
+        ],
+        "transfer": "Partly carries over, with large differences. (1) Species and ecology: Spain's study tracked an invading, seasonal Aedes albopictus in a temperate climate. Malaysia is tropical, has year-round Aedes aegypti and albopictus, and dengue is endemic. The invasion-detection value, which was the main Spanish success, mostly does not apply because the vector is already everywhere. A useful signal would have to be changes in density or hotspots, which was not tested. (2) Baseline: Malaysia already has official dengue case surveillance that is denser than Spain's vector-only setting, so the citizen signal must beat or add to case data. The Spanish study does not show that. (3) Reporting incentives and urban form: high-rise and dense housing and engagement levels differ from Spain, and bias patterns are unknown. (4) Language: Malay, English and other languages are needed, and species identification may need retraining on Aedes aegypti images. (5) Infrastructure: the mechanism needs only an ordinary phone camera/browser. No smartphone-penetration percentage is required or established here. (6) Regulation and practice: local control practice (fogging, vector index surveys, community programmes) and data and privacy rules would need agreement; I did not verify specifics. Net: the vector-reporting mechanism is technically portable, but the claim that it gives dengue early warning in Malaysia is untested.",
+        "verdict": "keep",
+        "reason": "No fatal flaw. Vector detection by citizen reports works and runs on ordinary phones. The gaps are the missing link from reports to dengue cases, no independent reproduction, no Malaysian test, and the difference between Spain's invasion setting and Malaysia's endemic one. These are recorded as gaps, not grounds for elimination. The 2017 primary identity, samples and reported metrics are source-checked. Citation counts, later indexed adoption details and Malaysian predictive transfer remain unverified or limited as noted."
+      }
+    },
+    {
+      "action": "MOCK",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Citizen-submitted mosquito reports as early-warning signal",
+          "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677"
+        }
+      ],
+      "result": {
+        "implementations": [
+          {
+            "name": "BlokWatch: condo and neighbourhood Aedes check-in",
+            "pitch": "A phone web app (PWA) with a Malay/English/Chinese/Tamil interface that lets residents of a condo or taman snap breeding sites and bites in 10 seconds. Management committees and residents' associations get a weekly 'hotspot heat' for their own block, with a nudge to clear water traps before it spreads.",
+            "targetUser": "Residents and management committees (JMB/MC) of high-rise condos and landed-housing neighbourhoods in the Klang Valley. Secondary users are Rukun Tetangga and residents' association volunteers. The July 63.5% case-share search figure is unverified and does not size this user base.",
+            "form": "Mobile-first progressive web app, plus a WhatsApp-link share flow. No app-store install.",
+            "hardware": "Any smartphone with a camera and browser. No extra devices.",
+            "coreLoop": "A resident opens a link shared in the block's WhatsApp group and takes a photo of standing water, a larvae-filled container or a mosquito, and the phone adds GPS or a block or floor label. On-device or cloud image triage flags likely Aedes breeding sites. The app corrects for reporting effort (reports per active user per week) and shows the block a simple weekly traffic-light trend against its own baseline. The committee gets a checklist ('clear flower-pot trays, roof gutters') and can export a report to the local council or district health office. Report counts are later compared with district dengue notifications to test the unproven report-to-case link. That test is the research gap this product is built to produce data for.",
+            "marketData": [
+              {
+                "claim": "Verified annual case totals show a decline in 2025; unchecked death and 2026 search figures do not establish renewed growth or paid demand.",
+                "number": "Verified: 55,399 cases in 2025 versus 122,423 in 2024, a 54.7% decline. Unverified search figures: 47 versus 117 deaths; 58,079 cases at 2026 EW32 and 56.2% increase.",
+                "source": {
+                  "title": "Malaysia records steep drop in dengue cases in 2025 - Zahid (NST)",
+                  "url": "https://www.nst.com.my/amp/news/nation/2026/02/1383729/malaysia-records-steep-drop-dengue-cases-2025-zahid",
+                  "note": "Source-checked February 23, 2026 annual case totals. The 118,291 snapshot remains unreconciled. Death counts came from unchecked Star search summaries; EW32 figures from https://www.malaymail.com/amp/news/malaysia/2026/08/21/dengue-cases-surge-56pc-as-moh-warns-of-nationwide-spread/232144 are not independently verified or proven market sizing."
+                }
+              },
+              {
+                "claim": "A July 2026 search-summarized Klang Valley case share is unverified and does not prove the size of the condo/committee market.",
+                "number": "Unchecked search figure: 63.5% of cases in Selangor, Kuala Lumpur and Putrajaya.",
+                "source": {
+                  "title": "Malaysia records over 42,000 dengue cases, 34 deaths this year amid sharp rise in Klang Valley (Malay Mail)",
+                  "url": "https://www.malaymail.com/news/malaysia/2026/07/10/malaysia-records-over-42000-dengue-cases-34-deaths-this-year-amid-sharp-rise-in-klang-valley-says-moh/227090",
+                  "note": "The 63.5% July Klang Valley share is an unchecked search figure, not independently verified against MOH data and not proven market sizing."
+                }
+              },
+              {
+                "claim": "Separate historical search-summarized control and illness costs remain unverified; neither establishes savings, current software-market size or willingness to pay.",
+                "number": "Unverified, separate estimates: US$73.5M vector control in 2010 (0.03% GDP; US$1,591 per reported case); about US$102M illness cost in 2009. No harmonized annual sum.",
+                "source": {
+                  "title": "Cost of Dengue Vector Control Activities in Malaysia (PMC4703248)",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4703248/",
+                  "note": "Historical search summaries, not independently confirmed. Control: PMC4703248 (2010); illness: https://pmc.ncbi.nlm.nih.gov/articles/PMC3516253 (2009). Different years and methods must not be summed as an annual total. Not current willingness to pay or software-market sizing, and no demonstrated savings from citizen reports."
+                }
+              },
+              {
+                "claim": "An ordinary camera phone and browser meet the hardware requirement; population device ownership and committee-market size remain unverified.",
+                "number": "Historical device-ownership search figures omitted; current reach and denominator unverified.",
+                "source": {
+                  "title": "Global Media Intelligence 2020: Malaysia (eMarketer)",
+                  "url": "https://www.emarketer.com/content/global-media-intelligence-2020-malaysia",
+                  "note": "Historical search summary only; no verified current device-ownership denominator. Counts of Rukun Tetangga or condo management bodies and willingness to pay remain unverified."
+                }
+              }
+            ]
+          },
+          {
+            "name": "PKD Signal Desk: citizen-report layer for district vector officers",
+            "pitch": "A laptop browser dashboard that gives district health and council vector-control officers a ranked weekly list of localities where citizen Aedes reports are rising out of line with the official case notifications, so they can send inspection and fogging teams earlier.",
+            "targetUser": "District Health Office (Pejabat Kesihatan Daerah) vector-borne disease officers, health inspectors and local-council (PBT) public-health units, mainly in the Klang Valley.",
+            "form": "Web dashboard (desktop and laptop browser) with a phone-friendly view for field teams. It takes reports from a resident-facing channel, so it works alongside the BlokWatch app rather than replacing it.",
+            "hardware": "A government office laptop or any browser on a phone. Analysis runs server-side on small data (weekly locality counts), not on datacentre-scale compute at inference time.",
+            "coreLoop": "Each Monday the officer opens the dashboard and sees a map of reporting-effort-adjusted citizen report counts by locality, overlaid with the previous weeks' notified case counts. Localities where reports rise but cases have not yet follow a 'watch' flag, and the officer can log whether a field visit confirmed breeding sites. Inspector confirmations test breeding-site detection; linkage to later dengue notifications is separately required to test whether reports lead cases. The dashboard would show its track record, with breeding-site hit rate distinct from dengue alarm sensitivity and lead time. It is designed as an addition to official vector index surveys, not a replacement, as the Spanish programme also treats citizen reports as a complement to field sampling.",
+            "marketData": [
+              {
+                "claim": "Government vector-control spending is described in historical search summaries, but amounts remain unverified and are not a software procurement budget.",
+                "number": "Unverified historical search figures: US$73.5M, 0.03% GDP and US$2.68 per capita in 2010.",
+                "source": {
+                  "title": "Cost of Dengue Vector Control Activities in Malaysia (PMC4703248)",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4703248/",
+                  "note": "Historical search-summarized PMC4703248 figures, not independently confirmed. Not current budget scale, willingness to pay or software-market sizing; not combined with 2009 illness costs."
+                }
+              },
+              {
+                "claim": "EW32 2026 cases, growth and weather attribution remain unchecked search claims; they do not prove demand or market size.",
+                "number": "Unverified search figures: 58,079 cases at EW32 2026, 56.2% increase and 55 deaths.",
+                "source": {
+                  "title": "Dengue cases surge 56pc as MOH warns of nationwide spread (Malay Mail)",
+                  "url": "https://www.malaymail.com/amp/news/malaysia/2026/08/21/dengue-cases-surge-56pc-as-moh-warns-of-nationwide-spread/232144",
+                  "note": "Unchecked search figures and attribution, not independently verified. No demonstrated willingness to pay or proven market sizing."
+                }
+              },
+              {
+                "claim": "Later indexed work reports Spanish national-plan integration in 2023; the 2017 study separately validates mosquito-presence surveillance, not dengue prediction or Malaysian willingness to pay.",
+                "number": "2023 integration: indexed verification only. 2017 primary study: 1,558 ovitraps, 1,976 early-warning reports, 4,767 encounter-model reports; €1.23 versus €9.36/km²/month under sampled-area/time and Murcia trap-cost assumptions.",
+                "source": {
+                  "title": "Insects 16(9):904 (2025), later Mosquito Alert analysis; indexed verification only",
+                  "url": "https://www.mdpi.com/2075-4450/16/9/904",
+                  "note": "Integration is search-indexed only in the later 2025 work, not a 2017 result. Verified samples and costs are from https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677: 274 new municipalities, citizen-only 108 (39%), including overlap 175 (64%); AUC 0.78 observed eggs/0.85 modeled ovitrap, early detection 53/112 (47%) and approximately 97% specificity conditional on trap assumptions. Costs are not a national-budget/area calculation or Malaysian willingness to pay. Contageo current deployment and validation remain unverified."
+                }
+              },
+              {
+                "claim": "Underreported dengue cases made adult Aedes–case associations inconclusive in a Malaysian field study; this does not establish added value from citizen reports.",
+                "number": "26-week fieldwork, February 6–August 6, 2023, at two hostels in Jeram and Bukit Raja, Selangor; dengue-case association inconclusive due to underreporting.",
+                "source": {
+                  "title": "Temporal associations between microclimate, adult Aedes mosquito indices, and dengue cases at the residence level in Malaysia: Implications for targeted interventions",
+                  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316564",
+                  "note": "Source-checked Mohd Hardy Abdullah et al., PLOS ONE 20(2):e0316564, February 3, 2025. Not the historic GovInsider Contageo announcement and not validation of a reporting app."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Citizen-submitted mosquito reports as early-warning signal",
+          "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677"
+        },
+        {
+          "stage": "IMPL",
+          "title": "BlokWatch: condo and neighbourhood Aedes check-in"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "iDengue (official MYSA portal with MOH case data)",
+            "url": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "readiness": "shipping",
+            "markets": "Malaysia; official portal confirmed. Historical iOS/Android announcements do not establish current app availability.",
+            "presentInTargetLocale": true,
+            "notes": "The MYSA portal displays MOH cases updated daily, confirmed by the Malaysian PLOS reference. It is the case-based baseline for a resident-report layer. Citizen fever-report or block-level bite/breeding-report features are not established. MyDengue alias, present mobile-app features, ratings and downloads remain unverified."
+          },
+          {
+            "name": "Contageo",
+            "url": "https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "readiness": "beta",
+            "markets": "Malaysia; historical GovInsider Android-beta announcement. Current deployment, backing and availability unverified.",
+            "presentInTargetLocale": true,
+            "notes": "Historic GovInsider announcement describes proposed citizen case, breeding-ground, bite and fogging reports combined with government data. Closest concept overlap, not the Malaysian PLOS field study or a current validated deployment. Present launch status, store availability, validation, languages, maintenance and committee-level workflows are unverified."
+          },
+          {
+            "name": "MozzHub (UNIMAS)",
+            "url": "https://www.riec.unimas.my/mozzhub",
+            "readiness": "prototype",
+            "markets": "Malaysia; UNIMAS 2023 web-based development and user testing. Current rollout unverified.",
+            "presentInTargetLocale": true,
+            "notes": "UNIMAS's 2023 web-based bipartite-network development and user testing, not proof of a currently deployed app. Public/commercial rollout and present health-office uptake remain unverified."
+          },
+          {
+            "name": "We Alert (UTM students)",
+            "url": "https://news.utm.my/?p=19051",
+            "readiness": "research-only",
+            "markets": "Malaysia (2015 student project)",
+            "presentInTargetLocale": true,
+            "notes": "Historical UTM university announcement describes resident reporting and neighbour alerts. Current availability, features and maintenance are unverified; a historical announcement is not a current deployment check."
+          },
+          {
+            "name": "Mosquito Alert (global app)",
+            "url": "https://apps.apple.com/au/app/id890635644",
+            "readiness": "mature",
+            "markets": "Spain/Europe programme; global store reach and language count are unchecked. Bangladesh September 2025 rollout and Hong Kong localisation are historical unverified claims; current Malaysian availability and Malay/Chinese/Tamil support not established.",
+            "presentInTargetLocale": false,
+            "notes": "The 2017 primary study validates Spanish mosquito-presence surveillance, not dengue prediction. No verified Malaysian partner, localisation or council/JMB workflow is established. The false locale flag means availability was not confirmed, not proven absence; a current Malaysian listing or deployment could exist."
+          },
+          {
+            "name": "Bangladesh dengue mobile app (icddr,b Mosquito Alert rollout)",
+            "url": "https://www.gavi.org/vaccineswork/bangladesh-has-dengue-fighting-mobile-app",
+            "readiness": "beta",
+            "markets": "Reported Bangladesh rollout in 2025; launch and current operation unverified.",
+            "presentInTargetLocale": false,
+            "notes": "Historical search claim of an icddr,b Mosquito Alert rollout with dengue early warning as an aim, not verified launch or validated performance. Malaysian availability is unconfirmed, not proven absent."
+          },
+          {
+            "name": "Hong Kong Mosquito Alert localisation",
+            "url": "https://www.scmp.com/lifestyle/health-beauty/article/2095777/hong-kong-citizen-scientists-localise-mosquito-tracking-app",
+            "readiness": "prototype",
+            "markets": "Hong Kong only (2017 report)",
+            "presentInTargetLocale": false,
+            "notes": "Shows that localisation of this model is feasible. It is not a Malaysian competitor. I did not check whether it is still active."
+          }
+        ],
+        "localizationOpportunity": "The confirmed iDengue portal provides MOH cases updated daily; historical Contageo, MozzHub and WeAlert concepts also overlap. Present non-portal availability and feature sets are unverified. MozzHub's 2023 web-based bipartite-network development/user testing precludes assuming every competitor needs an app install. The proposed niche is JMB/MC and Rukun Tetangga block-level feedback, a share-link flow, four-language access and officer export, but no complete market-gap census exists. Palmer's 2017 evidence supports mosquito presence/invasion, not dengue prediction; later 2023 Spanish plan integration is indexed only in Insects 16(9):904 (2025), and Bangladesh rollout remains unchecked. Committee counts, willingness to pay and privacy/data agreements remain unknown. False locale flags mean unconfirmed availability, not proven absence.",
+        "featureSuggestions": [
+          "Block-level feedback for the reporting group. The products I found are national or district-wide, and none show a condo or taman its own weekly trend against its own baseline.",
+          "Targeting committees, not individuals: a JMB/MC or Rukun Tetangga checklist ('clear flower-pot trays, roof gutters') and a one-tap report export to the local council or district health office.",
+          "Committee share-link distribution with no install; MozzHub is web-based development, so no blanket absence of web competitors is established.",
+          "Reporting-effort correction (reports per active user), which none of the products I found describe, so a quiet week can be told apart from a clean one.",
+          "Four-language interface (Malay, English, Chinese, Tamil), which I could not confirm in any competitor.",
+          "Photo triage tuned to Aedes aegypti and albopictus breeding containers in Malaysian housing.",
+          "Built-in validation against district dengue notifications, with public results. Contageo has none that I found, and Spain's results do not cover dengue cases.",
+          "Privacy-by-design for geolocated reports in high-rise housing, using block or floor labels instead of exact GPS, and clear labelling that reports are resident observations, not confirmed breeding sites."
+        ],
+        "verdict": "keep",
+        "reason": "Keep: committee-focused block feedback, multilingual share-link access and council export are testable differentiators, not a proven empty market. iDengue's official daily case portal is confirmed; Contageo, MozzHub and WeAlert describe historical concepts/development, with current rollout unverified. Mosquito Alert's Spanish presence/invasion evidence does not validate Malaysian dengue prediction or prove Malaysian absence. The report-to-case link, current competition, committee counts and willingness to pay remain open."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Citizen-submitted mosquito reports as early-warning signal",
+          "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677"
+        },
+        {
+          "stage": "IMPL",
+          "title": "BlokWatch: condo and neighbourhood Aedes check-in"
+        }
+      ],
+      "result": {
+        "laymanSummary": "BlokWatch would let neighbours photograph standing water or mosquitoes and show their committee a weekly block-level signal with a cleanup checklist. A verified Spanish study shows citizen reports can detect mosquito presence and invasion, not that they predict dengue cases. Whether such reports give useful warning in endemic Malaysia remains an open question that the project must test.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read NST's February 23, 2026 report: Malaysia had 55,399 cases in 2025 versus 122,423 in 2024, a 54.7% decline. The 118,291 snapshot is unreconciled; 47/117 deaths and 2026 case-growth search figures remain unverified. These are burden measures, not committee-market size or willingness to pay.",
+            "resource": "https://www.nst.com.my/amp/news/nation/2026/02/1383729/malaysia-records-steep-drop-dengue-cases-2025-zahid",
+            "minutes": 10
+          },
+          {
+            "step": 2,
+            "action": "Read the GovInsider piece on Contageo, the closest Malaysian rival. Write down what it collects and what it does not say: launch status, validation, languages.",
+            "resource": "https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "minutes": 15
+          },
+          {
+            "step": 3,
+            "action": "Read the official MYSA iDengue portal: MOH cases are updated daily. Compare the confirmed case-based baseline with the proposed resident-report layer. MyDengue alias, current mobile-app availability and citizen fever-report features remain unverified.",
+            "resource": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "minutes": 10
+          },
+          {
+            "step": 4,
+            "action": "Read Palmer et al., Nature Communications 8:916, October 24, 2017: 1,558 ovitraps, 1,976 early-warning reports and 4,767 encounter-model reports in Spain 2014–2015. Citizen-only detection 108/274 (39%), including overlap 175/274 (64%); AUC 0.78 observed eggs/0.85 modeled ovitrap; sensitivity 53/112 (47%) and approximately 97% specificity conditional on traps. €1.23 versus €9.36/km²/month uses sampled area/time and Murcia trap costs, not national budgets or Malaysian willingness to pay. Mosquito presence, not dengue prediction, is validated; citation count remains unverified.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+            "minutes": 60
+          },
+          {
+            "step": 5,
+            "action": "Inspect the later Insects 16(9):904 (2025) analysis for reported 2023 Spanish national-plan integration and complementary surveillance. Only indexed verification is available here; the one-third-discoveries claim is unchecked. This is not DOI 10.1038/s41598-024-52040-4, Garrido et al.'s 2024 Spanish trap study, and does not itself establish Malaysian image-triage accuracy.",
+            "resource": "https://www.mdpi.com/2075-4450/16/9/904",
+            "minutes": 40
+          },
+          {
+            "step": 6,
+            "action": "Read Abdullah et al., 'Temporal associations between microclimate, adult Aedes mosquito indices, and dengue cases at the residence level in Malaysia: Implications for targeted interventions', PLOS ONE 20(2):e0316564, February 3, 2025. Fieldwork February 6–August 6, 2023, at two hostels in Jeram/Bukit Raja found dengue-case associations inconclusive due to underreporting. Keep historical search-summarized control/illness costs separate and unverified; they are not software willingness to pay.",
+            "resource": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0316564",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Aedes aegypti / Aedes albopictus",
+            "plainMeaning": "The two mosquito species that spread dengue. Aegypti breeds in containers around homes. Albopictus is the 'tiger mosquito'."
+          },
+          {
+            "term": "Breeding site",
+            "plainMeaning": "Any place holding still water where mosquitoes lay eggs, such as flower-pot trays, roof gutters, or clogged drains."
+          },
+          {
+            "term": "Ovitrap",
+            "plainMeaning": "A small trap that collects mosquito eggs. It is the official way to measure mosquito numbers, and it needs staff to place and check it."
+          },
+          {
+            "term": "Citizen science",
+            "plainMeaning": "Ordinary people collecting data for researchers, here by reporting mosquito sightings with a phone."
+          },
+          {
+            "term": "Reporting effort correction",
+            "plainMeaning": "Adjusting for how many people are actually reporting, so a quiet week caused by few users is not mistaken for a clean week."
+          },
+          {
+            "term": "Report-to-case link",
+            "plainMeaning": "The unproven idea that more resident reports in an area lead to more dengue cases there later. This is the project's main research gap."
+          },
+          {
+            "term": "Endemic",
+            "plainMeaning": "Present all year round. Malaysia's dengue is endemic, unlike Spain's seasonal mosquito invasion."
+          },
+          {
+            "term": "JMB/MC",
+            "plainMeaning": "Joint Management Body or Management Corporation, the committees that run condo buildings in Malaysia."
+          },
+          {
+            "term": "Rukun Tetangga",
+            "plainMeaning": "Malaysia's neighbourhood watch and community volunteer scheme."
+          },
+          {
+            "term": "PWA (progressive web app)",
+            "plainMeaning": "A website that behaves like an app on your phone, with no app-store install."
+          },
+          {
+            "term": "Epidemiological week",
+            "plainMeaning": "The week-numbering system health agencies use to report case counts."
+          }
+        ],
+        "openQuestions": [
+          "Do resident reports predict dengue cases in endemic Malaysia, and how can validation handle underreporting? Abdullah et al.'s two-hostel Selangor field study found dengue-case associations inconclusive because cases were underreported.",
+          "Does a block-level signal add anything over Malaysia's existing official case notifications?",
+          "Is Contageo still alive, launched, or planning block-level features? Its status is unverified.",
+          "Would condo committees (JMB/MC) use or pay for this? I found no willingness-to-pay data and no count of JMB/MC bodies.",
+          "Can photo triage tell Aedes aegypti breeding containers apart in Malaysian homes? It may need retraining, and accuracy is unknown.",
+          "What are the privacy and data-sharing rules for geolocated reports, and would district health offices accept exported reports?",
+          "What are verified citation counts, current Klang Valley burden and committee-market size? Can Spain's sampled-area/time cost advantage transfer to Malaysia's endemic setting, and can later indexed adoption claims be independently confirmed?",
+          "Is Mosquito Alert available in Malay, Chinese or Tamil? The app listing does not say."
+        ]
+      }
+    },
+    {
+      "action": "COMPARE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Citizen-submitted mosquito reports as early-warning signal",
+          "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677"
+        },
+        {
+          "stage": "IMPL",
+          "title": "PKD Signal Desk: citizen-report layer for district vector officers"
+        }
+      ],
+      "result": {
+        "competitors": [
+          {
+            "name": "iDengue (official MYSA portal with MOH case data)",
+            "url": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "readiness": "mature",
+            "markets": "Malaysia; official portal confirmed. Android/iOS announcements are historical; current mobile-app availability and MyDengue alias unverified.",
+            "presentInTargetLocale": true,
+            "notes": "Official MYSA case-based portal with MOH data updated daily, confirmed by the Malaysian PLOS reference. It is the baseline and potential data partner. Citizen fever reporting or an officer-facing leading-indicator ranking is not established; absence of verification is not proof those features cannot exist."
+          },
+          {
+            "name": "Contageo",
+            "url": "https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "readiness": "beta",
+            "markets": "Malaysia; historical GovInsider announcement describing an Android beta and planned launch. Current availability and validated deployment unverified.",
+            "presentInTargetLocale": true,
+            "notes": "Historic GovInsider concept describes citizen case, breeding-site, bite and fogging reports, not the PLOS field study or proof of current validated deployment. A LinkedIn map claim is unchecked. Present operation, validation, officer workflows, effort adjustment and case-lead performance remain unverified."
+          },
+          {
+            "name": "MozzHub (UNIMAS) hotspot detector",
+            "url": "https://www.riec.unimas.my/mozzhub",
+            "readiness": "prototype",
+            "markets": "Malaysia; UNIMAS 2023 web-based development/user testing. Current public rollout unverified.",
+            "presentInTargetLocale": true,
+            "notes": "UNIMAS web-based bipartite-network development and user testing reported in 2023. Historical testing does not establish present health-office deployment; current availability and uptake remain unverified."
+          },
+          {
+            "name": "We Alert (UTM)",
+            "url": "https://news.utm.my/?p=19051",
+            "readiness": "prototype",
+            "markets": "Malaysia. University project. Store availability not verified.",
+            "presentInTargetLocale": true,
+            "notes": "Historical UTM university announcement describes resident dengue reports and neighbour alerts, not verified officer triage. Current rollout, availability and maintenance remain unverified."
+          },
+          {
+            "name": "mDengue (Monash SEACO) and Fight the Bite (UM)",
+            "url": "https://www.monash.edu.my/seaco/news/2016/soft-launch-of-mdengue-application-and-website-in-segamat",
+            "readiness": "research-only",
+            "markets": "Malaysia (Segamat pilot in 2016; UM Fight the Bite 2018). Current status is unknown.",
+            "presentInTargetLocale": true,
+            "notes": "Separate historical projects: Monash Malaysia/SEACO mDengue application and website soft-launched in Segamat in 2016; Universiti Malaya Fight the Bite version 1.1.1 announced in 2018 at https://spm.um.edu.my/2018/07/05/fight-the-bite-version-1-1-1/. Do not conflate mDengue with the UTM journal M-Dengue proposal. Current availability, features and maintenance are unverified."
+          },
+          {
+            "name": "Mosquito Alert (Spain / global)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+            "readiness": "mature",
+            "markets": "Spain and Europe, with other rollouts reported earlier. I found no evidence of Malay-language or Malaysian health-office use.",
+            "presentInTargetLocale": false,
+            "notes": "The verified 2017 study supports Spanish Aedes albopictus presence/invasion surveillance, not endemic Malaysian dengue prediction. Reported 2023 national-plan integration is supported only by later indexed Insects 16(9):904 (2025), https://www.mdpi.com/2075-4450/16/9/904, not the 2017 paper. Current Malaysian availability is unconfirmed, not proven absent."
+          }
+        ],
+        "localizationOpportunity": "No verified current Malaysian officer-facing citizen-report ranking was established in the captured evidence. The confirmed MYSA iDengue portal displays daily MOH case data and supplies a baseline. Contageo and WeAlert are historical announcements; MozzHub is 2023 web-based bipartite-network development/user testing, not proof of current rollout. Monash/SEACO mDengue and UM Fight the Bite are separate historical projects. Mosquito Alert supports Spanish presence/invasion surveillance, not validated endemic Malaysian dengue alarms; current Malaysian availability is unconfirmed, not absent. The proposed fit is Malay-first PKD/PBT triage with effort adjustment, fogging records and prospective validation. BlokWatch is a proposed sibling implementation, not a verified deployed partner. Data access, MOH agreements, privacy and willingness to pay remain unknown; false locale flags are not absence evidence.",
+        "featureSuggestions": [
+          "Officer-facing triage: a ranked weekly watch list that compares reports with iDengue notifications. None of the products I found offered this.",
+          "Adjustment for reporting effort (how many app users live in each locality) so that raw report counts do not simply track population.",
+          "A track record shown to the user: the dashboard's own hit rate, based on inspector-confirmed visits. None of the products I found published validation.",
+          "Log field-visit outcomes to test breeding-site detection, and link signals to later dengue notifications to test the separate report-to-case gap.",
+          "Integration with fogging and inspection records, so officers can see whether a flagged locality was already treated.",
+          "Malay-first interface with PKD and PBT boundary layers, plus English. I did not verify demand for Chinese or Tamil.",
+          "Ingestion from multiple consented resident channels, including the proposed BlokWatch implementation; any current Contageo integration requires availability and data-access verification.",
+          "Handling of high-rise and condominium reporting patterns, which was not found in any product."
+        ],
+        "verdict": "keep",
+        "reason": "Keep: an officer-facing, effort-adjusted report layer with prospective validation is a testable complement to confirmed daily iDengue case data. Contageo and other local non-portal availability claims are historical/unverified; Mosquito Alert's Malaysian availability is unconfirmed, not absent. BlokWatch is a proposed sibling channel, not a deployed partner. The report-to-case link, current competitors, willingness to pay, MOH data access and privacy agreements remain unresolved."
+      }
+    },
+    {
+      "action": "EDUCATE",
+      "lineage": [
+        {
+          "stage": "IDEA",
+          "title": "Citizen-submitted mosquito reports as early-warning signal",
+          "paperUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677"
+        },
+        {
+          "stage": "IMPL",
+          "title": "PKD Signal Desk: citizen-report layer for district vector officers"
+        }
+      ],
+      "result": {
+        "laymanSummary": "Residents' mosquito photos can help detect mosquito presence, as shown in Spain, but that does not prove they predict dengue cases in Malaysia. This proposed tool would adjust weekly report counts for participation and show officers places to investigate beside official iDengue case data. Officers would log breeding-site findings and compare signals with later dengue cases to test whether useful earlier warning exists.",
+        "researchPlan": [
+          {
+            "step": 1,
+            "action": "Read the official MYSA iDengue portal, confirmed to display MOH cases updated daily. Use it as the case-based baseline and investigate officer data access. Do not infer current mobile-app availability, a MyDengue alias or citizen fever-report features from historical announcements.",
+            "resource": "https://idengue.mysa.gov.my/ide_v3/index.php",
+            "minutes": 20
+          },
+          {
+            "step": 2,
+            "action": "Read Palmer et al.'s verified 2017 primary paper for citizen photos, expert validation and effort adjustment. Separate its mosquito-presence/invasion results from unvalidated dengue-incidence claims.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+            "minutes": 20
+          },
+          {
+            "step": 3,
+            "action": "Read the GovInsider piece on Contageo, the closest Malaysian competitor. Write down what it collects (cases, breeding sites, bites, fogging) and how reports reach the authorities. Check whether it is still live. The search summary said reports were forwarded by hand and the launch year was unclear.",
+            "resource": "https://govinsider.asia/innovation/this-app-will-predict-dengue-hotspots-in-malaysia/",
+            "minutes": 20
+          },
+          {
+            "step": 4,
+            "action": "Read the Star report on the Health Ministry's AI hotspot mapping. Work out how it differs from a citizen-report layer, and whether it makes the idea redundant or gives you a data partner.",
+            "resource": "https://www.thestar.com.my/news/nation/2025/07/22/health-ministry-using-ai-to-map-potential-dengue-hotspots-says-dzulkefly",
+            "minutes": 15
+          },
+          {
+            "step": 5,
+            "action": "Read Palmer et al. 2017: Spain 2014–2015, 1,558 ovitraps, 1,976 early-warning and 4,767 encounter-model reports. Citizen-only detection 108/274 (39%), including overlap 175/274 (64%); AUC 0.78/0.85; early detection 53/112 (47%) with approximately 97% specificity conditional on trap assumptions. €1.23 versus €9.36/km²/month depends on sampled area/time and Murcia trap costs, not national budgets or Malaysian willingness to pay. It validates mosquito presence/invasion, not dengue cases; citation count remains unverified.",
+            "resource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5655677",
+            "minutes": 75
+          },
+          {
+            "step": 6,
+            "action": "Treat the July Klang Valley 63.5% share and 2026 EW32/EW35 search figures as unverified, not proven sizing or a checked growth comparison. Seek official current figures before using them. Distinguish verified 2025 totals (55,399 versus 122,423 in 2024; 54.7% decline) from unchecked death counts. Explain how inspector confirmation and later case validation test, rather than presume, early-warning value.",
+            "resource": "https://www.malaymail.com/amp/news/malaysia/2026/07/10/malaysia-records-over-42000-dengue-cases-34-deaths-this-year-amid-sharp-rise-in-klang-valley-says-moh/227090",
+            "minutes": 45
+          }
+        ],
+        "keyTerms": [
+          {
+            "term": "Early warning",
+            "plainMeaning": "A signal that shows up before the official numbers rise, so teams can act sooner."
+          },
+          {
+            "term": "Citizen science / participatory surveillance",
+            "plainMeaning": "Ordinary residents send in observations, such as mosquito photos or breeding spots, and the data is used for public health."
+          },
+          {
+            "term": "Aedes aegypti / Aedes albopictus",
+            "plainMeaning": "The two mosquito species that spread dengue. Both live year-round in Malaysia. Spain's study tracked only albopictus, a newcomer there."
+          },
+          {
+            "term": "Ovitrap",
+            "plainMeaning": "A simple trap, usually a dark container of water where mosquitoes lay eggs. Officials count the eggs to measure mosquito numbers."
+          },
+          {
+            "term": "Case notification",
+            "plainMeaning": "The legal requirement for doctors to report confirmed dengue cases to health authorities. iDengue is built on these."
+          },
+          {
+            "term": "Reporting-effort adjustment",
+            "plainMeaning": "Correcting report counts for how many people are using the app in each area. Without it the map just shows where the app users live."
+          },
+          {
+            "term": "Leading indicator",
+            "plainMeaning": "A measure that rises before the thing you care about (cases). This is the claim the project has to prove."
+          },
+          {
+            "term": "PKD / PBT",
+            "plainMeaning": "Pejabat Kesihatan Daerah (District Health Office) and Pihak Berkuasa Tempatan (local council). These are the officer users."
+          },
+          {
+            "term": "Hit rate / track record",
+            "plainMeaning": "The share of watch flags confirmed by inspection as breeding sites. This is not dengue-case prediction accuracy; later case linkage, false alarms and lead time must be evaluated separately."
+          },
+          {
+            "term": "Fogging",
+            "plainMeaning": "Spraying insecticide mist to kill adult mosquitoes. It is a common response to outbreaks in Malaysia."
+          }
+        ],
+        "openQuestions": [
+          "Do citizen mosquito reports rise before dengue cases in endemic Malaysia? Spain's evidence covers presence/invasion only; what combination of inspector confirmations and later case linkage can establish predictive value?",
+          "What is the verified citation count of the 2017 Spanish paper? The recorded zero is an unverified placeholder and the 10-citation threshold remains unknown.",
+          "Has anyone other than the Mosquito Alert team reproduced the result, especially for Aedes aegypti? None was found.",
+          "Is Contageo currently active and validated against cases, and what resident-report volume would the proposed BlokWatch channel or other channels supply? Historical announcements do not establish current deployment.",
+          "Is the Health Ministry's AI hotspot mapping, reported in 2025, a rival or a partner? Only the headline was seen, not the page.",
+          "Can reports reach officers in volume? The tool needs enough resident reports per locality, including from high-rise housing, and nobody has measured this in Malaysia.",
+          "What are the legal and data rules? Data-sharing with MOH, PDPA on geolocated reports, and whether PKD or PBT would pay for software are all unverified.",
+          "What current procurement budget and willingness to pay exist for officer software? Historical unverified control/illness costs and unchecked 2026 case figures cannot answer this; how should local validation address underreporting shown by Abdullah et al.?"
+        ]
+      }
+    }
+  ]
+}

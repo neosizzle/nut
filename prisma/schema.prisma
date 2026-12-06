@@ -1,0 +1,117 @@
+// NUT — Navigate, Understand, Transform
+// Research pipeline state. One self-referencing Node table holds the whole idea tree.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Project {
+  id        String   @id @default(cuid())
+  title     String
+  topic     String
+  // JSON: localization, language, gapsAllowed, goodHardwareOnly,
+  //       initBranch, productBranch, citationCount
+  params    String
+  model     String   @default("sonnet")
+  // simulated run: every stage, chat and defense is served by fixtures
+  demo       Boolean @default(false)
+  // read-only link for reviewers; null = not shared
+  shareToken String? @unique
+  nodes     Node[]
+  createdAt DateTime @default(now())
+}
+
+model Node {
+  id        String    @id @default(cuid())
+  projectId String
+  project   Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  parentId  String?
+  parent    Node?     @relation("tree", fields: [parentId], references: [id], onDelete: Cascade)
+  children  Node[]    @relation("tree")
+  // ROOT | IDEA | BREAK | MOCK | IMPL | COMPARE | EDUCATE | BUILD
+  stage     String
+  title     String
+  // pending | running | done | error | eliminated
+  status    String    @default("pending")
+  // JSON payload, shape per stage
+  data      String?
+  // Claude Code session id — the chat tab resumes from here
+  sessionId String?
+  runs      Run[]
+  messages  Message[]
+  comments  Comment[]
+  defenses  Defense[]
+  createdAt DateTime  @default(now())
+
+  @@index([projectId])
+  @@index([parentId])
+}
+
+model Run {
+  id         String    @id @default(cuid())
+  nodeId     String
+  node       Node      @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  stage      String
+  // running | done | error | cancelled
+  status     String    @default("running")
+  costUsd    Float?
+  log        String?
+  error      String?
+  startedAt  DateTime  @default(now())
+  finishedAt DateTime?
+
+  @@index([nodeId])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  nodeId    String
+  node      Node     @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  // user | assistant
+  role      String
+  content   String
+  createdAt DateTime @default(now())
+
+  @@index([nodeId])
+}
+
+/// Left by a viewer of the shared tree.
+model Comment {
+  id        String   @id @default(cuid())
+  nodeId    String
+  node      Node     @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  author    String
+  body      String
+  createdAt DateTime @default(now())
+
+  @@index([nodeId])
+}
+
+/// One timed defense attempt on an EDUCATE node. BUILD needs a passed one.
+model Defense {
+  id         String    @id @default(cuid())
+  nodeId     String
+  node       Node      @relation(fields: [nodeId], references: [id], onDelete: Cascade)
+  // active | scoring | passed | failed | error
+  status     String    @default("active")
+  // JSON: questions with their rubric — never sent to the client before scoring
+  questions  String
+  // JSON: [{ text, late }]
+  answers    String    @default("[]")
+  current    Int       @default(0)
+  // when the current question was first shown; the timer runs from here
+  servedAt   DateTime  @default(now())
+  // JSON: per-question scores and feedback
+  result     String?
+  score      Float?
+  error      String?
+  createdAt  DateTime  @default(now())
+  finishedAt DateTime?
+
+  @@index([nodeId])
+}
